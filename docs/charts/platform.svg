@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<text x="20" y="34" font-size="17" font-weight="600" fill="#1f2328">平台占比（629 题）</text>
+<path d="M180.00 70.00 A120 120 0 1 1 112.31 90.92 L138.26 128.90 A74 74 0 1 0 180.00 116.00 Z" fill="#2f81f7" stroke="#ffffff" stroke-width="2"/>
+<path d="M112.31 90.92 A120 120 0 0 1 140.02 76.85 L155.35 120.23 A74 74 0 0 0 138.26 128.90 Z" fill="#3fb950" stroke="#ffffff" stroke-width="2"/>
+<path d="M140.02 76.85 A120 120 0 0 1 168.03 70.60 L172.62 116.37 A74 74 0 0 0 155.35 120.23 Z" fill="#d29922" stroke="#ffffff" stroke-width="2"/>
+<path d="M168.03 70.60 A120 120 0 0 1 174.01 70.15 L176.31 116.09 A74 74 0 0 0 172.62 116.37 Z" fill="#f85149" stroke="#ffffff" stroke-width="2"/>
+<path d="M174.01 70.15 A120 120 0 0 1 178.80 70.01 L179.26 116.00 A74 74 0 0 0 176.31 116.09 Z" fill="#a371f7" stroke="#ffffff" stroke-width="2"/>
+<path d="M178.80 70.01 A120 120 0 0 1 180.00 70.00 L180.00 116.00 A74 74 0 0 0 179.26 116.00 Z" fill="#db61a2" stroke="#ffffff" stroke-width="2"/>
+<text x="180" y="186" font-size="26" font-weight="600" fill="#1f2328" text-anchor="middle">629</text>
+<text x="180" y="210" font-size="12" fill="#57606a" text-anchor="middle">题</text>
+<rect x="360" y="115" width="12" height="12" rx="2" fill="#2f81f7"/>
+<text x="382" y="126" font-size="12" fill="#1f2328">Codeforces</text>
+<text x="700" y="126" font-size="12" fill="#57606a" text-anchor="end">569 · 90%</text>
+<rect x="360" y="141" width="12" height="12" rx="2" fill="#3fb950"/>
+<text x="382" y="152" font-size="12" fill="#1f2328">其他</text>
+<text x="700" y="152" font-size="12" fill="#57606a" text-anchor="end">26 · 4%</text>
+<rect x="360" y="167" width="12" height="12" rx="2" fill="#d29922"/>
+<text x="382" y="178" font-size="12" fill="#1f2328">洛谷</text>
+<text x="700" y="178" font-size="12" fill="#57606a" text-anchor="end">24 · 4%</text>
+<rect x="360" y="193" width="12" height="12" rx="2" fill="#f85149"/>
+<text x="382" y="204" font-size="12" fill="#1f2328">25 icpc 南京</text>
+<text x="700" y="204" font-size="12" fill="#57606a" text-anchor="end">5 · 1%</text>
+<rect x="360" y="219" width="12" height="12" rx="2" fill="#a371f7"/>
+<text x="382" y="230" font-size="12" fill="#1f2328">24 icpc  香港</text>
+<text x="700" y="230" font-size="12" fill="#57606a" text-anchor="end">4 · 1%</text>
+<rect x="360" y="245" width="12" height="12" rx="2" fill="#db61a2"/>
+<text x="382" y="256" font-size="12" fill="#1f2328">AtCoder</text>
+<text x="700" y="256" font-size="12" fill="#57606a" text-anchor="end">1 · 0%</text>
+</svg>

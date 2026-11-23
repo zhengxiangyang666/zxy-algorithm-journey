@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="590" viewBox="0 0 650 590" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<text x="20" y="34" font-size="17" font-weight="600" fill="#1f2328">算法分布（前 20，共 657 个标签）</text>
+<line x1="140" y1="48" x2="580" y2="48" stroke="#d0d7de"/>
+<text x="20" y="76" font-size="12" fill="#57606a">数学</text>
+<rect x="140" y="63" width="440" height="16" rx="3" fill="#2f81f7"/>
+<text x="588" y="76" font-size="12" fill="#57606a">83</text>
+<text x="20" y="102" font-size="12" fill="#57606a">动态规划</text>
+<rect x="140" y="89" width="440" height="16" rx="3" fill="#2f81f7"/>
+<text x="588" y="102" font-size="12" fill="#57606a">83</text>
+<text x="20" y="128" font-size="12" fill="#57606a">图论</text>
+<rect x="140" y="115" width="302" height="16" rx="3" fill="#2f81f7"/>
+<text x="450" y="128" font-size="12" fill="#57606a">57</text>
+<text x="20" y="154" font-size="12" fill="#57606a">数据结构</text>
+<rect x="140" y="141" width="254" height="16" rx="3" fill="#2f81f7"/>
+<text x="402" y="154" font-size="12" fill="#57606a">48</text>
+<text x="20" y="180" font-size="12" fill="#57606a">数论</text>
+<rect x="140" y="167" width="239" height="16" rx="3" fill="#2f81f7"/>
+<text x="387" y="180" font-size="12" fill="#57606a">45</text>
+<text x="20" y="206" font-size="12" fill="#57606a">贪心</text>
+<rect x="140" y="193" width="217" height="16" rx="3" fill="#2f81f7"/>
+<text x="365" y="206" font-size="12" fill="#57606a">41</text>
+<text x="20" y="232" font-size="12" fill="#57606a">树上的问题</text>
+<rect x="140" y="219" width="212" height="16" rx="3" fill="#2f81f7"/>
+<text x="360" y="232" font-size="12" fill="#57606a">40</text>
+<text x="20" y="258" font-size="12" fill="#57606a">二分</text>
+<rect x="140" y="245" width="154" height="16" rx="3" fill="#2f81f7"/>
+<text x="302" y="258" font-size="12" fill="#57606a">29</text>
+<text x="20" y="284" font-size="12" fill="#57606a">搜索</text>
+<rect x="140" y="271" width="148" height="16" rx="3" fill="#2f81f7"/>
+<text x="296" y="284" font-size="12" fill="#57606a">28</text>
+<text x="20" y="310" font-size="12" fill="#57606a">构造</text>
+<rect x="140" y="297" width="127" height="16" rx="3" fill="#2f81f7"/>
+<text x="275" y="310" font-size="12" fill="#57606a">24</text>
+<text x="20" y="336" font-size="12" fill="#57606a">并查集</text>
+<rect x="140" y="323" width="106" height="16" rx="3" fill="#2f81f7"/>
+<text x="254" y="336" font-size="12" fill="#57606a">20</text>
+<text x="20" y="362" font-size="12" fill="#57606a">位运算</text>
+<rect x="140" y="349" width="106" height="16" rx="3" fill="#2f81f7"/>
+<text x="254" y="362" font-size="12" fill="#57606a">20</text>
+<text x="20" y="388" font-size="12" fill="#57606a">博弈</text>
+<rect x="140" y="375" width="85" height="16" rx="3" fill="#2f81f7"/>
+<text x="233" y="388" font-size="12" fill="#57606a">16</text>
+<text x="20" y="414" font-size="12" fill="#57606a">树形dp</text>
+<rect x="140" y="401" width="85" height="16" rx="3" fill="#2f81f7"/>
+<text x="233" y="414" font-size="12" fill="#57606a">16</text>
+<text x="20" y="440" font-size="12" fill="#57606a">线段树</text>
+<rect x="140" y="427" width="85" height="16" rx="3" fill="#2f81f7"/>
+<text x="233" y="440" font-size="12" fill="#57606a">16</text>
+<text x="20" y="466" font-size="12" fill="#57606a">交互题</text>
+<rect x="140" y="453" width="80" height="16" rx="3" fill="#2f81f7"/>
+<text x="228" y="466" font-size="12" fill="#57606a">15</text>
+<text x="20" y="492" font-size="12" fill="#57606a">模拟</text>
+<rect x="140" y="479" width="69" height="16" rx="3" fill="#2f81f7"/>
+<text x="217" y="492" font-size="12" fill="#57606a">13</text>
+<text x="20" y="518" font-size="12" fill="#57606a">双指针</text>
+<rect x="140" y="505" width="58" height="16" rx="3" fill="#2f81f7"/>
+<text x="206" y="518" font-size="12" fill="#57606a">11</text>
+<text x="20" y="544" font-size="12" fill="#57606a">字符串</text>
+<rect x="140" y="531" width="37" height="16" rx="3" fill="#2f81f7"/>
+<text x="185" y="544" font-size="12" fill="#57606a">7</text>
+<text x="20" y="570" font-size="12" fill="#57606a">dj</text>
+<rect x="140" y="557" width="37" height="16" rx="3" fill="#2f81f7"/>
+<text x="185" y="570" font-size="12" fill="#57606a">7</text>
+</svg>

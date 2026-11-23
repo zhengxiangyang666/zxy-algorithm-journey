@@ -2,10 +2,17 @@
 
 竞赛算法代码库，内容自动同步自 Notion「代码库」数据库（每题一个页面，正文里放代码块）。
 
-- 最近同步：2026-11-23 23:09
+- 最近同步：2026-11-23 23:20
 - 模板 `templates/`：46 个（`a1`, `a2`, … 为模板代码）
 - 题解 `solutions/`：814 个（文件名 = Notion 页面里的「代码名」）
-- Notion 里正文为空 / 无代码块的页面：32 个，未生成文件
+
+## 统计
+
+![算法分布](docs/charts/algo.svg)
+
+![难度分布](docs/charts/difficulty.svg)
+
+![平台占比](docs/charts/platform.svg)
 
 ## 目录结构
 
@@ -16,881 +23,875 @@ solutions/   题目代码（代码名）
 
 ## 模板
 
-| 文件 | 语言 | 大小 |
-| --- | --- | --- |
-| [templates/a1.cpp](templates/a1.cpp) | c++ | 637 B |
-| [templates/a2.cpp](templates/a2.cpp) | c++ | 652 B |
-| [templates/a3.cpp](templates/a3.cpp) | c++ | 2958 B |
-| [templates/a4.cpp](templates/a4.cpp) | c++ | 1480 B |
-| [templates/a5.cpp](templates/a5.cpp) | c++ | 562 B |
-| [templates/a6.cpp](templates/a6.cpp) | c++ | 1122 B |
-| [templates/a7.cpp](templates/a7.cpp) | c++ | 1305 B |
-| [templates/a8.cpp](templates/a8.cpp) | c++ | 1025 B |
-| [templates/a9.cpp](templates/a9.cpp) | c++ | 1280 B |
-| [templates/a10.cpp](templates/a10.cpp) | c++ | 567 B |
-| [templates/a11.cpp](templates/a11.cpp) | c++ | 929 B |
-| [templates/a12.cpp](templates/a12.cpp) | c++ | 344 B |
-| [templates/a13.cpp](templates/a13.cpp) | c++ | 2004 B |
-| [templates/a14.cpp](templates/a14.cpp) | c++ | 215 B |
-| [templates/a15.cpp](templates/a15.cpp) | c++ | 729 B |
-| [templates/a16.cpp](templates/a16.cpp) | c++ | 1536 B |
-| [templates/a17.cpp](templates/a17.cpp) | c++ | 997 B |
-| [templates/a18.cpp](templates/a18.cpp) | c++ | 816 B |
-| [templates/a19.cpp](templates/a19.cpp) | c++ | 529 B |
-| [templates/a20.cpp](templates/a20.cpp) | c++ | 4721 B |
-| [templates/a21.cpp](templates/a21.cpp) | c++ | 954 B |
-| [templates/a22.cpp](templates/a22.cpp) | c++ | 868 B |
-| [templates/a23.cpp](templates/a23.cpp) | c++ | 1152 B |
-| [templates/a24.cpp](templates/a24.cpp) | c++ | 1792 B |
-| [templates/a25.cpp](templates/a25.cpp) | c++ | 1617 B |
-| [templates/a26.cpp](templates/a26.cpp) | c++ | 926 B |
-| [templates/a27.cpp](templates/a27.cpp) | c++ | 1607 B |
-| [templates/a28.cpp](templates/a28.cpp) | c++ | 3736 B |
-| [templates/a29.cpp](templates/a29.cpp) | c++ | 723 B |
-| [templates/a30.cpp](templates/a30.cpp) | c++ | 3966 B |
-| [templates/a31.cpp](templates/a31.cpp) | c++ | 2464 B |
-| [templates/a32.cpp](templates/a32.cpp) | c++ | 1185 B |
-| [templates/a33.cpp](templates/a33.cpp) | c++ | 4736 B |
-| [templates/a34.cpp](templates/a34.cpp) | c++ | 1088 B |
-| [templates/a35.cpp](templates/a35.cpp) | c++ | 830 B |
-| [templates/a36.cpp](templates/a36.cpp) | javascript | 9121 B |
-| [templates/a37.cpp](templates/a37.cpp) | javascript | 11792 B |
-| [templates/a38.cpp](templates/a38.cpp) | javascript | 12421 B |
-| [templates/a39.cpp](templates/a39.cpp) | c++ | 6103 B |
-| [templates/a40.cpp](templates/a40.cpp) | javascript | 21314 B |
-| [templates/a41.cpp](templates/a41.cpp) | c++ | 3243 B |
-| [templates/a42.cpp](templates/a42.cpp) | javascript | 5827 B |
-| [templates/a43.cpp](templates/a43.cpp) | c++ | 673 B |
-| [templates/a44.cpp](templates/a44.cpp) | javascript | 497 B |
-| [templates/a45.cpp](templates/a45.cpp) | javascript | 354 B |
-| [templates/a46.cpp](templates/a46.cpp) | javascript | 14492 B |
+| 文件 | 大小 |
+| --- | --- |
+| [templates/a1.cpp](templates/a1.cpp) | 637 B |
+| [templates/a2.cpp](templates/a2.cpp) | 652 B |
+| [templates/a3.cpp](templates/a3.cpp) | 2958 B |
+| [templates/a4.cpp](templates/a4.cpp) | 1480 B |
+| [templates/a5.cpp](templates/a5.cpp) | 562 B |
+| [templates/a6.cpp](templates/a6.cpp) | 1122 B |
+| [templates/a7.cpp](templates/a7.cpp) | 1305 B |
+| [templates/a8.cpp](templates/a8.cpp) | 1025 B |
+| [templates/a9.cpp](templates/a9.cpp) | 1280 B |
+| [templates/a10.cpp](templates/a10.cpp) | 567 B |
+| [templates/a11.cpp](templates/a11.cpp) | 929 B |
+| [templates/a12.cpp](templates/a12.cpp) | 344 B |
+| [templates/a13.cpp](templates/a13.cpp) | 2004 B |
+| [templates/a14.cpp](templates/a14.cpp) | 215 B |
+| [templates/a15.cpp](templates/a15.cpp) | 729 B |
+| [templates/a16.cpp](templates/a16.cpp) | 1536 B |
+| [templates/a17.cpp](templates/a17.cpp) | 997 B |
+| [templates/a18.cpp](templates/a18.cpp) | 816 B |
+| [templates/a19.cpp](templates/a19.cpp) | 529 B |
+| [templates/a20.cpp](templates/a20.cpp) | 4721 B |
+| [templates/a21.cpp](templates/a21.cpp) | 954 B |
+| [templates/a22.cpp](templates/a22.cpp) | 868 B |
+| [templates/a23.cpp](templates/a23.cpp) | 1152 B |
+| [templates/a24.cpp](templates/a24.cpp) | 1792 B |
+| [templates/a25.cpp](templates/a25.cpp) | 1617 B |
+| [templates/a26.cpp](templates/a26.cpp) | 926 B |
+| [templates/a27.cpp](templates/a27.cpp) | 1607 B |
+| [templates/a28.cpp](templates/a28.cpp) | 3736 B |
+| [templates/a29.cpp](templates/a29.cpp) | 723 B |
+| [templates/a30.cpp](templates/a30.cpp) | 3966 B |
+| [templates/a31.cpp](templates/a31.cpp) | 2464 B |
+| [templates/a32.cpp](templates/a32.cpp) | 1185 B |
+| [templates/a33.cpp](templates/a33.cpp) | 4736 B |
+| [templates/a34.cpp](templates/a34.cpp) | 1088 B |
+| [templates/a35.cpp](templates/a35.cpp) | 830 B |
+| [templates/a36.cpp](templates/a36.cpp) | 9121 B |
+| [templates/a37.cpp](templates/a37.cpp) | 11792 B |
+| [templates/a38.cpp](templates/a38.cpp) | 12421 B |
+| [templates/a39.cpp](templates/a39.cpp) | 6103 B |
+| [templates/a40.cpp](templates/a40.cpp) | 21314 B |
+| [templates/a41.cpp](templates/a41.cpp) | 3243 B |
+| [templates/a42.cpp](templates/a42.cpp) | 5827 B |
+| [templates/a43.cpp](templates/a43.cpp) | 673 B |
+| [templates/a44.cpp](templates/a44.cpp) | 497 B |
+| [templates/a45.cpp](templates/a45.cpp) | 354 B |
+| [templates/a46.cpp](templates/a46.cpp) | 14492 B |
 
 ## 题解（814）
 
 <details>
 <summary>展开文件清单</summary>
 
-| 文件 | 语言 | 大小 |
-| --- | --- | --- |
-| [solutions/1001.cpp](solutions/1001.cpp) | javascript | 3817 B |
-| [solutions/1002.cpp](solutions/1002.cpp) | javascript | 4241 B |
-| [solutions/1003.cpp](solutions/1003.cpp) | javascript | 2858 B |
-| [solutions/1004.cpp](solutions/1004.cpp) | javascript | 1225 B |
-| [solutions/1005.cpp](solutions/1005.cpp) | javascript | 1164 B |
-| [solutions/1006.cpp](solutions/1006.cpp) | javascript | 1842 B |
-| [solutions/1007.cpp](solutions/1007.cpp) | javascript | 1189 B |
-| [solutions/1008.cpp](solutions/1008.cpp) | javascript | 1753 B |
-| [solutions/1009.cpp](solutions/1009.cpp) | javascript | 1783 B |
-| [solutions/15.cpp](solutions/15.cpp) | c++ | 799 B |
-| [solutions/16.cpp](solutions/16.cpp) | c++ | 851 B |
-| [solutions/200.cpp](solutions/200.cpp) | c++ | 586 B |
-| [solutions/201.cpp](solutions/201.cpp) | c++ | 494 B |
-| [solutions/202.cpp](solutions/202.cpp) | c++ | 731 B |
-| [solutions/203.cpp](solutions/203.cpp) | c++ | 525 B |
-| [solutions/204.cpp](solutions/204.cpp) | c++ | 1075 B |
-| [solutions/205.cpp](solutions/205.cpp) | c++ | 1802 B |
-| [solutions/207.cpp](solutions/207.cpp) | c++ | 998 B |
-| [solutions/208.cpp](solutions/208.cpp) | c++ | 646 B |
-| [solutions/209.cpp](solutions/209.cpp) | c++ | 512 B |
-| [solutions/210.cpp](solutions/210.cpp) | c++ | 1074 B |
-| [solutions/211.cpp](solutions/211.cpp) | c++ | 1470 B |
-| [solutions/212.cpp](solutions/212.cpp) | c++ | 1487 B |
-| [solutions/213.cpp](solutions/213.cpp) | c++ | 488 B |
-| [solutions/214.cpp](solutions/214.cpp) | c++ | 1281 B |
-| [solutions/215.cpp](solutions/215.cpp) | c++ | 997 B |
-| [solutions/216.cpp](solutions/216.cpp) | c++ | 454 B |
-| [solutions/218.cpp](solutions/218.cpp) | c++ | 1308 B |
-| [solutions/219.cpp](solutions/219.cpp) | c++ | 637 B |
-| [solutions/220.cpp](solutions/220.cpp) | c++ | 443 B |
-| [solutions/221.cpp](solutions/221.cpp) | c++ | 760 B |
-| [solutions/222.cpp](solutions/222.cpp) | c++ | 531 B |
-| [solutions/224.cpp](solutions/224.cpp) | c++ | 1589 B |
-| [solutions/225.cpp](solutions/225.cpp) | c++ | 834 B |
-| [solutions/226.cpp](solutions/226.cpp) | c++ | 733 B |
-| [solutions/227.cpp](solutions/227.cpp) | c++ | 568 B |
-| [solutions/228.cpp](solutions/228.cpp) | c++ | 1592 B |
-| [solutions/229.cpp](solutions/229.cpp) | c++ | 1032 B |
-| [solutions/230.cpp](solutions/230.cpp) | c++ | 1684 B |
-| [solutions/231.cpp](solutions/231.cpp) | c++ | 1691 B |
-| [solutions/232.cpp](solutions/232.cpp) | c++ | 1472 B |
-| [solutions/233.cpp](solutions/233.cpp) | c++ | 907 B |
-| [solutions/234.cpp](solutions/234.cpp) | c++ | 761 B |
-| [solutions/235.cpp](solutions/235.cpp) | c++ | 568 B |
-| [solutions/236.cpp](solutions/236.cpp) | c++ | 528 B |
-| [solutions/237.cpp](solutions/237.cpp) | c++ | 602 B |
-| [solutions/238.cpp](solutions/238.cpp) | c++ | 1326 B |
-| [solutions/239.cpp](solutions/239.cpp) | c++ | 817 B |
-| [solutions/240.cpp](solutions/240.cpp) | c++ | 1578 B |
-| [solutions/241.cpp](solutions/241.cpp) | c++ | 1938 B |
-| [solutions/242.cpp](solutions/242.cpp) | c++ | 1745 B |
-| [solutions/243.cpp](solutions/243.cpp) | c++ | 1009 B |
-| [solutions/244.cpp](solutions/244.cpp) | c++ | 1209 B |
-| [solutions/245.cpp](solutions/245.cpp) | c++ | 1842 B |
-| [solutions/246.cpp](solutions/246.cpp) | c++ | 3293 B |
-| [solutions/247.cpp](solutions/247.cpp) | c++ | 1679 B |
-| [solutions/248.cpp](solutions/248.cpp) | c++ | 849 B |
-| [solutions/249.cpp](solutions/249.cpp) | c++ | 912 B |
-| [solutions/250.cpp](solutions/250.cpp) | c++ | 1017 B |
-| [solutions/251.cpp](solutions/251.cpp) | c++ | 1313 B |
-| [solutions/252.cpp](solutions/252.cpp) | c++ | 1022 B |
-| [solutions/253.cpp](solutions/253.cpp) | c++ | 573 B |
-| [solutions/254.cpp](solutions/254.cpp) | c++ | 1897 B |
-| [solutions/255.cpp](solutions/255.cpp) | c++ | 1551 B |
-| [solutions/256.cpp](solutions/256.cpp) | c++ | 736 B |
-| [solutions/257.cpp](solutions/257.cpp) | c++ | 1211 B |
-| [solutions/258.cpp](solutions/258.cpp) | c++ | 574 B |
-| [solutions/259.cpp](solutions/259.cpp) | c++ | 918 B |
-| [solutions/260.cpp](solutions/260.cpp) | c++ | 718 B |
-| [solutions/261.cpp](solutions/261.cpp) | c++ | 1366 B |
-| [solutions/262.cpp](solutions/262.cpp) | c++ | 1274 B |
-| [solutions/263.cpp](solutions/263.cpp) | c++ | 856 B |
-| [solutions/265.cpp](solutions/265.cpp) | c++ | 1163 B |
-| [solutions/266.cpp](solutions/266.cpp) | c++ | 1178 B |
-| [solutions/267.cpp](solutions/267.cpp) | c++ | 1878 B |
-| [solutions/268.cpp](solutions/268.cpp) | c++ | 1430 B |
-| [solutions/269.cpp](solutions/269.cpp) | c++ | 1520 B |
-| [solutions/270.cpp](solutions/270.cpp) | c++ | 1402 B |
-| [solutions/271.cpp](solutions/271.cpp) | c++ | 1933 B |
-| [solutions/272.cpp](solutions/272.cpp) | c++ | 1315 B |
-| [solutions/273.cpp](solutions/273.cpp) | c++ | 481 B |
-| [solutions/274.cpp](solutions/274.cpp) | c++ | 2424 B |
-| [solutions/275.cpp](solutions/275.cpp) | c++ | 1677 B |
-| [solutions/276.cpp](solutions/276.cpp) | c++ | 3866 B |
-| [solutions/277.cpp](solutions/277.cpp) | c++ | 903 B |
-| [solutions/278.cpp](solutions/278.cpp) | c++ | 1496 B |
-| [solutions/279.cpp](solutions/279.cpp) | c++ | 1290 B |
-| [solutions/280.cpp](solutions/280.cpp) | c++ | 1957 B |
-| [solutions/281.cpp](solutions/281.cpp) | c++ | 638 B |
-| [solutions/282.cpp](solutions/282.cpp) | c++ | 597 B |
-| [solutions/283.cpp](solutions/283.cpp) | c++ | 622 B |
-| [solutions/284.cpp](solutions/284.cpp) | c++ | 1671 B |
-| [solutions/286.cpp](solutions/286.cpp) | c++ | 1172 B |
-| [solutions/287.cpp](solutions/287.cpp) | c++ | 616 B |
-| [solutions/288.cpp](solutions/288.cpp) | c++ | 963 B |
-| [solutions/289.cpp](solutions/289.cpp) | c++ | 4502 B |
-| [solutions/290.cpp](solutions/290.cpp) | c++ | 660 B |
-| [solutions/291.cpp](solutions/291.cpp) | c++ | 546 B |
-| [solutions/292.cpp](solutions/292.cpp) | c++ | 1073 B |
-| [solutions/293.cpp](solutions/293.cpp) | c++ | 866 B |
-| [solutions/294.cpp](solutions/294.cpp) | c++ | 1366 B |
-| [solutions/295.cpp](solutions/295.cpp) | c++ | 1371 B |
-| [solutions/296.cpp](solutions/296.cpp) | c++ | 1094 B |
-| [solutions/297.cpp](solutions/297.cpp) | c++ | 1820 B |
-| [solutions/298.cpp](solutions/298.cpp) | c++ | 1086 B |
-| [solutions/299.cpp](solutions/299.cpp) | c++ | 333 B |
-| [solutions/300.cpp](solutions/300.cpp) | c++ | 1039 B |
-| [solutions/301.cpp](solutions/301.cpp) | c++ | 1567 B |
-| [solutions/302.cpp](solutions/302.cpp) | c++ | 833 B |
-| [solutions/303.cpp](solutions/303.cpp) | c++ | 416 B |
-| [solutions/304.cpp](solutions/304.cpp) | c++ | 449 B |
-| [solutions/306.cpp](solutions/306.cpp) | c++ | 1113 B |
-| [solutions/307.cpp](solutions/307.cpp) | c++ | 1036 B |
-| [solutions/308.cpp](solutions/308.cpp) | c++ | 868 B |
-| [solutions/309.cpp](solutions/309.cpp) | c++ | 681 B |
-| [solutions/310.cpp](solutions/310.cpp) | c++ | 1764 B |
-| [solutions/311.cpp](solutions/311.cpp) | c++ | 555 B |
-| [solutions/312.cpp](solutions/312.cpp) | c++ | 2409 B |
-| [solutions/313.cpp](solutions/313.cpp) | c++ | 595 B |
-| [solutions/314.cpp](solutions/314.cpp) | c++ | 764 B |
-| [solutions/315.cpp](solutions/315.cpp) | c++ | 669 B |
-| [solutions/316.cpp](solutions/316.cpp) | c++ | 1167 B |
-| [solutions/317.cpp](solutions/317.cpp) | c++ | 1240 B |
-| [solutions/318.cpp](solutions/318.cpp) | c++ | 1553 B |
-| [solutions/319.cpp](solutions/319.cpp) | c++ | 1523 B |
-| [solutions/320.cpp](solutions/320.cpp) | c++ | 1762 B |
-| [solutions/321.cpp](solutions/321.cpp) | c++ | 1192 B |
-| [solutions/322.cpp](solutions/322.cpp) | c++ | 935 B |
-| [solutions/323.cpp](solutions/323.cpp) | c++ | 712 B |
-| [solutions/324.cpp](solutions/324.cpp) | c++ | 1662 B |
-| [solutions/325.cpp](solutions/325.cpp) | c++ | 682 B |
-| [solutions/326.cpp](solutions/326.cpp) | c++ | 688 B |
-| [solutions/327.cpp](solutions/327.cpp) | c++ | 1365 B |
-| [solutions/328.cpp](solutions/328.cpp) | c++ | 974 B |
-| [solutions/329.cpp](solutions/329.cpp) | c++ | 557 B |
-| [solutions/330.cpp](solutions/330.cpp) | c++ | 1010 B |
-| [solutions/331.cpp](solutions/331.cpp) | c++ | 1850 B |
-| [solutions/332.cpp](solutions/332.cpp) | c++ | 1150 B |
-| [solutions/333.cpp](solutions/333.cpp) | c++ | 705 B |
-| [solutions/334.cpp](solutions/334.cpp) | c++ | 1379 B |
-| [solutions/335.cpp](solutions/335.cpp) | c++ | 1103 B |
-| [solutions/336.cpp](solutions/336.cpp) | c++ | 828 B |
-| [solutions/337.cpp](solutions/337.cpp) | c++ | 948 B |
-| [solutions/338.cpp](solutions/338.cpp) | c++ | 670 B |
-| [solutions/339.cpp](solutions/339.cpp) | c++ | 1027 B |
-| [solutions/340.cpp](solutions/340.cpp) | c++ | 789 B |
-| [solutions/341.cpp](solutions/341.cpp) | c++ | 1226 B |
-| [solutions/342w.cpp](solutions/342w.cpp) | c++ | 1850 B |
-| [solutions/343.cpp](solutions/343.cpp) | c++ | 2824 B |
-| [solutions/344.cpp](solutions/344.cpp) | c++ | 1282 B |
-| [solutions/345.cpp](solutions/345.cpp) | c++ | 1560 B |
-| [solutions/345b.cpp](solutions/345b.cpp) | c++ | 1434 B |
-| [solutions/347.cpp](solutions/347.cpp) | c++ | 895 B |
-| [solutions/347_2.cpp](solutions/347_2.cpp) | c++ | 1952 B |
-| [solutions/348.cpp](solutions/348.cpp) | c++ | 2596 B |
-| [solutions/349.cpp](solutions/349.cpp) | c++ | 747 B |
-| [solutions/349_2.cpp](solutions/349_2.cpp) | c++ | 762 B |
-| [solutions/350.cpp](solutions/350.cpp) | c++ | 673 B |
-| [solutions/351.cpp](solutions/351.cpp) | c++ | 902 B |
-| [solutions/352.cpp](solutions/352.cpp) | c++ | 861 B |
-| [solutions/353.cpp](solutions/353.cpp) | c++ | 2289 B |
-| [solutions/354.cpp](solutions/354.cpp) | c++ | 1545 B |
-| [solutions/355.cpp](solutions/355.cpp) | c++ | 2987 B |
-| [solutions/356.cpp](solutions/356.cpp) | c++ | 315 B |
-| [solutions/357.cpp](solutions/357.cpp) | c++ | 1356 B |
-| [solutions/358.cpp](solutions/358.cpp) | c++ | 1394 B |
-| [solutions/359.cpp](solutions/359.cpp) | c++ | 1961 B |
-| [solutions/360.cpp](solutions/360.cpp) | c++ | 1829 B |
-| [solutions/361.cpp](solutions/361.cpp) | c++ | 1133 B |
-| [solutions/362.cpp](solutions/362.cpp) | c++ | 863 B |
-| [solutions/363.cpp](solutions/363.cpp) | c++ | 1169 B |
-| [solutions/364.cpp](solutions/364.cpp) | c++ | 761 B |
-| [solutions/365.cpp](solutions/365.cpp) | c++ | 1001 B |
-| [solutions/366.cpp](solutions/366.cpp) | c++ | 2319 B |
-| [solutions/367.cpp](solutions/367.cpp) | c++ | 1159 B |
-| [solutions/368.cpp](solutions/368.cpp) | c++ | 1732 B |
-| [solutions/369.cpp](solutions/369.cpp) | c++ | 870 B |
-| [solutions/370.cpp](solutions/370.cpp) | c++ | 831 B |
-| [solutions/371.cpp](solutions/371.cpp) | c++ | 1258 B |
-| [solutions/372.cpp](solutions/372.cpp) | c++ | 763 B |
-| [solutions/373.cpp](solutions/373.cpp) | c++ | 1081 B |
-| [solutions/374.cpp](solutions/374.cpp) | c++ | 426 B |
-| [solutions/375.cpp](solutions/375.cpp) | c++ | 415 B |
-| [solutions/376.cpp](solutions/376.cpp) | c++ | 1191 B |
-| [solutions/377.cpp](solutions/377.cpp) | c++ | 711 B |
-| [solutions/378.cpp](solutions/378.cpp) | c++ | 1247 B |
-| [solutions/379.cpp](solutions/379.cpp) | c++ | 835 B |
-| [solutions/380.cpp](solutions/380.cpp) | c++ | 642 B |
-| [solutions/381.cpp](solutions/381.cpp) | c++ | 563 B |
-| [solutions/382.cpp](solutions/382.cpp) | c++ | 949 B |
-| [solutions/383.cpp](solutions/383.cpp) | c++ | 1104 B |
-| [solutions/384.cpp](solutions/384.cpp) | c++ | 793 B |
-| [solutions/385.cpp](solutions/385.cpp) | c++ | 775 B |
-| [solutions/386.cpp](solutions/386.cpp) | c++ | 1161 B |
-| [solutions/387.cpp](solutions/387.cpp) | c++ | 1305 B |
-| [solutions/388.cpp](solutions/388.cpp) | c++ | 828 B |
-| [solutions/389.cpp](solutions/389.cpp) | c++ | 772 B |
-| [solutions/39.cpp](solutions/39.cpp) | c++ | 717 B |
-| [solutions/390.cpp](solutions/390.cpp) | c++ | 1286 B |
-| [solutions/391.cpp](solutions/391.cpp) | c++ | 804 B |
-| [solutions/392.cpp](solutions/392.cpp) | c++ | 994 B |
-| [solutions/393.cpp](solutions/393.cpp) | c++ | 1489 B |
-| [solutions/394.cpp](solutions/394.cpp) | c++ | 570 B |
-| [solutions/395.cpp](solutions/395.cpp) | c++ | 1489 B |
-| [solutions/396.cpp](solutions/396.cpp) | c++ | 952 B |
-| [solutions/397.cpp](solutions/397.cpp) | c++ | 418 B |
-| [solutions/398.cpp](solutions/398.cpp) | c++ | 626 B |
-| [solutions/399.cpp](solutions/399.cpp) | c++ | 1196 B |
-| [solutions/400.cpp](solutions/400.cpp) | c++ | 424 B |
-| [solutions/401.cpp](solutions/401.cpp) | c++ | 871 B |
-| [solutions/402.cpp](solutions/402.cpp) | c++ | 1165 B |
-| [solutions/403.cpp](solutions/403.cpp) | c++ | 1029 B |
-| [solutions/404.cpp](solutions/404.cpp) | c++ | 1018 B |
-| [solutions/405.cpp](solutions/405.cpp) | c++ | 536 B |
-| [solutions/406.cpp](solutions/406.cpp) | c++ | 1748 B |
-| [solutions/407.cpp](solutions/407.cpp) | c++ | 679 B |
-| [solutions/408.cpp](solutions/408.cpp) | c++ | 751 B |
-| [solutions/409.cpp](solutions/409.cpp) | c++ | 821 B |
-| [solutions/410.cpp](solutions/410.cpp) | c++ | 1104 B |
-| [solutions/411.cpp](solutions/411.cpp) | c++ | 725 B |
-| [solutions/412.cpp](solutions/412.cpp) | c++ | 861 B |
-| [solutions/413.cpp](solutions/413.cpp) | c++ | 363 B |
-| [solutions/414.cpp](solutions/414.cpp) | c++ | 1197 B |
-| [solutions/415.cpp](solutions/415.cpp) | c++ | 917 B |
-| [solutions/416.cpp](solutions/416.cpp) | c++ | 777 B |
-| [solutions/417.cpp](solutions/417.cpp) | c++ | 1412 B |
-| [solutions/418.cpp](solutions/418.cpp) | c++ | 585 B |
-| [solutions/419.cpp](solutions/419.cpp) | c++ | 685 B |
-| [solutions/420.cpp](solutions/420.cpp) | c++ | 1185 B |
-| [solutions/421.cpp](solutions/421.cpp) | c++ | 1524 B |
-| [solutions/422.cpp](solutions/422.cpp) | c++ | 967 B |
-| [solutions/423.cpp](solutions/423.cpp) | c++ | 1218 B |
-| [solutions/424.cpp](solutions/424.cpp) | c++ | 1375 B |
-| [solutions/425.cpp](solutions/425.cpp) | c++ | 1739 B |
-| [solutions/426.cpp](solutions/426.cpp) | c++ | 2131 B |
-| [solutions/427.cpp](solutions/427.cpp) | c++ | 554 B |
-| [solutions/428.cpp](solutions/428.cpp) | c++ | 969 B |
-| [solutions/429.cpp](solutions/429.cpp) | c++ | 1572 B |
-| [solutions/430.cpp](solutions/430.cpp) | c++ | 775 B |
-| [solutions/431.cpp](solutions/431.cpp) | c++ | 600 B |
-| [solutions/432.cpp](solutions/432.cpp) | c++ | 761 B |
-| [solutions/433.cpp](solutions/433.cpp) | c++ | 831 B |
-| [solutions/434.cpp](solutions/434.cpp) | c++ | 1211 B |
-| [solutions/435.cpp](solutions/435.cpp) | c++ | 918 B |
-| [solutions/436.cpp](solutions/436.cpp) | c++ | 1198 B |
-| [solutions/437.cpp](solutions/437.cpp) | c++ | 622 B |
-| [solutions/438.cpp](solutions/438.cpp) | c++ | 751 B |
-| [solutions/439.cpp](solutions/439.cpp) | c++ | 1398 B |
-| [solutions/440.cpp](solutions/440.cpp) | c++ | 901 B |
-| [solutions/441.cpp](solutions/441.cpp) | c++ | 629 B |
-| [solutions/442.cpp](solutions/442.cpp) | c++ | 1501 B |
-| [solutions/443.cpp](solutions/443.cpp) | c++ | 1028 B |
-| [solutions/444.cpp](solutions/444.cpp) | c++ | 823 B |
-| [solutions/446.cpp](solutions/446.cpp) | c++ | 2254 B |
-| [solutions/447.cpp](solutions/447.cpp) | c++ | 373 B |
-| [solutions/448.cpp](solutions/448.cpp) | c++ | 1698 B |
-| [solutions/449.cpp](solutions/449.cpp) | c++ | 788 B |
-| [solutions/450.cpp](solutions/450.cpp) | c++ | 508 B |
-| [solutions/451.cpp](solutions/451.cpp) | c++ | 2203 B |
-| [solutions/452.cpp](solutions/452.cpp) | c++ | 1046 B |
-| [solutions/453.cpp](solutions/453.cpp) | c++ | 1670 B |
-| [solutions/454.cpp](solutions/454.cpp) | c++ | 1962 B |
-| [solutions/455.cpp](solutions/455.cpp) | c++ | 789 B |
-| [solutions/456.cpp](solutions/456.cpp) | c++ | 1241 B |
-| [solutions/457.cpp](solutions/457.cpp) | c++ | 1800 B |
-| [solutions/458.cpp](solutions/458.cpp) | c++ | 1052 B |
-| [solutions/458b.cpp](solutions/458b.cpp) | c++ | 1054 B |
-| [solutions/459b.cpp](solutions/459b.cpp) | c++ | 1052 B |
-| [solutions/460.cpp](solutions/460.cpp) | c++ | 870 B |
-| [solutions/461.cpp](solutions/461.cpp) | c++ | 1072 B |
-| [solutions/462.cpp](solutions/462.cpp) | c++ | 998 B |
-| [solutions/463.cpp](solutions/463.cpp) | c++ | 1567 B |
-| [solutions/464.cpp](solutions/464.cpp) | c++ | 1185 B |
-| [solutions/465.cpp](solutions/465.cpp) | c++ | 1237 B |
-| [solutions/466.cpp](solutions/466.cpp) | c++ | 840 B |
-| [solutions/467.cpp](solutions/467.cpp) | c++ | 621 B |
-| [solutions/468.cpp](solutions/468.cpp) | c++ | 2976 B |
-| [solutions/469.cpp](solutions/469.cpp) | c++ | 1060 B |
-| [solutions/470.cpp](solutions/470.cpp) | c++ | 1041 B |
-| [solutions/471.cpp](solutions/471.cpp) | c++ | 336 B |
-| [solutions/472.cpp](solutions/472.cpp) | c++ | 1235 B |
-| [solutions/473.cpp](solutions/473.cpp) | c++ | 711 B |
-| [solutions/474.cpp](solutions/474.cpp) | c++ | 2135 B |
-| [solutions/475.cpp](solutions/475.cpp) | c++ | 803 B |
-| [solutions/476.cpp](solutions/476.cpp) | c++ | 2417 B |
-| [solutions/477.cpp](solutions/477.cpp) | c++ | 853 B |
-| [solutions/478.cpp](solutions/478.cpp) | c++ | 1048 B |
-| [solutions/479.cpp](solutions/479.cpp) | c++ | 1219 B |
-| [solutions/480.cpp](solutions/480.cpp) | c++ | 2938 B |
-| [solutions/481.cpp](solutions/481.cpp) | c++ | 837 B |
-| [solutions/482.cpp](solutions/482.cpp) | c++ | 1082 B |
-| [solutions/483.cpp](solutions/483.cpp) | c++ | 805 B |
-| [solutions/484.cpp](solutions/484.cpp) | c++ | 1732 B |
-| [solutions/485.cpp](solutions/485.cpp) | c++ | 671 B |
-| [solutions/486.cpp](solutions/486.cpp) | c++ | 904 B |
-| [solutions/487.cpp](solutions/487.cpp) | c++ | 804 B |
-| [solutions/488.cpp](solutions/488.cpp) | c++ | 856 B |
-| [solutions/489.cpp](solutions/489.cpp) | c++ | 1194 B |
-| [solutions/490.cpp](solutions/490.cpp) | c++ | 604 B |
-| [solutions/491.cpp](solutions/491.cpp) | c++ | 1130 B |
-| [solutions/492.cpp](solutions/492.cpp) | c++ | 1030 B |
-| [solutions/493.cpp](solutions/493.cpp) | c++ | 492 B |
-| [solutions/494.cpp](solutions/494.cpp) | c++ | 1500 B |
-| [solutions/495.cpp](solutions/495.cpp) | c++ | 784 B |
-| [solutions/496.cpp](solutions/496.cpp) | c++ | 1888 B |
-| [solutions/497.cpp](solutions/497.cpp) | c++ | 694 B |
-| [solutions/498.cpp](solutions/498.cpp) | c++ | 1107 B |
-| [solutions/499.cpp](solutions/499.cpp) | c++ | 401 B |
-| [solutions/500.cpp](solutions/500.cpp) | c++ | 1281 B |
-| [solutions/501.cpp](solutions/501.cpp) | c++ | 568 B |
-| [solutions/502.cpp](solutions/502.cpp) | c++ | 815 B |
-| [solutions/503.cpp](solutions/503.cpp) | c++ | 582 B |
-| [solutions/504.cpp](solutions/504.cpp) | c++ | 1582 B |
-| [solutions/505.cpp](solutions/505.cpp) | c++ | 971 B |
-| [solutions/506.cpp](solutions/506.cpp) | c++ | 1108 B |
-| [solutions/507.cpp](solutions/507.cpp) | c++ | 1359 B |
-| [solutions/508.cpp](solutions/508.cpp) | c++ | 1610 B |
-| [solutions/509.cpp](solutions/509.cpp) | c++ | 1162 B |
-| [solutions/510.cpp](solutions/510.cpp) | c++ | 1398 B |
-| [solutions/511.cpp](solutions/511.cpp) | c++ | 827 B |
-| [solutions/512.cpp](solutions/512.cpp) | c++ | 913 B |
-| [solutions/513.cpp](solutions/513.cpp) | c++ | 561 B |
-| [solutions/514.cpp](solutions/514.cpp) | c++ | 821 B |
-| [solutions/515.cpp](solutions/515.cpp) | c++ | 3309 B |
-| [solutions/516.cpp](solutions/516.cpp) | c++ | 1105 B |
-| [solutions/517.cpp](solutions/517.cpp) | c++ | 1090 B |
-| [solutions/518.cpp](solutions/518.cpp) | c++ | 615 B |
-| [solutions/519.cpp](solutions/519.cpp) | c++ | 1567 B |
-| [solutions/520.cpp](solutions/520.cpp) | c++ | 1055 B |
-| [solutions/521.cpp](solutions/521.cpp) | c++ | 831 B |
-| [solutions/522.cpp](solutions/522.cpp) | c++ | 670 B |
-| [solutions/523.cpp](solutions/523.cpp) | c++ | 595 B |
-| [solutions/524.cpp](solutions/524.cpp) | c++ | 867 B |
-| [solutions/525.cpp](solutions/525.cpp) | c++ | 1195 B |
-| [solutions/526.cpp](solutions/526.cpp) | c++ | 1174 B |
-| [solutions/527.cpp](solutions/527.cpp) | c++ | 1360 B |
-| [solutions/528.cpp](solutions/528.cpp) | c++ | 2016 B |
-| [solutions/529.cpp](solutions/529.cpp) | c++ | 1548 B |
-| [solutions/530.cpp](solutions/530.cpp) | c++ | 457 B |
-| [solutions/531.cpp](solutions/531.cpp) | c++ | 1394 B |
-| [solutions/532.cpp](solutions/532.cpp) | c++ | 440 B |
-| [solutions/533.cpp](solutions/533.cpp) | c++ | 1188 B |
-| [solutions/534.cpp](solutions/534.cpp) | c++ | 1101 B |
-| [solutions/535.cpp](solutions/535.cpp) | c++ | 1185 B |
-| [solutions/536.cpp](solutions/536.cpp) | c++ | 1335 B |
-| [solutions/537.cpp](solutions/537.cpp) | c++ | 1291 B |
-| [solutions/538.cpp](solutions/538.cpp) | c++ | 2011 B |
-| [solutions/539.cpp](solutions/539.cpp) | c++ | 2517 B |
-| [solutions/540.cpp](solutions/540.cpp) | c++ | 1146 B |
-| [solutions/541.cpp](solutions/541.cpp) | c++ | 939 B |
-| [solutions/542.cpp](solutions/542.cpp) | c++ | 849 B |
-| [solutions/543.cpp](solutions/543.cpp) | c++ | 1922 B |
-| [solutions/544.cpp](solutions/544.cpp) | c++ | 1209 B |
-| [solutions/545.cpp](solutions/545.cpp) | c++ | 1615 B |
-| [solutions/547.cpp](solutions/547.cpp) | c++ | 1666 B |
-| [solutions/548.cpp](solutions/548.cpp) | c++ | 702 B |
-| [solutions/549.cpp](solutions/549.cpp) | c++ | 1010 B |
-| [solutions/550.cpp](solutions/550.cpp) | c++ | 1072 B |
-| [solutions/551.cpp](solutions/551.cpp) | c++ | 684 B |
-| [solutions/552.cpp](solutions/552.cpp) | c++ | 602 B |
-| [solutions/553.cpp](solutions/553.cpp) | c++ | 1385 B |
-| [solutions/554.cpp](solutions/554.cpp) | c++ | 633 B |
-| [solutions/555.cpp](solutions/555.cpp) | c++ | 990 B |
-| [solutions/556.cpp](solutions/556.cpp) | c++ | 1157 B |
-| [solutions/557.cpp](solutions/557.cpp) | c++ | 1146 B |
-| [solutions/558.cpp](solutions/558.cpp) | c++ | 1140 B |
-| [solutions/559.cpp](solutions/559.cpp) | c++ | 662 B |
-| [solutions/560.cpp](solutions/560.cpp) | c++ | 721 B |
-| [solutions/561.cpp](solutions/561.cpp) | c++ | 986 B |
-| [solutions/562.cpp](solutions/562.cpp) | c++ | 1150 B |
-| [solutions/563.cpp](solutions/563.cpp) | c++ | 633 B |
-| [solutions/564.cpp](solutions/564.cpp) | c++ | 1128 B |
-| [solutions/565.cpp](solutions/565.cpp) | c++ | 493 B |
-| [solutions/566.cpp](solutions/566.cpp) | c++ | 1989 B |
-| [solutions/567.cpp](solutions/567.cpp) | c++ | 1989 B |
-| [solutions/568.cpp](solutions/568.cpp) | c++ | 1200 B |
-| [solutions/569.cpp](solutions/569.cpp) | c++ | 735 B |
-| [solutions/570.cpp](solutions/570.cpp) | c++ | 1199 B |
-| [solutions/571.cpp](solutions/571.cpp) | c++ | 1410 B |
-| [solutions/572.cpp](solutions/572.cpp) | c++ | 1209 B |
-| [solutions/573.cpp](solutions/573.cpp) | c++ | 1580 B |
-| [solutions/574.cpp](solutions/574.cpp) | c++ | 1363 B |
-| [solutions/575.cpp](solutions/575.cpp) | c++ | 1620 B |
-| [solutions/576.cpp](solutions/576.cpp) | c++ | 1717 B |
-| [solutions/577.cpp](solutions/577.cpp) | c++ | 1546 B |
-| [solutions/578.cpp](solutions/578.cpp) | c++ | 1437 B |
-| [solutions/579.cpp](solutions/579.cpp) | c++ | 1719 B |
-| [solutions/580.cpp](solutions/580.cpp) | c++ | 1116 B |
-| [solutions/581.cpp](solutions/581.cpp) | c++ | 475 B |
-| [solutions/582.cpp](solutions/582.cpp) | c++ | 1210 B |
-| [solutions/583.cpp](solutions/583.cpp) | c++ | 1007 B |
-| [solutions/584.cpp](solutions/584.cpp) | c++ | 2332 B |
-| [solutions/585.cpp](solutions/585.cpp) | c++ | 2047 B |
-| [solutions/586.cpp](solutions/586.cpp) | c++ | 814 B |
-| [solutions/587.cpp](solutions/587.cpp) | c++ | 1091 B |
-| [solutions/588.cpp](solutions/588.cpp) | c++ | 787 B |
-| [solutions/589.cpp](solutions/589.cpp) | c++ | 705 B |
-| [solutions/590.cpp](solutions/590.cpp) | c++ | 779 B |
-| [solutions/592.cpp](solutions/592.cpp) | c++ | 1206 B |
-| [solutions/593.cpp](solutions/593.cpp) | c++ | 1685 B |
-| [solutions/594.cpp](solutions/594.cpp) | c++ | 1505 B |
-| [solutions/597.cpp](solutions/597.cpp) | c++ | 1693 B |
-| [solutions/598.cpp](solutions/598.cpp) | c++ | 1012 B |
-| [solutions/599.cpp](solutions/599.cpp) | c++ | 1045 B |
-| [solutions/600.cpp](solutions/600.cpp) | c++ | 885 B |
-| [solutions/601.cpp](solutions/601.cpp) | c++ | 1246 B |
-| [solutions/602.cpp](solutions/602.cpp) | c++ | 1760 B |
-| [solutions/603.cpp](solutions/603.cpp) | c++ | 3083 B |
-| [solutions/604.cpp](solutions/604.cpp) | c++ | 1600 B |
-| [solutions/605.cpp](solutions/605.cpp) | c++ | 1511 B |
-| [solutions/606.cpp](solutions/606.cpp) | c++ | 1617 B |
-| [solutions/607.cpp](solutions/607.cpp) | c++ | 2929 B |
-| [solutions/608.cpp](solutions/608.cpp) | c++ | 3217 B |
-| [solutions/609.cpp](solutions/609.cpp) | c++ | 4645 B |
-| [solutions/610.cpp](solutions/610.cpp) | c++ | 4745 B |
-| [solutions/611.cpp](solutions/611.cpp) | c++ | 4016 B |
-| [solutions/612.cpp](solutions/612.cpp) | c++ | 2817 B |
-| [solutions/613.cpp](solutions/613.cpp) | c++ | 2587 B |
-| [solutions/614.cpp](solutions/614.cpp) | c++ | 3382 B |
-| [solutions/615.cpp](solutions/615.cpp) | c++ | 1421 B |
-| [solutions/616.cpp](solutions/616.cpp) | c++ | 1249 B |
-| [solutions/617.cpp](solutions/617.cpp) | c++ | 2356 B |
-| [solutions/618.cpp](solutions/618.cpp) | c++ | 928 B |
-| [solutions/619.cpp](solutions/619.cpp) | c++ | 995 B |
-| [solutions/620.cpp](solutions/620.cpp) | c++ | 1737 B |
-| [solutions/621.cpp](solutions/621.cpp) | c++ | 3452 B |
-| [solutions/623.cpp](solutions/623.cpp) | c++ | 3027 B |
-| [solutions/624.cpp](solutions/624.cpp) | c++ | 11463 B |
-| [solutions/625.cpp](solutions/625.cpp) | c++ | 1544 B |
-| [solutions/626.cpp](solutions/626.cpp) | c++ | 1700 B |
-| [solutions/627.cpp](solutions/627.cpp) | c++ | 4410 B |
-| [solutions/628.cpp](solutions/628.cpp) | c++ | 8323 B |
-| [solutions/629.cpp](solutions/629.cpp) | c++ | 2719 B |
-| [solutions/630.cpp](solutions/630.cpp) | c++ | 3082 B |
-| [solutions/631.cpp](solutions/631.cpp) | c++ | 1511 B |
-| [solutions/632.cpp](solutions/632.cpp) | c++ | 1878 B |
-| [solutions/633.cpp](solutions/633.cpp) | c++ | 4916 B |
-| [solutions/634.cpp](solutions/634.cpp) | c++ | 3242 B |
-| [solutions/635.cpp](solutions/635.cpp) | c++ | 3864 B |
-| [solutions/636.cpp](solutions/636.cpp) | c++ | 5829 B |
-| [solutions/637.cpp](solutions/637.cpp) | c++ | 4200 B |
-| [solutions/638.cpp](solutions/638.cpp) | c++ | 1508 B |
-| [solutions/639.cpp](solutions/639.cpp) | c++ | 2144 B |
-| [solutions/640.cpp](solutions/640.cpp) | c++ | 1960 B |
-| [solutions/641.cpp](solutions/641.cpp) | c++ | 1222 B |
-| [solutions/642.cpp](solutions/642.cpp) | c++ | 13024 B |
-| [solutions/643.cpp](solutions/643.cpp) | c++ | 3008 B |
-| [solutions/644.cpp](solutions/644.cpp) | c++ | 1360 B |
-| [solutions/645.cpp](solutions/645.cpp) | c++ | 1250 B |
-| [solutions/646.cpp](solutions/646.cpp) | c++ | 1728 B |
-| [solutions/647.cpp](solutions/647.cpp) | c++ | 493 B |
-| [solutions/648.cpp](solutions/648.cpp) | c++ | 1849 B |
-| [solutions/649.cpp](solutions/649.cpp) | c++ | 719 B |
-| [solutions/650.cpp](solutions/650.cpp) | c++ | 1190 B |
-| [solutions/651.cpp](solutions/651.cpp) | c++ | 1486 B |
-| [solutions/652.cpp](solutions/652.cpp) | c++ | 1010 B |
-| [solutions/653.cpp](solutions/653.cpp) | c++ | 1315 B |
-| [solutions/654.cpp](solutions/654.cpp) | c++ | 940 B |
-| [solutions/655.cpp](solutions/655.cpp) | c++ | 1044 B |
-| [solutions/656.cpp](solutions/656.cpp) | c++ | 1140 B |
-| [solutions/657.cpp](solutions/657.cpp) | c++ | 821 B |
-| [solutions/658.cpp](solutions/658.cpp) | c++ | 3504 B |
-| [solutions/659.cpp](solutions/659.cpp) | c++ | 871 B |
-| [solutions/660.cpp](solutions/660.cpp) | c++ | 1217 B |
-| [solutions/661.cpp](solutions/661.cpp) | c++ | 1496 B |
-| [solutions/662.cpp](solutions/662.cpp) | c++ | 1718 B |
-| [solutions/663.cpp](solutions/663.cpp) | c++ | 938 B |
-| [solutions/664.cpp](solutions/664.cpp) | c++ | 1081 B |
-| [solutions/665.cpp](solutions/665.cpp) | c++ | 1040 B |
-| [solutions/666.cpp](solutions/666.cpp) | c++ | 2185 B |
-| [solutions/667.cpp](solutions/667.cpp) | c++ | 1535 B |
-| [solutions/668.cpp](solutions/668.cpp) | c++ | 1457 B |
-| [solutions/669.cpp](solutions/669.cpp) | c++ | 2456 B |
-| [solutions/670.cpp](solutions/670.cpp) | c++ | 1912 B |
-| [solutions/671.cpp](solutions/671.cpp) | c++ | 2611 B |
-| [solutions/672.cpp](solutions/672.cpp) | c++ | 1391 B |
-| [solutions/672_2.cpp](solutions/672_2.cpp) | c++ | 1047 B |
-| [solutions/673.cpp](solutions/673.cpp) | c++ | 2108 B |
-| [solutions/673_2.cpp](solutions/673_2.cpp) | c++ | 1199 B |
-| [solutions/674.cpp](solutions/674.cpp) | c++ | 1542 B |
-| [solutions/674_2.cpp](solutions/674_2.cpp) | c++ | 2321 B |
-| [solutions/675.cpp](solutions/675.cpp) | c++ | 2400 B |
-| [solutions/675_2.cpp](solutions/675_2.cpp) | c++ | 1772 B |
-| [solutions/676.cpp](solutions/676.cpp) | c++ | 1387 B |
-| [solutions/676_2.cpp](solutions/676_2.cpp) | c++ | 1429 B |
-| [solutions/677.cpp](solutions/677.cpp) | c++ | 2199 B |
-| [solutions/677_2.cpp](solutions/677_2.cpp) | c++ | 1398 B |
-| [solutions/678.cpp](solutions/678.cpp) | c++ | 580 B |
-| [solutions/678_2.cpp](solutions/678_2.cpp) | c++ | 1264 B |
-| [solutions/679.cpp](solutions/679.cpp) | c++ | 600 B |
-| [solutions/679_2.cpp](solutions/679_2.cpp) | c++ | 581 B |
-| [solutions/680.cpp](solutions/680.cpp) | c++ | 730 B |
-| [solutions/680_2.cpp](solutions/680_2.cpp) | c++ | 1245 B |
-| [solutions/681.cpp](solutions/681.cpp) | c++ | 594 B |
-| [solutions/681_2.cpp](solutions/681_2.cpp) | c++ | 734 B |
-| [solutions/682.cpp](solutions/682.cpp) | c++ | 1518 B |
-| [solutions/682_2.cpp](solutions/682_2.cpp) | c++ | 1643 B |
-| [solutions/683.cpp](solutions/683.cpp) | c++ | 1456 B |
-| [solutions/683_2.cpp](solutions/683_2.cpp) | c++ | 1282 B |
-| [solutions/684.cpp](solutions/684.cpp) | c++ | 2003 B |
-| [solutions/684_2.cpp](solutions/684_2.cpp) | c++ | 900 B |
-| [solutions/685.cpp](solutions/685.cpp) | c++ | 1102 B |
-| [solutions/685_2.cpp](solutions/685_2.cpp) | c++ | 814 B |
-| [solutions/686.cpp](solutions/686.cpp) | c++ | 601 B |
-| [solutions/686_2.cpp](solutions/686_2.cpp) | c++ | 2562 B |
-| [solutions/687.cpp](solutions/687.cpp) | c++ | 1221 B |
-| [solutions/687_2.cpp](solutions/687_2.cpp) | c++ | 1392 B |
-| [solutions/688.cpp](solutions/688.cpp) | c++ | 145 B |
-| [solutions/688_2.cpp](solutions/688_2.cpp) | c++ | 935 B |
-| [solutions/689_2.cpp](solutions/689_2.cpp) | c++ | 1013 B |
-| [solutions/690_2.cpp](solutions/690_2.cpp) | c++ | 1513 B |
-| [solutions/691_2.cpp](solutions/691_2.cpp) | c++ | 1597 B |
-| [solutions/692_2.cpp](solutions/692_2.cpp) | c++ | 1042 B |
-| [solutions/693_2.cpp](solutions/693_2.cpp) | c++ | 2356 B |
-| [solutions/694.cpp](solutions/694.cpp) | c++ | 727 B |
-| [solutions/695.cpp](solutions/695.cpp) | c++ | 831 B |
-| [solutions/696.cpp](solutions/696.cpp) | c++ | 895 B |
-| [solutions/697.cpp](solutions/697.cpp) | c++ | 795 B |
-| [solutions/698.cpp](solutions/698.cpp) | c++ | 862 B |
-| [solutions/699.cpp](solutions/699.cpp) | c++ | 1656 B |
-| [solutions/700.cpp](solutions/700.cpp) | c++ | 1071 B |
-| [solutions/701.cpp](solutions/701.cpp) | c++ | 2600 B |
-| [solutions/702.cpp](solutions/702.cpp) | c++ | 3049 B |
-| [solutions/703.cpp](solutions/703.cpp) | c++ | 2427 B |
-| [solutions/704.cpp](solutions/704.cpp) | c++ | 2152 B |
-| [solutions/705.cpp](solutions/705.cpp) | c++ | 1098 B |
-| [solutions/706.cpp](solutions/706.cpp) | c++ | 1069 B |
-| [solutions/707.cpp](solutions/707.cpp) | c++ | 706 B |
-| [solutions/708.cpp](solutions/708.cpp) | c++ | 1793 B |
-| [solutions/709.cpp](solutions/709.cpp) | c++ | 1611 B |
-| [solutions/710.cpp](solutions/710.cpp) | c++ | 916 B |
-| [solutions/711.cpp](solutions/711.cpp) | c++ | 904 B |
-| [solutions/712.cpp](solutions/712.cpp) | c++ | 1932 B |
-| [solutions/713.cpp](solutions/713.cpp) | c++ | 1012 B |
-| [solutions/714.cpp](solutions/714.cpp) | c++ | 2482 B |
-| [solutions/715.cpp](solutions/715.cpp) | c++ | 1131 B |
-| [solutions/716.cpp](solutions/716.cpp) | c++ | 1261 B |
-| [solutions/717.cpp](solutions/717.cpp) | c++ | 1413 B |
-| [solutions/718.cpp](solutions/718.cpp) | c++ | 2370 B |
-| [solutions/719.cpp](solutions/719.cpp) | c++ | 934 B |
-| [solutions/720.cpp](solutions/720.cpp) | c++ | 1097 B |
-| [solutions/721.cpp](solutions/721.cpp) | c++ | 1308 B |
-| [solutions/722.cpp](solutions/722.cpp) | c++ | 1255 B |
-| [solutions/723.cpp](solutions/723.cpp) | c++ | 1145 B |
-| [solutions/724.cpp](solutions/724.cpp) | c++ | 1137 B |
-| [solutions/725.cpp](solutions/725.cpp) | c++ | 1846 B |
-| [solutions/726.cpp](solutions/726.cpp) | c++ | 1130 B |
-| [solutions/727.cpp](solutions/727.cpp) | c++ | 2293 B |
-| [solutions/729.cpp](solutions/729.cpp) | c++ | 1132 B |
-| [solutions/730.cpp](solutions/730.cpp) | c++ | 545 B |
-| [solutions/731.cpp](solutions/731.cpp) | c++ | 2086 B |
-| [solutions/732.cpp](solutions/732.cpp) | c++ | 1023 B |
-| [solutions/733.cpp](solutions/733.cpp) | c++ | 1133 B |
-| [solutions/734.cpp](solutions/734.cpp) | c++ | 2290 B |
-| [solutions/735.cpp](solutions/735.cpp) | c++ | 1015 B |
-| [solutions/736.cpp](solutions/736.cpp) | c++ | 1100 B |
-| [solutions/737.cpp](solutions/737.cpp) | c++ | 2376 B |
-| [solutions/738.cpp](solutions/738.cpp) | c++ | 2209 B |
-| [solutions/739.cpp](solutions/739.cpp) | c++ | 1593 B |
-| [solutions/740.cpp](solutions/740.cpp) | c++ | 1303 B |
-| [solutions/742.cpp](solutions/742.cpp) | c++ | 961 B |
-| [solutions/743.cpp](solutions/743.cpp) | c++ | 3653 B |
-| [solutions/744.cpp](solutions/744.cpp) | c++ | 662 B |
-| [solutions/745.cpp](solutions/745.cpp) | c++ | 760 B |
-| [solutions/746.cpp](solutions/746.cpp) | c++ | 680 B |
-| [solutions/747.java](solutions/747.java) | c++ | 565 B |
-| [solutions/748.cpp](solutions/748.cpp) | c++ | 1855 B |
-| [solutions/749.cpp](solutions/749.cpp) | c++ | 4409 B |
-| [solutions/750.cpp](solutions/750.cpp) | c++ | 655 B |
-| [solutions/751.cpp](solutions/751.cpp) | c++ | 1512 B |
-| [solutions/752.cpp](solutions/752.cpp) | c++ | 2269 B |
-| [solutions/753.cpp](solutions/753.cpp) | c++ | 1437 B |
-| [solutions/754.cpp](solutions/754.cpp) | c++ | 1459 B |
-| [solutions/755.cpp](solutions/755.cpp) | c++ | 1807 B |
-| [solutions/756.cpp](solutions/756.cpp) | c++ | 1794 B |
-| [solutions/757.cpp](solutions/757.cpp) | c++ | 709 B |
-| [solutions/758.cpp](solutions/758.cpp) | c++ | 1656 B |
-| [solutions/759.cpp](solutions/759.cpp) | c++ | 1557 B |
-| [solutions/760.cpp](solutions/760.cpp) | c++ | 886 B |
-| [solutions/761.cpp](solutions/761.cpp) | c++ | 1114 B |
-| [solutions/762.cpp](solutions/762.cpp) | c++ | 600 B |
-| [solutions/763.cpp](solutions/763.cpp) | c++ | 2085 B |
-| [solutions/764.cpp](solutions/764.cpp) | c++ | 1243 B |
-| [solutions/765.cpp](solutions/765.cpp) | c++ | 735 B |
-| [solutions/766.cpp](solutions/766.cpp) | c++ | 1973 B |
-| [solutions/767.cpp](solutions/767.cpp) | c++ | 1497 B |
-| [solutions/768.cpp](solutions/768.cpp) | c++ | 379 B |
-| [solutions/769.cpp](solutions/769.cpp) | c++ | 994 B |
-| [solutions/770.cpp](solutions/770.cpp) | c++ | 1243 B |
-| [solutions/771.cpp](solutions/771.cpp) | c++ | 782 B |
-| [solutions/772.cpp](solutions/772.cpp) | c++ | 639 B |
-| [solutions/773.cpp](solutions/773.cpp) | c++ | 2370 B |
-| [solutions/774.cpp](solutions/774.cpp) | c++ | 1373 B |
-| [solutions/775.cpp](solutions/775.cpp) | c++ | 1569 B |
-| [solutions/776.cpp](solutions/776.cpp) | c++ | 1063 B |
-| [solutions/777.cpp](solutions/777.cpp) | c++ | 1157 B |
-| [solutions/778.cpp](solutions/778.cpp) | c++ | 691 B |
-| [solutions/779.cpp](solutions/779.cpp) | c++ | 555 B |
-| [solutions/780.cpp](solutions/780.cpp) | c++ | 1616 B |
-| [solutions/781.cpp](solutions/781.cpp) | c++ | 1746 B |
-| [solutions/782.cpp](solutions/782.cpp) | c++ | 581 B |
-| [solutions/783.cpp](solutions/783.cpp) | c++ | 1533 B |
-| [solutions/784.cpp](solutions/784.cpp) | c++ | 1541 B |
-| [solutions/785.cpp](solutions/785.cpp) | c++ | 1103 B |
-| [solutions/786.cpp](solutions/786.cpp) | c++ | 1668 B |
-| [solutions/787.cpp](solutions/787.cpp) | c++ | 949 B |
-| [solutions/788.cpp](solutions/788.cpp) | c++ | 714 B |
-| [solutions/789.cpp](solutions/789.cpp) | c++ | 969 B |
-| [solutions/790.cpp](solutions/790.cpp) | c++ | 926 B |
-| [solutions/791.cpp](solutions/791.cpp) | c++ | 3058 B |
-| [solutions/792.cpp](solutions/792.cpp) | c++ | 1164 B |
-| [solutions/794.cpp](solutions/794.cpp) | c++ | 2681 B |
-| [solutions/795.cpp](solutions/795.cpp) | c++ | 1212 B |
-| [solutions/796.cpp](solutions/796.cpp) | c++ | 1559 B |
-| [solutions/797.cpp](solutions/797.cpp) | c++ | 584 B |
-| [solutions/798.cpp](solutions/798.cpp) | c++ | 3682 B |
-| [solutions/799.cpp](solutions/799.cpp) | c++ | 790 B |
-| [solutions/800.cpp](solutions/800.cpp) | c++ | 1492 B |
-| [solutions/801.cpp](solutions/801.cpp) | c++ | 1105 B |
-| [solutions/802.cpp](solutions/802.cpp) | c++ | 2617 B |
-| [solutions/803.cpp](solutions/803.cpp) | c++ | 3580 B |
-| [solutions/804.cpp](solutions/804.cpp) | c++ | 2740 B |
-| [solutions/805.cpp](solutions/805.cpp) | c++ | 2059 B |
-| [solutions/806.cpp](solutions/806.cpp) | javascript | 851 B |
-| [solutions/807.cpp](solutions/807.cpp) | c++ | 1520 B |
-| [solutions/808.cpp](solutions/808.cpp) | c++ | 2263 B |
-| [solutions/809.cpp](solutions/809.cpp) | c++ | 1297 B |
-| [solutions/810.cpp](solutions/810.cpp) | c++ | 1064 B |
-| [solutions/811.cpp](solutions/811.cpp) | c++ | 654 B |
-| [solutions/812.cpp](solutions/812.cpp) | c++ | 1141 B |
-| [solutions/813.cpp](solutions/813.cpp) | c++ | 928 B |
-| [solutions/814.cpp](solutions/814.cpp) | c++ | 1147 B |
-| [solutions/815.cpp](solutions/815.cpp) | c++ | 839 B |
-| [solutions/816.cpp](solutions/816.cpp) | c++ | 1426 B |
-| [solutions/817.cpp](solutions/817.cpp) | c++ | 1552 B |
-| [solutions/818.cpp](solutions/818.cpp) | c++ | 2770 B |
-| [solutions/819.cpp](solutions/819.cpp) | c++ | 758 B |
-| [solutions/820.cpp](solutions/820.cpp) | c++ | 680 B |
-| [solutions/821.cpp](solutions/821.cpp) | c++ | 1622 B |
-| [solutions/822.cpp](solutions/822.cpp) | c++ | 1508 B |
-| [solutions/823.cpp](solutions/823.cpp) | c++ | 2928 B |
-| [solutions/824.cpp](solutions/824.cpp) | c++ | 2155 B |
-| [solutions/825.cpp](solutions/825.cpp) | c++ | 1546 B |
-| [solutions/826.cpp](solutions/826.cpp) | c++ | 1115 B |
-| [solutions/827.cpp](solutions/827.cpp) | c++ | 2008 B |
-| [solutions/828.cpp](solutions/828.cpp) | c++ | 1819 B |
-| [solutions/829.cpp](solutions/829.cpp) | c++ | 2006 B |
-| [solutions/830.cpp](solutions/830.cpp) | c++ | 1352 B |
-| [solutions/831.cpp](solutions/831.cpp) | c++ | 1476 B |
-| [solutions/832.cpp](solutions/832.cpp) | c++ | 703 B |
-| [solutions/833.cpp](solutions/833.cpp) | c++ | 1665 B |
-| [solutions/834.cpp](solutions/834.cpp) | c++ | 2795 B |
-| [solutions/835.cpp](solutions/835.cpp) | c++ | 2146 B |
-| [solutions/836.cpp](solutions/836.cpp) | c++ | 1424 B |
-| [solutions/837.cpp](solutions/837.cpp) | c++ | 2622 B |
-| [solutions/838.cpp](solutions/838.cpp) | c++ | 2486 B |
-| [solutions/839.cpp](solutions/839.cpp) | c++ | 3218 B |
-| [solutions/840.cpp](solutions/840.cpp) | c++ | 1739 B |
-| [solutions/841.cpp](solutions/841.cpp) | c++ | 2331 B |
-| [solutions/842.cpp](solutions/842.cpp) | c++ | 2130 B |
-| [solutions/843.cpp](solutions/843.cpp) | c++ | 3604 B |
-| [solutions/844.cpp](solutions/844.cpp) | c++ | 1520 B |
-| [solutions/845.cpp](solutions/845.cpp) | c++ | 883 B |
-| [solutions/846.cpp](solutions/846.cpp) | c++ | 1052 B |
-| [solutions/847.cpp](solutions/847.cpp) | c++ | 816 B |
-| [solutions/848.cpp](solutions/848.cpp) | c++ | 1364 B |
-| [solutions/849.cpp](solutions/849.cpp) | c++ | 1210 B |
-| [solutions/850.cpp](solutions/850.cpp) | c++ | 1813 B |
-| [solutions/851.cpp](solutions/851.cpp) | c++ | 4668 B |
-| [solutions/853.cpp](solutions/853.cpp) | c++ | 2041 B |
-| [solutions/854.cpp](solutions/854.cpp) | c++ | 1563 B |
-| [solutions/855.cpp](solutions/855.cpp) | c++ | 1654 B |
-| [solutions/856.cpp](solutions/856.cpp) | c++ | 805 B |
-| [solutions/857.cpp](solutions/857.cpp) | c++ | 2521 B |
-| [solutions/858.cpp](solutions/858.cpp) | c++ | 1358 B |
-| [solutions/859.cpp](solutions/859.cpp) | javascript | 1077 B |
-| [solutions/860.cpp](solutions/860.cpp) | javascript | 3395 B |
-| [solutions/861.cpp](solutions/861.cpp) | javascript | 2617 B |
-| [solutions/862.cpp](solutions/862.cpp) | javascript | 2198 B |
-| [solutions/863.cpp](solutions/863.cpp) | javascript | 2357 B |
-| [solutions/864.cpp](solutions/864.cpp) | javascript | 1239 B |
-| [solutions/866.cpp](solutions/866.cpp) | javascript | 1977 B |
-| [solutions/867.cpp](solutions/867.cpp) | javascript | 1383 B |
-| [solutions/868.cpp](solutions/868.cpp) | javascript | 861 B |
-| [solutions/869.cpp](solutions/869.cpp) | javascript | 3126 B |
-| [solutions/870.cpp](solutions/870.cpp) | javascript | 1997 B |
-| [solutions/872.cpp](solutions/872.cpp) | javascript | 1466 B |
-| [solutions/873.cpp](solutions/873.cpp) | javascript | 881 B |
-| [solutions/874.cpp](solutions/874.cpp) | javascript | 1970 B |
-| [solutions/876.cpp](solutions/876.cpp) | javascript | 2485 B |
-| [solutions/877.cpp](solutions/877.cpp) | javascript | 780 B |
-| [solutions/878.cpp](solutions/878.cpp) | c++ | 1071 B |
-| [solutions/879.cpp](solutions/879.cpp) | c++ | 1267 B |
-| [solutions/880.cpp](solutions/880.cpp) | c++ | 1684 B |
-| [solutions/881.cpp](solutions/881.cpp) | c++ | 4200 B |
-| [solutions/882.cpp](solutions/882.cpp) | c++ | 2786 B |
-| [solutions/883.cpp](solutions/883.cpp) | c++ | 1619 B |
-| [solutions/884.cpp](solutions/884.cpp) | c++ | 944 B |
-| [solutions/885.cpp](solutions/885.cpp) | c++ | 3879 B |
-| [solutions/886.cpp](solutions/886.cpp) | c++ | 869 B |
-| [solutions/887.cpp](solutions/887.cpp) | c++ | 3283 B |
-| [solutions/888.cpp](solutions/888.cpp) | c++ | 992 B |
-| [solutions/889.cpp](solutions/889.cpp) | c++ | 1772 B |
-| [solutions/890.cpp](solutions/890.cpp) | c++ | 1241 B |
-| [solutions/891.cpp](solutions/891.cpp) | c++ | 1580 B |
-| [solutions/892.cpp](solutions/892.cpp) | c++ | 2237 B |
-| [solutions/893.cpp](solutions/893.cpp) | c++ | 1796 B |
-| [solutions/894.cpp](solutions/894.cpp) | c++ | 1809 B |
-| [solutions/895.cpp](solutions/895.cpp) | c++ | 1545 B |
-| [solutions/896.cpp](solutions/896.cpp) | c++ | 1250 B |
-| [solutions/897.cpp](solutions/897.cpp) | c++ | 1682 B |
-| [solutions/898.cpp](solutions/898.cpp) | c++ | 3116 B |
-| [solutions/899.cpp](solutions/899.cpp) | c++ | 1882 B |
-| [solutions/900.cpp](solutions/900.cpp) | javascript | 1882 B |
-| [solutions/901.cpp](solutions/901.cpp) | javascript | 3191 B |
-| [solutions/902.cpp](solutions/902.cpp) | javascript | 2128 B |
-| [solutions/903.cpp](solutions/903.cpp) | javascript | 1349 B |
-| [solutions/904.cpp](solutions/904.cpp) | javascript | 1160 B |
-| [solutions/905.cpp](solutions/905.cpp) | javascript | 2538 B |
-| [solutions/906.cpp](solutions/906.cpp) | javascript | 2652 B |
-| [solutions/907.cpp](solutions/907.cpp) | javascript | 1598 B |
-| [solutions/908.cpp](solutions/908.cpp) | javascript | 1064 B |
-| [solutions/909.cpp](solutions/909.cpp) | javascript | 1926 B |
-| [solutions/910.cpp](solutions/910.cpp) | javascript | 2157 B |
-| [solutions/911.cpp](solutions/911.cpp) | javascript | 1588 B |
-| [solutions/912.cpp](solutions/912.cpp) | javascript | 2191 B |
-| [solutions/913.cpp](solutions/913.cpp) | javascript | 1219 B |
-| [solutions/914.cpp](solutions/914.cpp) | javascript | 1411 B |
-| [solutions/915.cpp](solutions/915.cpp) | javascript | 1368 B |
-| [solutions/916.cpp](solutions/916.cpp) | javascript | 1755 B |
-| [solutions/917.cpp](solutions/917.cpp) | javascript | 857 B |
-| [solutions/918.cpp](solutions/918.cpp) | javascript | 3023 B |
-| [solutions/919.cpp](solutions/919.cpp) | javascript | 4788 B |
-| [solutions/920.cpp](solutions/920.cpp) | javascript | 2005 B |
-| [solutions/921.cpp](solutions/921.cpp) | javascript | 1386 B |
-| [solutions/923.cpp](solutions/923.cpp) | javascript | 1798 B |
-| [solutions/924.cpp](solutions/924.cpp) | javascript | 2014 B |
-| [solutions/926.cpp](solutions/926.cpp) | javascript | 1188 B |
-| [solutions/927.cpp](solutions/927.cpp) | javascript | 903 B |
-| [solutions/928.cpp](solutions/928.cpp) | javascript | 1711 B |
-| [solutions/929.cpp](solutions/929.cpp) | javascript | 1693 B |
-| [solutions/930.cpp](solutions/930.cpp) | javascript | 2857 B |
-| [solutions/931.cpp](solutions/931.cpp) | javascript | 1312 B |
-| [solutions/932.cpp](solutions/932.cpp) | javascript | 803 B |
-| [solutions/933.cpp](solutions/933.cpp) | javascript | 1545 B |
-| [solutions/934.cpp](solutions/934.cpp) | javascript | 2699 B |
-| [solutions/935.cpp](solutions/935.cpp) | javascript | 2061 B |
-| [solutions/936.cpp](solutions/936.cpp) | javascript | 1091 B |
-| [solutions/940.cpp](solutions/940.cpp) | javascript | 2355 B |
-| [solutions/941.cpp](solutions/941.cpp) | javascript | 494 B |
-| [solutions/942.cpp](solutions/942.cpp) | javascript | 3302 B |
-| [solutions/944.cpp](solutions/944.cpp) | javascript | 2881 B |
-| [solutions/945.cpp](solutions/945.cpp) | javascript | 1724 B |
-| [solutions/946.cpp](solutions/946.cpp) | javascript | 1844 B |
-| [solutions/947.cpp](solutions/947.cpp) | javascript | 734 B |
-| [solutions/948.cpp](solutions/948.cpp) | javascript | 2483 B |
-| [solutions/949.cpp](solutions/949.cpp) | javascript | 1157 B |
-| [solutions/950.cpp](solutions/950.cpp) | javascript | 1051 B |
-| [solutions/951.cpp](solutions/951.cpp) | javascript | 1135 B |
-| [solutions/952.cpp](solutions/952.cpp) | javascript | 439 B |
-| [solutions/953.cpp](solutions/953.cpp) | javascript | 3604 B |
-| [solutions/954.cpp](solutions/954.cpp) | javascript | 1287 B |
-| [solutions/955.cpp](solutions/955.cpp) | javascript | 591 B |
-| [solutions/956.cpp](solutions/956.cpp) | javascript | 725 B |
-| [solutions/957.cpp](solutions/957.cpp) | javascript | 724 B |
-| [solutions/958.cpp](solutions/958.cpp) | javascript | 2890 B |
-| [solutions/959.cpp](solutions/959.cpp) | javascript | 1477 B |
-| [solutions/960.cpp](solutions/960.cpp) | javascript | 761 B |
-| [solutions/961.cpp](solutions/961.cpp) | javascript | 1170 B |
-| [solutions/962.cpp](solutions/962.cpp) | javascript | 2897 B |
-| [solutions/963.cpp](solutions/963.cpp) | javascript | 1542 B |
-| [solutions/964.cpp](solutions/964.cpp) | javascript | 1064 B |
-| [solutions/965.cpp](solutions/965.cpp) | javascript | 2253 B |
-| [solutions/966.cpp](solutions/966.cpp) | javascript | 1336 B |
-| [solutions/968.cpp](solutions/968.cpp) | javascript | 941 B |
-| [solutions/969.cpp](solutions/969.cpp) | javascript | 1994 B |
-| [solutions/970.cpp](solutions/970.cpp) | javascript | 1738 B |
-| [solutions/971.cpp](solutions/971.cpp) | javascript | 1351 B |
-| [solutions/972.cpp](solutions/972.cpp) | javascript | 1534 B |
-| [solutions/973.cpp](solutions/973.cpp) | javascript | 2841 B |
-| [solutions/974.cpp](solutions/974.cpp) | javascript | 1231 B |
-| [solutions/975.cpp](solutions/975.cpp) | c++ | 1660 B |
-| [solutions/976.cpp](solutions/976.cpp) | javascript | 1629 B |
-| [solutions/977.cpp](solutions/977.cpp) | javascript | 2733 B |
-| [solutions/978.cpp](solutions/978.cpp) | javascript | 1911 B |
-| [solutions/979.cpp](solutions/979.cpp) | javascript | 1992 B |
-| [solutions/980.cpp](solutions/980.cpp) | javascript | 1406 B |
-| [solutions/981.cpp](solutions/981.cpp) | javascript | 931 B |
-| [solutions/982.cpp](solutions/982.cpp) | javascript | 2016 B |
-| [solutions/983.cpp](solutions/983.cpp) | javascript | 1182 B |
-| [solutions/984.cpp](solutions/984.cpp) | javascript | 1372 B |
-| [solutions/985.cpp](solutions/985.cpp) | javascript | 1609 B |
-| [solutions/986.cpp](solutions/986.cpp) | javascript | 750 B |
-| [solutions/987.cpp](solutions/987.cpp) | javascript | 617 B |
-| [solutions/988.cpp](solutions/988.cpp) | javascript | 1348 B |
-| [solutions/989.cpp](solutions/989.cpp) | javascript | 1517 B |
-| [solutions/990.cpp](solutions/990.cpp) | javascript | 6608 B |
-| [solutions/991.cpp](solutions/991.cpp) | javascript | 1314 B |
-| [solutions/992.cpp](solutions/992.cpp) | javascript | 2918 B |
-| [solutions/993.cpp](solutions/993.cpp) | javascript | 2518 B |
-| [solutions/994.cpp](solutions/994.cpp) | javascript | 2336 B |
-| [solutions/995.cpp](solutions/995.cpp) | javascript | 1267 B |
-| [solutions/996.cpp](solutions/996.cpp) | javascript | 1081 B |
-| [solutions/997.cpp](solutions/997.cpp) | javascript | 1285 B |
-| [solutions/998.cpp](solutions/998.cpp) | javascript | 1244 B |
-| [solutions/999.cpp](solutions/999.cpp) | javascript | 856 B |
-| [solutions/TPL003.cpp](solutions/TPL003.cpp) | c++ | 1297 B |
-| [solutions/TPL004.cpp](solutions/TPL004.cpp) | c++ | 1474 B |
-| [solutions/TPL005.cpp](solutions/TPL005.cpp) | c++ | 1728 B |
-| [solutions/TPL006.cpp](solutions/TPL006.cpp) | c++ | 1506 B |
-| [solutions/TPL007.cpp](solutions/TPL007.cpp) | c++ | 1090 B |
-| [solutions/TPL008.cpp](solutions/TPL008.cpp) | c++ | 1090 B |
-| [solutions/TPL009.cpp](solutions/TPL009.cpp) | c++ | 1261 B |
-| [solutions/TPL010.cpp](solutions/TPL010.cpp) | c++ | 1515 B |
+| 文件 | 大小 |
+| --- | --- |
+| [solutions/1001.cpp](solutions/1001.cpp) | 3817 B |
+| [solutions/1002.cpp](solutions/1002.cpp) | 4241 B |
+| [solutions/1003.cpp](solutions/1003.cpp) | 2858 B |
+| [solutions/1004.cpp](solutions/1004.cpp) | 1225 B |
+| [solutions/1005.cpp](solutions/1005.cpp) | 1164 B |
+| [solutions/1006.cpp](solutions/1006.cpp) | 1842 B |
+| [solutions/1007.cpp](solutions/1007.cpp) | 1189 B |
+| [solutions/1008.cpp](solutions/1008.cpp) | 1753 B |
+| [solutions/1009.cpp](solutions/1009.cpp) | 1783 B |
+| [solutions/15.cpp](solutions/15.cpp) | 799 B |
+| [solutions/16.cpp](solutions/16.cpp) | 851 B |
+| [solutions/200.cpp](solutions/200.cpp) | 586 B |
+| [solutions/201.cpp](solutions/201.cpp) | 494 B |
+| [solutions/202.cpp](solutions/202.cpp) | 731 B |
+| [solutions/203.cpp](solutions/203.cpp) | 525 B |
+| [solutions/204.cpp](solutions/204.cpp) | 1075 B |
+| [solutions/205.cpp](solutions/205.cpp) | 1802 B |
+| [solutions/207.cpp](solutions/207.cpp) | 998 B |
+| [solutions/208.cpp](solutions/208.cpp) | 646 B |
+| [solutions/209.cpp](solutions/209.cpp) | 512 B |
+| [solutions/210.cpp](solutions/210.cpp) | 1074 B |
+| [solutions/211.cpp](solutions/211.cpp) | 1470 B |
+| [solutions/212.cpp](solutions/212.cpp) | 1487 B |
+| [solutions/213.cpp](solutions/213.cpp) | 488 B |
+| [solutions/214.cpp](solutions/214.cpp) | 1281 B |
+| [solutions/215.cpp](solutions/215.cpp) | 997 B |
+| [solutions/216.cpp](solutions/216.cpp) | 454 B |
+| [solutions/218.cpp](solutions/218.cpp) | 1308 B |
+| [solutions/219.cpp](solutions/219.cpp) | 637 B |
+| [solutions/220.cpp](solutions/220.cpp) | 443 B |
+| [solutions/221.cpp](solutions/221.cpp) | 760 B |
+| [solutions/222.cpp](solutions/222.cpp) | 531 B |
+| [solutions/224.cpp](solutions/224.cpp) | 1589 B |
+| [solutions/225.cpp](solutions/225.cpp) | 834 B |
+| [solutions/226.cpp](solutions/226.cpp) | 733 B |
+| [solutions/227.cpp](solutions/227.cpp) | 568 B |
+| [solutions/228.cpp](solutions/228.cpp) | 1592 B |
+| [solutions/229.cpp](solutions/229.cpp) | 1032 B |
+| [solutions/230.cpp](solutions/230.cpp) | 1684 B |
+| [solutions/231.cpp](solutions/231.cpp) | 1691 B |
+| [solutions/232.cpp](solutions/232.cpp) | 1472 B |
+| [solutions/233.cpp](solutions/233.cpp) | 907 B |
+| [solutions/234.cpp](solutions/234.cpp) | 761 B |
+| [solutions/235.cpp](solutions/235.cpp) | 568 B |
+| [solutions/236.cpp](solutions/236.cpp) | 528 B |
+| [solutions/237.cpp](solutions/237.cpp) | 602 B |
+| [solutions/238.cpp](solutions/238.cpp) | 1326 B |
+| [solutions/239.cpp](solutions/239.cpp) | 817 B |
+| [solutions/240.cpp](solutions/240.cpp) | 1578 B |
+| [solutions/241.cpp](solutions/241.cpp) | 1938 B |
+| [solutions/242.cpp](solutions/242.cpp) | 1745 B |
+| [solutions/243.cpp](solutions/243.cpp) | 1009 B |
+| [solutions/244.cpp](solutions/244.cpp) | 1209 B |
+| [solutions/245.cpp](solutions/245.cpp) | 1842 B |
+| [solutions/246.cpp](solutions/246.cpp) | 3293 B |
+| [solutions/247.cpp](solutions/247.cpp) | 1679 B |
+| [solutions/248.cpp](solutions/248.cpp) | 849 B |
+| [solutions/249.cpp](solutions/249.cpp) | 912 B |
+| [solutions/250.cpp](solutions/250.cpp) | 1017 B |
+| [solutions/251.cpp](solutions/251.cpp) | 1313 B |
+| [solutions/252.cpp](solutions/252.cpp) | 1022 B |
+| [solutions/253.cpp](solutions/253.cpp) | 573 B |
+| [solutions/254.cpp](solutions/254.cpp) | 1897 B |
+| [solutions/255.cpp](solutions/255.cpp) | 1551 B |
+| [solutions/256.cpp](solutions/256.cpp) | 736 B |
+| [solutions/257.cpp](solutions/257.cpp) | 1211 B |
+| [solutions/258.cpp](solutions/258.cpp) | 574 B |
+| [solutions/259.cpp](solutions/259.cpp) | 918 B |
+| [solutions/260.cpp](solutions/260.cpp) | 718 B |
+| [solutions/261.cpp](solutions/261.cpp) | 1366 B |
+| [solutions/262.cpp](solutions/262.cpp) | 1274 B |
+| [solutions/263.cpp](solutions/263.cpp) | 856 B |
+| [solutions/265.cpp](solutions/265.cpp) | 1163 B |
+| [solutions/266.cpp](solutions/266.cpp) | 1178 B |
+| [solutions/267.cpp](solutions/267.cpp) | 1878 B |
+| [solutions/268.cpp](solutions/268.cpp) | 1430 B |
+| [solutions/269.cpp](solutions/269.cpp) | 1520 B |
+| [solutions/270.cpp](solutions/270.cpp) | 1402 B |
+| [solutions/271.cpp](solutions/271.cpp) | 1933 B |
+| [solutions/272.cpp](solutions/272.cpp) | 1315 B |
+| [solutions/273.cpp](solutions/273.cpp) | 481 B |
+| [solutions/274.cpp](solutions/274.cpp) | 2424 B |
+| [solutions/275.cpp](solutions/275.cpp) | 1677 B |
+| [solutions/276.cpp](solutions/276.cpp) | 3866 B |
+| [solutions/277.cpp](solutions/277.cpp) | 903 B |
+| [solutions/278.cpp](solutions/278.cpp) | 1496 B |
+| [solutions/279.cpp](solutions/279.cpp) | 1290 B |
+| [solutions/280.cpp](solutions/280.cpp) | 1957 B |
+| [solutions/281.cpp](solutions/281.cpp) | 638 B |
+| [solutions/282.cpp](solutions/282.cpp) | 597 B |
+| [solutions/283.cpp](solutions/283.cpp) | 622 B |
+| [solutions/284.cpp](solutions/284.cpp) | 1671 B |
+| [solutions/286.cpp](solutions/286.cpp) | 1172 B |
+| [solutions/287.cpp](solutions/287.cpp) | 616 B |
+| [solutions/288.cpp](solutions/288.cpp) | 963 B |
+| [solutions/289.cpp](solutions/289.cpp) | 4502 B |
+| [solutions/290.cpp](solutions/290.cpp) | 660 B |
+| [solutions/291.cpp](solutions/291.cpp) | 546 B |
+| [solutions/292.cpp](solutions/292.cpp) | 1073 B |
+| [solutions/293.cpp](solutions/293.cpp) | 866 B |
+| [solutions/294.cpp](solutions/294.cpp) | 1366 B |
+| [solutions/295.cpp](solutions/295.cpp) | 1371 B |
+| [solutions/296.cpp](solutions/296.cpp) | 1094 B |
+| [solutions/297.cpp](solutions/297.cpp) | 1820 B |
+| [solutions/298.cpp](solutions/298.cpp) | 1086 B |
+| [solutions/299.cpp](solutions/299.cpp) | 333 B |
+| [solutions/300.cpp](solutions/300.cpp) | 1039 B |
+| [solutions/301.cpp](solutions/301.cpp) | 1567 B |
+| [solutions/302.cpp](solutions/302.cpp) | 833 B |
+| [solutions/303.cpp](solutions/303.cpp) | 416 B |
+| [solutions/304.cpp](solutions/304.cpp) | 449 B |
+| [solutions/306.cpp](solutions/306.cpp) | 1113 B |
+| [solutions/307.cpp](solutions/307.cpp) | 1036 B |
+| [solutions/308.cpp](solutions/308.cpp) | 868 B |
+| [solutions/309.cpp](solutions/309.cpp) | 681 B |
+| [solutions/310.cpp](solutions/310.cpp) | 1764 B |
+| [solutions/311.cpp](solutions/311.cpp) | 555 B |
+| [solutions/312.cpp](solutions/312.cpp) | 2409 B |
+| [solutions/313.cpp](solutions/313.cpp) | 595 B |
+| [solutions/314.cpp](solutions/314.cpp) | 764 B |
+| [solutions/315.cpp](solutions/315.cpp) | 669 B |
+| [solutions/316.cpp](solutions/316.cpp) | 1167 B |
+| [solutions/317.cpp](solutions/317.cpp) | 1240 B |
+| [solutions/318.cpp](solutions/318.cpp) | 1553 B |
+| [solutions/319.cpp](solutions/319.cpp) | 1523 B |
+| [solutions/320.cpp](solutions/320.cpp) | 1762 B |
+| [solutions/321.cpp](solutions/321.cpp) | 1192 B |
+| [solutions/322.cpp](solutions/322.cpp) | 935 B |
+| [solutions/323.cpp](solutions/323.cpp) | 712 B |
+| [solutions/324.cpp](solutions/324.cpp) | 1662 B |
+| [solutions/325.cpp](solutions/325.cpp) | 682 B |
+| [solutions/326.cpp](solutions/326.cpp) | 688 B |
+| [solutions/327.cpp](solutions/327.cpp) | 1365 B |
+| [solutions/328.cpp](solutions/328.cpp) | 974 B |
+| [solutions/329.cpp](solutions/329.cpp) | 557 B |
+| [solutions/330.cpp](solutions/330.cpp) | 1010 B |
+| [solutions/331.cpp](solutions/331.cpp) | 1850 B |
+| [solutions/332.cpp](solutions/332.cpp) | 1150 B |
+| [solutions/333.cpp](solutions/333.cpp) | 705 B |
+| [solutions/334.cpp](solutions/334.cpp) | 1379 B |
+| [solutions/335.cpp](solutions/335.cpp) | 1103 B |
+| [solutions/336.cpp](solutions/336.cpp) | 828 B |
+| [solutions/337.cpp](solutions/337.cpp) | 948 B |
+| [solutions/338.cpp](solutions/338.cpp) | 670 B |
+| [solutions/339.cpp](solutions/339.cpp) | 1027 B |
+| [solutions/340.cpp](solutions/340.cpp) | 789 B |
+| [solutions/341.cpp](solutions/341.cpp) | 1226 B |
+| [solutions/342w.cpp](solutions/342w.cpp) | 1850 B |
+| [solutions/343.cpp](solutions/343.cpp) | 2824 B |
+| [solutions/344.cpp](solutions/344.cpp) | 1282 B |
+| [solutions/345.cpp](solutions/345.cpp) | 1560 B |
+| [solutions/345b.cpp](solutions/345b.cpp) | 1434 B |
+| [solutions/347.cpp](solutions/347.cpp) | 895 B |
+| [solutions/347_2.cpp](solutions/347_2.cpp) | 1952 B |
+| [solutions/348.cpp](solutions/348.cpp) | 2596 B |
+| [solutions/349.cpp](solutions/349.cpp) | 747 B |
+| [solutions/349_2.cpp](solutions/349_2.cpp) | 762 B |
+| [solutions/350.cpp](solutions/350.cpp) | 673 B |
+| [solutions/351.cpp](solutions/351.cpp) | 902 B |
+| [solutions/352.cpp](solutions/352.cpp) | 861 B |
+| [solutions/353.cpp](solutions/353.cpp) | 2289 B |
+| [solutions/354.cpp](solutions/354.cpp) | 1545 B |
+| [solutions/355.cpp](solutions/355.cpp) | 2987 B |
+| [solutions/356.cpp](solutions/356.cpp) | 315 B |
+| [solutions/357.cpp](solutions/357.cpp) | 1356 B |
+| [solutions/358.cpp](solutions/358.cpp) | 1394 B |
+| [solutions/359.cpp](solutions/359.cpp) | 1961 B |
+| [solutions/360.cpp](solutions/360.cpp) | 1829 B |
+| [solutions/361.cpp](solutions/361.cpp) | 1133 B |
+| [solutions/362.cpp](solutions/362.cpp) | 863 B |
+| [solutions/363.cpp](solutions/363.cpp) | 1169 B |
+| [solutions/364.cpp](solutions/364.cpp) | 761 B |
+| [solutions/365.cpp](solutions/365.cpp) | 1001 B |
+| [solutions/366.cpp](solutions/366.cpp) | 2319 B |
+| [solutions/367.cpp](solutions/367.cpp) | 1159 B |
+| [solutions/368.cpp](solutions/368.cpp) | 1732 B |
+| [solutions/369.cpp](solutions/369.cpp) | 870 B |
+| [solutions/370.cpp](solutions/370.cpp) | 831 B |
+| [solutions/371.cpp](solutions/371.cpp) | 1258 B |
+| [solutions/372.cpp](solutions/372.cpp) | 763 B |
+| [solutions/373.cpp](solutions/373.cpp) | 1081 B |
+| [solutions/374.cpp](solutions/374.cpp) | 426 B |
+| [solutions/375.cpp](solutions/375.cpp) | 415 B |
+| [solutions/376.cpp](solutions/376.cpp) | 1191 B |
+| [solutions/377.cpp](solutions/377.cpp) | 711 B |
+| [solutions/378.cpp](solutions/378.cpp) | 1247 B |
+| [solutions/379.cpp](solutions/379.cpp) | 835 B |
+| [solutions/380.cpp](solutions/380.cpp) | 642 B |
+| [solutions/381.cpp](solutions/381.cpp) | 563 B |
+| [solutions/382.cpp](solutions/382.cpp) | 949 B |
+| [solutions/383.cpp](solutions/383.cpp) | 1104 B |
+| [solutions/384.cpp](solutions/384.cpp) | 793 B |
+| [solutions/385.cpp](solutions/385.cpp) | 775 B |
+| [solutions/386.cpp](solutions/386.cpp) | 1161 B |
+| [solutions/387.cpp](solutions/387.cpp) | 1305 B |
+| [solutions/388.cpp](solutions/388.cpp) | 828 B |
+| [solutions/389.cpp](solutions/389.cpp) | 772 B |
+| [solutions/39.cpp](solutions/39.cpp) | 717 B |
+| [solutions/390.cpp](solutions/390.cpp) | 1286 B |
+| [solutions/391.cpp](solutions/391.cpp) | 804 B |
+| [solutions/392.cpp](solutions/392.cpp) | 994 B |
+| [solutions/393.cpp](solutions/393.cpp) | 1489 B |
+| [solutions/394.cpp](solutions/394.cpp) | 570 B |
+| [solutions/395.cpp](solutions/395.cpp) | 1489 B |
+| [solutions/396.cpp](solutions/396.cpp) | 952 B |
+| [solutions/397.cpp](solutions/397.cpp) | 418 B |
+| [solutions/398.cpp](solutions/398.cpp) | 626 B |
+| [solutions/399.cpp](solutions/399.cpp) | 1196 B |
+| [solutions/400.cpp](solutions/400.cpp) | 424 B |
+| [solutions/401.cpp](solutions/401.cpp) | 871 B |
+| [solutions/402.cpp](solutions/402.cpp) | 1165 B |
+| [solutions/403.cpp](solutions/403.cpp) | 1029 B |
+| [solutions/404.cpp](solutions/404.cpp) | 1018 B |
+| [solutions/405.cpp](solutions/405.cpp) | 536 B |
+| [solutions/406.cpp](solutions/406.cpp) | 1748 B |
+| [solutions/407.cpp](solutions/407.cpp) | 679 B |
+| [solutions/408.cpp](solutions/408.cpp) | 751 B |
+| [solutions/409.cpp](solutions/409.cpp) | 821 B |
+| [solutions/410.cpp](solutions/410.cpp) | 1104 B |
+| [solutions/411.cpp](solutions/411.cpp) | 725 B |
+| [solutions/412.cpp](solutions/412.cpp) | 861 B |
+| [solutions/413.cpp](solutions/413.cpp) | 363 B |
+| [solutions/414.cpp](solutions/414.cpp) | 1197 B |
+| [solutions/415.cpp](solutions/415.cpp) | 917 B |
+| [solutions/416.cpp](solutions/416.cpp) | 777 B |
+| [solutions/417.cpp](solutions/417.cpp) | 1412 B |
+| [solutions/418.cpp](solutions/418.cpp) | 585 B |
+| [solutions/419.cpp](solutions/419.cpp) | 685 B |
+| [solutions/420.cpp](solutions/420.cpp) | 1185 B |
+| [solutions/421.cpp](solutions/421.cpp) | 1524 B |
+| [solutions/422.cpp](solutions/422.cpp) | 967 B |
+| [solutions/423.cpp](solutions/423.cpp) | 1218 B |
+| [solutions/424.cpp](solutions/424.cpp) | 1375 B |
+| [solutions/425.cpp](solutions/425.cpp) | 1739 B |
+| [solutions/426.cpp](solutions/426.cpp) | 2131 B |
+| [solutions/427.cpp](solutions/427.cpp) | 554 B |
+| [solutions/428.cpp](solutions/428.cpp) | 969 B |
+| [solutions/429.cpp](solutions/429.cpp) | 1572 B |
+| [solutions/430.cpp](solutions/430.cpp) | 775 B |
+| [solutions/431.cpp](solutions/431.cpp) | 600 B |
+| [solutions/432.cpp](solutions/432.cpp) | 761 B |
+| [solutions/433.cpp](solutions/433.cpp) | 831 B |
+| [solutions/434.cpp](solutions/434.cpp) | 1211 B |
+| [solutions/435.cpp](solutions/435.cpp) | 918 B |
+| [solutions/436.cpp](solutions/436.cpp) | 1198 B |
+| [solutions/437.cpp](solutions/437.cpp) | 622 B |
+| [solutions/438.cpp](solutions/438.cpp) | 751 B |
+| [solutions/439.cpp](solutions/439.cpp) | 1398 B |
+| [solutions/440.cpp](solutions/440.cpp) | 901 B |
+| [solutions/441.cpp](solutions/441.cpp) | 629 B |
+| [solutions/442.cpp](solutions/442.cpp) | 1501 B |
+| [solutions/443.cpp](solutions/443.cpp) | 1028 B |
+| [solutions/444.cpp](solutions/444.cpp) | 823 B |
+| [solutions/446.cpp](solutions/446.cpp) | 2254 B |
+| [solutions/447.cpp](solutions/447.cpp) | 373 B |
+| [solutions/448.cpp](solutions/448.cpp) | 1698 B |
+| [solutions/449.cpp](solutions/449.cpp) | 788 B |
+| [solutions/450.cpp](solutions/450.cpp) | 508 B |
+| [solutions/451.cpp](solutions/451.cpp) | 2203 B |
+| [solutions/452.cpp](solutions/452.cpp) | 1046 B |
+| [solutions/453.cpp](solutions/453.cpp) | 1670 B |
+| [solutions/454.cpp](solutions/454.cpp) | 1962 B |
+| [solutions/455.cpp](solutions/455.cpp) | 789 B |
+| [solutions/456.cpp](solutions/456.cpp) | 1241 B |
+| [solutions/457.cpp](solutions/457.cpp) | 1800 B |
+| [solutions/458.cpp](solutions/458.cpp) | 1052 B |
+| [solutions/458b.cpp](solutions/458b.cpp) | 1054 B |
+| [solutions/459b.cpp](solutions/459b.cpp) | 1052 B |
+| [solutions/460.cpp](solutions/460.cpp) | 870 B |
+| [solutions/461.cpp](solutions/461.cpp) | 1072 B |
+| [solutions/462.cpp](solutions/462.cpp) | 998 B |
+| [solutions/463.cpp](solutions/463.cpp) | 1567 B |
+| [solutions/464.cpp](solutions/464.cpp) | 1185 B |
+| [solutions/465.cpp](solutions/465.cpp) | 1237 B |
+| [solutions/466.cpp](solutions/466.cpp) | 840 B |
+| [solutions/467.cpp](solutions/467.cpp) | 621 B |
+| [solutions/468.cpp](solutions/468.cpp) | 2976 B |
+| [solutions/469.cpp](solutions/469.cpp) | 1060 B |
+| [solutions/470.cpp](solutions/470.cpp) | 1041 B |
+| [solutions/471.cpp](solutions/471.cpp) | 336 B |
+| [solutions/472.cpp](solutions/472.cpp) | 1235 B |
+| [solutions/473.cpp](solutions/473.cpp) | 711 B |
+| [solutions/474.cpp](solutions/474.cpp) | 2135 B |
+| [solutions/475.cpp](solutions/475.cpp) | 803 B |
+| [solutions/476.cpp](solutions/476.cpp) | 2417 B |
+| [solutions/477.cpp](solutions/477.cpp) | 853 B |
+| [solutions/478.cpp](solutions/478.cpp) | 1048 B |
+| [solutions/479.cpp](solutions/479.cpp) | 1219 B |
+| [solutions/480.cpp](solutions/480.cpp) | 2938 B |
+| [solutions/481.cpp](solutions/481.cpp) | 837 B |
+| [solutions/482.cpp](solutions/482.cpp) | 1082 B |
+| [solutions/483.cpp](solutions/483.cpp) | 805 B |
+| [solutions/484.cpp](solutions/484.cpp) | 1732 B |
+| [solutions/485.cpp](solutions/485.cpp) | 671 B |
+| [solutions/486.cpp](solutions/486.cpp) | 904 B |
+| [solutions/487.cpp](solutions/487.cpp) | 804 B |
+| [solutions/488.cpp](solutions/488.cpp) | 856 B |
+| [solutions/489.cpp](solutions/489.cpp) | 1194 B |
+| [solutions/490.cpp](solutions/490.cpp) | 604 B |
+| [solutions/491.cpp](solutions/491.cpp) | 1130 B |
+| [solutions/492.cpp](solutions/492.cpp) | 1030 B |
+| [solutions/493.cpp](solutions/493.cpp) | 492 B |
+| [solutions/494.cpp](solutions/494.cpp) | 1500 B |
+| [solutions/495.cpp](solutions/495.cpp) | 784 B |
+| [solutions/496.cpp](solutions/496.cpp) | 1888 B |
+| [solutions/497.cpp](solutions/497.cpp) | 694 B |
+| [solutions/498.cpp](solutions/498.cpp) | 1107 B |
+| [solutions/499.cpp](solutions/499.cpp) | 401 B |
+| [solutions/500.cpp](solutions/500.cpp) | 1281 B |
+| [solutions/501.cpp](solutions/501.cpp) | 568 B |
+| [solutions/502.cpp](solutions/502.cpp) | 815 B |
+| [solutions/503.cpp](solutions/503.cpp) | 582 B |
+| [solutions/504.cpp](solutions/504.cpp) | 1582 B |
+| [solutions/505.cpp](solutions/505.cpp) | 971 B |
+| [solutions/506.cpp](solutions/506.cpp) | 1108 B |
+| [solutions/507.cpp](solutions/507.cpp) | 1359 B |
+| [solutions/508.cpp](solutions/508.cpp) | 1610 B |
+| [solutions/509.cpp](solutions/509.cpp) | 1162 B |
+| [solutions/510.cpp](solutions/510.cpp) | 1398 B |
+| [solutions/511.cpp](solutions/511.cpp) | 827 B |
+| [solutions/512.cpp](solutions/512.cpp) | 913 B |
+| [solutions/513.cpp](solutions/513.cpp) | 561 B |
+| [solutions/514.cpp](solutions/514.cpp) | 821 B |
+| [solutions/515.cpp](solutions/515.cpp) | 3309 B |
+| [solutions/516.cpp](solutions/516.cpp) | 1105 B |
+| [solutions/517.cpp](solutions/517.cpp) | 1090 B |
+| [solutions/518.cpp](solutions/518.cpp) | 615 B |
+| [solutions/519.cpp](solutions/519.cpp) | 1567 B |
+| [solutions/520.cpp](solutions/520.cpp) | 1055 B |
+| [solutions/521.cpp](solutions/521.cpp) | 831 B |
+| [solutions/522.cpp](solutions/522.cpp) | 670 B |
+| [solutions/523.cpp](solutions/523.cpp) | 595 B |
+| [solutions/524.cpp](solutions/524.cpp) | 867 B |
+| [solutions/525.cpp](solutions/525.cpp) | 1195 B |
+| [solutions/526.cpp](solutions/526.cpp) | 1174 B |
+| [solutions/527.cpp](solutions/527.cpp) | 1360 B |
+| [solutions/528.cpp](solutions/528.cpp) | 2016 B |
+| [solutions/529.cpp](solutions/529.cpp) | 1548 B |
+| [solutions/530.cpp](solutions/530.cpp) | 457 B |
+| [solutions/531.cpp](solutions/531.cpp) | 1394 B |
+| [solutions/532.cpp](solutions/532.cpp) | 440 B |
+| [solutions/533.cpp](solutions/533.cpp) | 1188 B |
+| [solutions/534.cpp](solutions/534.cpp) | 1101 B |
+| [solutions/535.cpp](solutions/535.cpp) | 1185 B |
+| [solutions/536.cpp](solutions/536.cpp) | 1335 B |
+| [solutions/537.cpp](solutions/537.cpp) | 1291 B |
+| [solutions/538.cpp](solutions/538.cpp) | 2011 B |
+| [solutions/539.cpp](solutions/539.cpp) | 2517 B |
+| [solutions/540.cpp](solutions/540.cpp) | 1146 B |
+| [solutions/541.cpp](solutions/541.cpp) | 939 B |
+| [solutions/542.cpp](solutions/542.cpp) | 849 B |
+| [solutions/543.cpp](solutions/543.cpp) | 1922 B |
+| [solutions/544.cpp](solutions/544.cpp) | 1209 B |
+| [solutions/545.cpp](solutions/545.cpp) | 1615 B |
+| [solutions/547.cpp](solutions/547.cpp) | 1666 B |
+| [solutions/548.cpp](solutions/548.cpp) | 702 B |
+| [solutions/549.cpp](solutions/549.cpp) | 1010 B |
+| [solutions/550.cpp](solutions/550.cpp) | 1072 B |
+| [solutions/551.cpp](solutions/551.cpp) | 684 B |
+| [solutions/552.cpp](solutions/552.cpp) | 602 B |
+| [solutions/553.cpp](solutions/553.cpp) | 1385 B |
+| [solutions/554.cpp](solutions/554.cpp) | 633 B |
+| [solutions/555.cpp](solutions/555.cpp) | 990 B |
+| [solutions/556.cpp](solutions/556.cpp) | 1157 B |
+| [solutions/557.cpp](solutions/557.cpp) | 1146 B |
+| [solutions/558.cpp](solutions/558.cpp) | 1140 B |
+| [solutions/559.cpp](solutions/559.cpp) | 662 B |
+| [solutions/560.cpp](solutions/560.cpp) | 721 B |
+| [solutions/561.cpp](solutions/561.cpp) | 986 B |
+| [solutions/562.cpp](solutions/562.cpp) | 1150 B |
+| [solutions/563.cpp](solutions/563.cpp) | 633 B |
+| [solutions/564.cpp](solutions/564.cpp) | 1128 B |
+| [solutions/565.cpp](solutions/565.cpp) | 493 B |
+| [solutions/566.cpp](solutions/566.cpp) | 1989 B |
+| [solutions/567.cpp](solutions/567.cpp) | 1989 B |
+| [solutions/568.cpp](solutions/568.cpp) | 1200 B |
+| [solutions/569.cpp](solutions/569.cpp) | 735 B |
+| [solutions/570.cpp](solutions/570.cpp) | 1199 B |
+| [solutions/571.cpp](solutions/571.cpp) | 1410 B |
+| [solutions/572.cpp](solutions/572.cpp) | 1209 B |
+| [solutions/573.cpp](solutions/573.cpp) | 1580 B |
+| [solutions/574.cpp](solutions/574.cpp) | 1363 B |
+| [solutions/575.cpp](solutions/575.cpp) | 1620 B |
+| [solutions/576.cpp](solutions/576.cpp) | 1717 B |
+| [solutions/577.cpp](solutions/577.cpp) | 1546 B |
+| [solutions/578.cpp](solutions/578.cpp) | 1437 B |
+| [solutions/579.cpp](solutions/579.cpp) | 1719 B |
+| [solutions/580.cpp](solutions/580.cpp) | 1116 B |
+| [solutions/581.cpp](solutions/581.cpp) | 475 B |
+| [solutions/582.cpp](solutions/582.cpp) | 1210 B |
+| [solutions/583.cpp](solutions/583.cpp) | 1007 B |
+| [solutions/584.cpp](solutions/584.cpp) | 2332 B |
+| [solutions/585.cpp](solutions/585.cpp) | 2047 B |
+| [solutions/586.cpp](solutions/586.cpp) | 814 B |
+| [solutions/587.cpp](solutions/587.cpp) | 1091 B |
+| [solutions/588.cpp](solutions/588.cpp) | 787 B |
+| [solutions/589.cpp](solutions/589.cpp) | 705 B |
+| [solutions/590.cpp](solutions/590.cpp) | 779 B |
+| [solutions/592.cpp](solutions/592.cpp) | 1206 B |
+| [solutions/593.cpp](solutions/593.cpp) | 1685 B |
+| [solutions/594.cpp](solutions/594.cpp) | 1505 B |
+| [solutions/597.cpp](solutions/597.cpp) | 1693 B |
+| [solutions/598.cpp](solutions/598.cpp) | 1012 B |
+| [solutions/599.cpp](solutions/599.cpp) | 1045 B |
+| [solutions/600.cpp](solutions/600.cpp) | 885 B |
+| [solutions/601.cpp](solutions/601.cpp) | 1246 B |
+| [solutions/602.cpp](solutions/602.cpp) | 1760 B |
+| [solutions/603.cpp](solutions/603.cpp) | 3083 B |
+| [solutions/604.cpp](solutions/604.cpp) | 1600 B |
+| [solutions/605.cpp](solutions/605.cpp) | 1511 B |
+| [solutions/606.cpp](solutions/606.cpp) | 1617 B |
+| [solutions/607.cpp](solutions/607.cpp) | 2929 B |
+| [solutions/608.cpp](solutions/608.cpp) | 3217 B |
+| [solutions/609.cpp](solutions/609.cpp) | 4645 B |
+| [solutions/610.cpp](solutions/610.cpp) | 4745 B |
+| [solutions/611.cpp](solutions/611.cpp) | 4016 B |
+| [solutions/612.cpp](solutions/612.cpp) | 2817 B |
+| [solutions/613.cpp](solutions/613.cpp) | 2587 B |
+| [solutions/614.cpp](solutions/614.cpp) | 3382 B |
+| [solutions/615.cpp](solutions/615.cpp) | 1421 B |
+| [solutions/616.cpp](solutions/616.cpp) | 1249 B |
+| [solutions/617.cpp](solutions/617.cpp) | 2356 B |
+| [solutions/618.cpp](solutions/618.cpp) | 928 B |
+| [solutions/619.cpp](solutions/619.cpp) | 995 B |
+| [solutions/620.cpp](solutions/620.cpp) | 1737 B |
+| [solutions/621.cpp](solutions/621.cpp) | 3452 B |
+| [solutions/623.cpp](solutions/623.cpp) | 3027 B |
+| [solutions/624.cpp](solutions/624.cpp) | 11463 B |
+| [solutions/625.cpp](solutions/625.cpp) | 1544 B |
+| [solutions/626.cpp](solutions/626.cpp) | 1700 B |
+| [solutions/627.cpp](solutions/627.cpp) | 4410 B |
+| [solutions/628.cpp](solutions/628.cpp) | 8323 B |
+| [solutions/629.cpp](solutions/629.cpp) | 2719 B |
+| [solutions/630.cpp](solutions/630.cpp) | 3082 B |
+| [solutions/631.cpp](solutions/631.cpp) | 1511 B |
+| [solutions/632.cpp](solutions/632.cpp) | 1878 B |
+| [solutions/633.cpp](solutions/633.cpp) | 4916 B |
+| [solutions/634.cpp](solutions/634.cpp) | 3242 B |
+| [solutions/635.cpp](solutions/635.cpp) | 3864 B |
+| [solutions/636.cpp](solutions/636.cpp) | 5829 B |
+| [solutions/637.cpp](solutions/637.cpp) | 4200 B |
+| [solutions/638.cpp](solutions/638.cpp) | 1508 B |
+| [solutions/639.cpp](solutions/639.cpp) | 2144 B |
+| [solutions/640.cpp](solutions/640.cpp) | 1960 B |
+| [solutions/641.cpp](solutions/641.cpp) | 1222 B |
+| [solutions/642.cpp](solutions/642.cpp) | 13024 B |
+| [solutions/643.cpp](solutions/643.cpp) | 3008 B |
+| [solutions/644.cpp](solutions/644.cpp) | 1360 B |
+| [solutions/645.cpp](solutions/645.cpp) | 1250 B |
+| [solutions/646.cpp](solutions/646.cpp) | 1728 B |
+| [solutions/647.cpp](solutions/647.cpp) | 493 B |
+| [solutions/648.cpp](solutions/648.cpp) | 1849 B |
+| [solutions/649.cpp](solutions/649.cpp) | 719 B |
+| [solutions/650.cpp](solutions/650.cpp) | 1190 B |
+| [solutions/651.cpp](solutions/651.cpp) | 1486 B |
+| [solutions/652.cpp](solutions/652.cpp) | 1010 B |
+| [solutions/653.cpp](solutions/653.cpp) | 1315 B |
+| [solutions/654.cpp](solutions/654.cpp) | 940 B |
+| [solutions/655.cpp](solutions/655.cpp) | 1044 B |
+| [solutions/656.cpp](solutions/656.cpp) | 1140 B |
+| [solutions/657.cpp](solutions/657.cpp) | 821 B |
+| [solutions/658.cpp](solutions/658.cpp) | 3504 B |
+| [solutions/659.cpp](solutions/659.cpp) | 871 B |
+| [solutions/660.cpp](solutions/660.cpp) | 1217 B |
+| [solutions/661.cpp](solutions/661.cpp) | 1496 B |
+| [solutions/662.cpp](solutions/662.cpp) | 1718 B |
+| [solutions/663.cpp](solutions/663.cpp) | 938 B |
+| [solutions/664.cpp](solutions/664.cpp) | 1081 B |
+| [solutions/665.cpp](solutions/665.cpp) | 1040 B |
+| [solutions/666.cpp](solutions/666.cpp) | 2185 B |
+| [solutions/667.cpp](solutions/667.cpp) | 1535 B |
+| [solutions/668.cpp](solutions/668.cpp) | 1457 B |
+| [solutions/669.cpp](solutions/669.cpp) | 2456 B |
+| [solutions/670.cpp](solutions/670.cpp) | 1912 B |
+| [solutions/671.cpp](solutions/671.cpp) | 2611 B |
+| [solutions/672.cpp](solutions/672.cpp) | 1391 B |
+| [solutions/672_2.cpp](solutions/672_2.cpp) | 1047 B |
+| [solutions/673.cpp](solutions/673.cpp) | 2108 B |
+| [solutions/673_2.cpp](solutions/673_2.cpp) | 1199 B |
+| [solutions/674.cpp](solutions/674.cpp) | 1542 B |
+| [solutions/674_2.cpp](solutions/674_2.cpp) | 2321 B |
+| [solutions/675.cpp](solutions/675.cpp) | 2400 B |
+| [solutions/675_2.cpp](solutions/675_2.cpp) | 1772 B |
+| [solutions/676.cpp](solutions/676.cpp) | 1387 B |
+| [solutions/676_2.cpp](solutions/676_2.cpp) | 1429 B |
+| [solutions/677.cpp](solutions/677.cpp) | 2199 B |
+| [solutions/677_2.cpp](solutions/677_2.cpp) | 1398 B |
+| [solutions/678.cpp](solutions/678.cpp) | 580 B |
+| [solutions/678_2.cpp](solutions/678_2.cpp) | 1264 B |
+| [solutions/679.cpp](solutions/679.cpp) | 600 B |
+| [solutions/679_2.cpp](solutions/679_2.cpp) | 581 B |
+| [solutions/680.cpp](solutions/680.cpp) | 730 B |
+| [solutions/680_2.cpp](solutions/680_2.cpp) | 1245 B |
+| [solutions/681.cpp](solutions/681.cpp) | 594 B |
+| [solutions/681_2.cpp](solutions/681_2.cpp) | 734 B |
+| [solutions/682.cpp](solutions/682.cpp) | 1518 B |
+| [solutions/682_2.cpp](solutions/682_2.cpp) | 1643 B |
+| [solutions/683.cpp](solutions/683.cpp) | 1456 B |
+| [solutions/683_2.cpp](solutions/683_2.cpp) | 1282 B |
+| [solutions/684.cpp](solutions/684.cpp) | 2003 B |
+| [solutions/684_2.cpp](solutions/684_2.cpp) | 900 B |
+| [solutions/685.cpp](solutions/685.cpp) | 1102 B |
+| [solutions/685_2.cpp](solutions/685_2.cpp) | 814 B |
+| [solutions/686.cpp](solutions/686.cpp) | 601 B |
+| [solutions/686_2.cpp](solutions/686_2.cpp) | 2562 B |
+| [solutions/687.cpp](solutions/687.cpp) | 1221 B |
+| [solutions/687_2.cpp](solutions/687_2.cpp) | 1392 B |
+| [solutions/688.cpp](solutions/688.cpp) | 145 B |
+| [solutions/688_2.cpp](solutions/688_2.cpp) | 935 B |
+| [solutions/689_2.cpp](solutions/689_2.cpp) | 1013 B |
+| [solutions/690_2.cpp](solutions/690_2.cpp) | 1513 B |
+| [solutions/691_2.cpp](solutions/691_2.cpp) | 1597 B |
+| [solutions/692_2.cpp](solutions/692_2.cpp) | 1042 B |
+| [solutions/693_2.cpp](solutions/693_2.cpp) | 2356 B |
+| [solutions/694.cpp](solutions/694.cpp) | 727 B |
+| [solutions/695.cpp](solutions/695.cpp) | 831 B |
+| [solutions/696.cpp](solutions/696.cpp) | 895 B |
+| [solutions/697.cpp](solutions/697.cpp) | 795 B |
+| [solutions/698.cpp](solutions/698.cpp) | 862 B |
+| [solutions/699.cpp](solutions/699.cpp) | 1656 B |
+| [solutions/700.cpp](solutions/700.cpp) | 1071 B |
+| [solutions/701.cpp](solutions/701.cpp) | 2600 B |
+| [solutions/702.cpp](solutions/702.cpp) | 3049 B |
+| [solutions/703.cpp](solutions/703.cpp) | 2427 B |
+| [solutions/704.cpp](solutions/704.cpp) | 2152 B |
+| [solutions/705.cpp](solutions/705.cpp) | 1098 B |
+| [solutions/706.cpp](solutions/706.cpp) | 1069 B |
+| [solutions/707.cpp](solutions/707.cpp) | 706 B |
+| [solutions/708.cpp](solutions/708.cpp) | 1793 B |
+| [solutions/709.cpp](solutions/709.cpp) | 1611 B |
+| [solutions/710.cpp](solutions/710.cpp) | 916 B |
+| [solutions/711.cpp](solutions/711.cpp) | 904 B |
+| [solutions/712.cpp](solutions/712.cpp) | 1932 B |
+| [solutions/713.cpp](solutions/713.cpp) | 1012 B |
+| [solutions/714.cpp](solutions/714.cpp) | 2482 B |
+| [solutions/715.cpp](solutions/715.cpp) | 1131 B |
+| [solutions/716.cpp](solutions/716.cpp) | 1261 B |
+| [solutions/717.cpp](solutions/717.cpp) | 1413 B |
+| [solutions/718.cpp](solutions/718.cpp) | 2370 B |
+| [solutions/719.cpp](solutions/719.cpp) | 934 B |
+| [solutions/720.cpp](solutions/720.cpp) | 1097 B |
+| [solutions/721.cpp](solutions/721.cpp) | 1308 B |
+| [solutions/722.cpp](solutions/722.cpp) | 1255 B |
+| [solutions/723.cpp](solutions/723.cpp) | 1145 B |
+| [solutions/724.cpp](solutions/724.cpp) | 1137 B |
+| [solutions/725.cpp](solutions/725.cpp) | 1846 B |
+| [solutions/726.cpp](solutions/726.cpp) | 1130 B |
+| [solutions/727.cpp](solutions/727.cpp) | 2293 B |
+| [solutions/729.cpp](solutions/729.cpp) | 1132 B |
+| [solutions/730.cpp](solutions/730.cpp) | 545 B |
+| [solutions/731.cpp](solutions/731.cpp) | 2086 B |
+| [solutions/732.cpp](solutions/732.cpp) | 1023 B |
+| [solutions/733.cpp](solutions/733.cpp) | 1133 B |
+| [solutions/734.cpp](solutions/734.cpp) | 2290 B |
+| [solutions/735.cpp](solutions/735.cpp) | 1015 B |
+| [solutions/736.cpp](solutions/736.cpp) | 1100 B |
+| [solutions/737.cpp](solutions/737.cpp) | 2376 B |
+| [solutions/738.cpp](solutions/738.cpp) | 2209 B |
+| [solutions/739.cpp](solutions/739.cpp) | 1593 B |
+| [solutions/740.cpp](solutions/740.cpp) | 1303 B |
+| [solutions/742.cpp](solutions/742.cpp) | 961 B |
+| [solutions/743.cpp](solutions/743.cpp) | 3653 B |
+| [solutions/744.cpp](solutions/744.cpp) | 662 B |
+| [solutions/745.cpp](solutions/745.cpp) | 760 B |
+| [solutions/746.cpp](solutions/746.cpp) | 680 B |
+| [solutions/747.java](solutions/747.java) | 565 B |
+| [solutions/748.cpp](solutions/748.cpp) | 1855 B |
+| [solutions/749.cpp](solutions/749.cpp) | 4409 B |
+| [solutions/750.cpp](solutions/750.cpp) | 655 B |
+| [solutions/751.cpp](solutions/751.cpp) | 1512 B |
+| [solutions/752.cpp](solutions/752.cpp) | 2269 B |
+| [solutions/753.cpp](solutions/753.cpp) | 1437 B |
+| [solutions/754.cpp](solutions/754.cpp) | 1459 B |
+| [solutions/755.cpp](solutions/755.cpp) | 1807 B |
+| [solutions/756.cpp](solutions/756.cpp) | 1794 B |
+| [solutions/757.cpp](solutions/757.cpp) | 709 B |
+| [solutions/758.cpp](solutions/758.cpp) | 1656 B |
+| [solutions/759.cpp](solutions/759.cpp) | 1557 B |
+| [solutions/760.cpp](solutions/760.cpp) | 886 B |
+| [solutions/761.cpp](solutions/761.cpp) | 1114 B |
+| [solutions/762.cpp](solutions/762.cpp) | 600 B |
+| [solutions/763.cpp](solutions/763.cpp) | 2085 B |
+| [solutions/764.cpp](solutions/764.cpp) | 1243 B |
+| [solutions/765.cpp](solutions/765.cpp) | 735 B |
+| [solutions/766.cpp](solutions/766.cpp) | 1973 B |
+| [solutions/767.cpp](solutions/767.cpp) | 1497 B |
+| [solutions/768.cpp](solutions/768.cpp) | 379 B |
+| [solutions/769.cpp](solutions/769.cpp) | 994 B |
+| [solutions/770.cpp](solutions/770.cpp) | 1243 B |
+| [solutions/771.cpp](solutions/771.cpp) | 782 B |
+| [solutions/772.cpp](solutions/772.cpp) | 639 B |
+| [solutions/773.cpp](solutions/773.cpp) | 2370 B |
+| [solutions/774.cpp](solutions/774.cpp) | 1373 B |
+| [solutions/775.cpp](solutions/775.cpp) | 1569 B |
+| [solutions/776.cpp](solutions/776.cpp) | 1063 B |
+| [solutions/777.cpp](solutions/777.cpp) | 1157 B |
+| [solutions/778.cpp](solutions/778.cpp) | 691 B |
+| [solutions/779.cpp](solutions/779.cpp) | 555 B |
+| [solutions/780.cpp](solutions/780.cpp) | 1616 B |
+| [solutions/781.cpp](solutions/781.cpp) | 1746 B |
+| [solutions/782.cpp](solutions/782.cpp) | 581 B |
+| [solutions/783.cpp](solutions/783.cpp) | 1533 B |
+| [solutions/784.cpp](solutions/784.cpp) | 1541 B |
+| [solutions/785.cpp](solutions/785.cpp) | 1103 B |
+| [solutions/786.cpp](solutions/786.cpp) | 1668 B |
+| [solutions/787.cpp](solutions/787.cpp) | 949 B |
+| [solutions/788.cpp](solutions/788.cpp) | 714 B |
+| [solutions/789.cpp](solutions/789.cpp) | 969 B |
+| [solutions/790.cpp](solutions/790.cpp) | 926 B |
+| [solutions/791.cpp](solutions/791.cpp) | 3058 B |
+| [solutions/792.cpp](solutions/792.cpp) | 1164 B |
+| [solutions/794.cpp](solutions/794.cpp) | 2681 B |
+| [solutions/795.cpp](solutions/795.cpp) | 1212 B |
+| [solutions/796.cpp](solutions/796.cpp) | 1559 B |
+| [solutions/797.cpp](solutions/797.cpp) | 584 B |
+| [solutions/798.cpp](solutions/798.cpp) | 3682 B |
+| [solutions/799.cpp](solutions/799.cpp) | 790 B |
+| [solutions/800.cpp](solutions/800.cpp) | 1492 B |
+| [solutions/801.cpp](solutions/801.cpp) | 1105 B |
+| [solutions/802.cpp](solutions/802.cpp) | 2617 B |
+| [solutions/803.cpp](solutions/803.cpp) | 3580 B |
+| [solutions/804.cpp](solutions/804.cpp) | 2740 B |
+| [solutions/805.cpp](solutions/805.cpp) | 2059 B |
+| [solutions/806.cpp](solutions/806.cpp) | 851 B |
+| [solutions/807.cpp](solutions/807.cpp) | 1520 B |
+| [solutions/808.cpp](solutions/808.cpp) | 2263 B |
+| [solutions/809.cpp](solutions/809.cpp) | 1297 B |
+| [solutions/810.cpp](solutions/810.cpp) | 1064 B |
+| [solutions/811.cpp](solutions/811.cpp) | 654 B |
+| [solutions/812.cpp](solutions/812.cpp) | 1141 B |
+| [solutions/813.cpp](solutions/813.cpp) | 928 B |
+| [solutions/814.cpp](solutions/814.cpp) | 1147 B |
+| [solutions/815.cpp](solutions/815.cpp) | 839 B |
+| [solutions/816.cpp](solutions/816.cpp) | 1426 B |
+| [solutions/817.cpp](solutions/817.cpp) | 1552 B |
+| [solutions/818.cpp](solutions/818.cpp) | 2770 B |
+| [solutions/819.cpp](solutions/819.cpp) | 758 B |
+| [solutions/820.cpp](solutions/820.cpp) | 680 B |
+| [solutions/821.cpp](solutions/821.cpp) | 1622 B |
+| [solutions/822.cpp](solutions/822.cpp) | 1508 B |
+| [solutions/823.cpp](solutions/823.cpp) | 2928 B |
+| [solutions/824.cpp](solutions/824.cpp) | 2155 B |
+| [solutions/825.cpp](solutions/825.cpp) | 1546 B |
+| [solutions/826.cpp](solutions/826.cpp) | 1115 B |
+| [solutions/827.cpp](solutions/827.cpp) | 2008 B |
+| [solutions/828.cpp](solutions/828.cpp) | 1819 B |
+| [solutions/829.cpp](solutions/829.cpp) | 2006 B |
+| [solutions/830.cpp](solutions/830.cpp) | 1352 B |
+| [solutions/831.cpp](solutions/831.cpp) | 1476 B |
+| [solutions/832.cpp](solutions/832.cpp) | 703 B |
+| [solutions/833.cpp](solutions/833.cpp) | 1665 B |
+| [solutions/834.cpp](solutions/834.cpp) | 2795 B |
+| [solutions/835.cpp](solutions/835.cpp) | 2146 B |
+| [solutions/836.cpp](solutions/836.cpp) | 1424 B |
+| [solutions/837.cpp](solutions/837.cpp) | 2622 B |
+| [solutions/838.cpp](solutions/838.cpp) | 2486 B |
+| [solutions/839.cpp](solutions/839.cpp) | 3218 B |
+| [solutions/840.cpp](solutions/840.cpp) | 1739 B |
+| [solutions/841.cpp](solutions/841.cpp) | 2331 B |
+| [solutions/842.cpp](solutions/842.cpp) | 2130 B |
+| [solutions/843.cpp](solutions/843.cpp) | 3604 B |
+| [solutions/844.cpp](solutions/844.cpp) | 1520 B |
+| [solutions/845.cpp](solutions/845.cpp) | 883 B |
+| [solutions/846.cpp](solutions/846.cpp) | 1052 B |
+| [solutions/847.cpp](solutions/847.cpp) | 816 B |
+| [solutions/848.cpp](solutions/848.cpp) | 1364 B |
+| [solutions/849.cpp](solutions/849.cpp) | 1210 B |
+| [solutions/850.cpp](solutions/850.cpp) | 1813 B |
+| [solutions/851.cpp](solutions/851.cpp) | 4668 B |
+| [solutions/853.cpp](solutions/853.cpp) | 2041 B |
+| [solutions/854.cpp](solutions/854.cpp) | 1563 B |
+| [solutions/855.cpp](solutions/855.cpp) | 1654 B |
+| [solutions/856.cpp](solutions/856.cpp) | 805 B |
+| [solutions/857.cpp](solutions/857.cpp) | 2521 B |
+| [solutions/858.cpp](solutions/858.cpp) | 1358 B |
+| [solutions/859.cpp](solutions/859.cpp) | 1077 B |
+| [solutions/860.cpp](solutions/860.cpp) | 3395 B |
+| [solutions/861.cpp](solutions/861.cpp) | 2617 B |
+| [solutions/862.cpp](solutions/862.cpp) | 2198 B |
+| [solutions/863.cpp](solutions/863.cpp) | 2357 B |
+| [solutions/864.cpp](solutions/864.cpp) | 1239 B |
+| [solutions/866.cpp](solutions/866.cpp) | 1977 B |
+| [solutions/867.cpp](solutions/867.cpp) | 1383 B |
+| [solutions/868.cpp](solutions/868.cpp) | 861 B |
+| [solutions/869.cpp](solutions/869.cpp) | 3126 B |
+| [solutions/870.cpp](solutions/870.cpp) | 1997 B |
+| [solutions/872.cpp](solutions/872.cpp) | 1466 B |
+| [solutions/873.cpp](solutions/873.cpp) | 881 B |
+| [solutions/874.cpp](solutions/874.cpp) | 1970 B |
+| [solutions/876.cpp](solutions/876.cpp) | 2485 B |
+| [solutions/877.cpp](solutions/877.cpp) | 780 B |
+| [solutions/878.cpp](solutions/878.cpp) | 1071 B |
+| [solutions/879.cpp](solutions/879.cpp) | 1267 B |
+| [solutions/880.cpp](solutions/880.cpp) | 1684 B |
+| [solutions/881.cpp](solutions/881.cpp) | 4200 B |
+| [solutions/882.cpp](solutions/882.cpp) | 2786 B |
+| [solutions/883.cpp](solutions/883.cpp) | 1619 B |
+| [solutions/884.cpp](solutions/884.cpp) | 944 B |
+| [solutions/885.cpp](solutions/885.cpp) | 3879 B |
+| [solutions/886.cpp](solutions/886.cpp) | 869 B |
+| [solutions/887.cpp](solutions/887.cpp) | 3283 B |
+| [solutions/888.cpp](solutions/888.cpp) | 992 B |
+| [solutions/889.cpp](solutions/889.cpp) | 1772 B |
+| [solutions/890.cpp](solutions/890.cpp) | 1241 B |
+| [solutions/891.cpp](solutions/891.cpp) | 1580 B |
+| [solutions/892.cpp](solutions/892.cpp) | 2237 B |
+| [solutions/893.cpp](solutions/893.cpp) | 1796 B |
+| [solutions/894.cpp](solutions/894.cpp) | 1809 B |
+| [solutions/895.cpp](solutions/895.cpp) | 1545 B |
+| [solutions/896.cpp](solutions/896.cpp) | 1250 B |
+| [solutions/897.cpp](solutions/897.cpp) | 1682 B |
+| [solutions/898.cpp](solutions/898.cpp) | 3116 B |
+| [solutions/899.cpp](solutions/899.cpp) | 1882 B |
+| [solutions/900.cpp](solutions/900.cpp) | 1882 B |
+| [solutions/901.cpp](solutions/901.cpp) | 3191 B |
+| [solutions/902.cpp](solutions/902.cpp) | 2128 B |
+| [solutions/903.cpp](solutions/903.cpp) | 1349 B |
+| [solutions/904.cpp](solutions/904.cpp) | 1160 B |
+| [solutions/905.cpp](solutions/905.cpp) | 2538 B |
+| [solutions/906.cpp](solutions/906.cpp) | 2652 B |
+| [solutions/907.cpp](solutions/907.cpp) | 1598 B |
+| [solutions/908.cpp](solutions/908.cpp) | 1064 B |
+| [solutions/909.cpp](solutions/909.cpp) | 1926 B |
+| [solutions/910.cpp](solutions/910.cpp) | 2157 B |
+| [solutions/911.cpp](solutions/911.cpp) | 1588 B |
+| [solutions/912.cpp](solutions/912.cpp) | 2191 B |
+| [solutions/913.cpp](solutions/913.cpp) | 1219 B |
+| [solutions/914.cpp](solutions/914.cpp) | 1411 B |
+| [solutions/915.cpp](solutions/915.cpp) | 1368 B |
+| [solutions/916.cpp](solutions/916.cpp) | 1755 B |
+| [solutions/917.cpp](solutions/917.cpp) | 857 B |
+| [solutions/918.cpp](solutions/918.cpp) | 3023 B |
+| [solutions/919.cpp](solutions/919.cpp) | 4788 B |
+| [solutions/920.cpp](solutions/920.cpp) | 2005 B |
+| [solutions/921.cpp](solutions/921.cpp) | 1386 B |
+| [solutions/923.cpp](solutions/923.cpp) | 1798 B |
+| [solutions/924.cpp](solutions/924.cpp) | 2014 B |
+| [solutions/926.cpp](solutions/926.cpp) | 1188 B |
+| [solutions/927.cpp](solutions/927.cpp) | 903 B |
+| [solutions/928.cpp](solutions/928.cpp) | 1711 B |
+| [solutions/929.cpp](solutions/929.cpp) | 1693 B |
+| [solutions/930.cpp](solutions/930.cpp) | 2857 B |
+| [solutions/931.cpp](solutions/931.cpp) | 1312 B |
+| [solutions/932.cpp](solutions/932.cpp) | 803 B |
+| [solutions/933.cpp](solutions/933.cpp) | 1545 B |
+| [solutions/934.cpp](solutions/934.cpp) | 2699 B |
+| [solutions/935.cpp](solutions/935.cpp) | 2061 B |
+| [solutions/936.cpp](solutions/936.cpp) | 1091 B |
+| [solutions/940.cpp](solutions/940.cpp) | 2355 B |
+| [solutions/941.cpp](solutions/941.cpp) | 494 B |
+| [solutions/942.cpp](solutions/942.cpp) | 3302 B |
+| [solutions/944.cpp](solutions/944.cpp) | 2881 B |
+| [solutions/945.cpp](solutions/945.cpp) | 1724 B |
+| [solutions/946.cpp](solutions/946.cpp) | 1844 B |
+| [solutions/947.cpp](solutions/947.cpp) | 734 B |
+| [solutions/948.cpp](solutions/948.cpp) | 2483 B |
+| [solutions/949.cpp](solutions/949.cpp) | 1157 B |
+| [solutions/950.cpp](solutions/950.cpp) | 1051 B |
+| [solutions/951.cpp](solutions/951.cpp) | 1135 B |
+| [solutions/952.cpp](solutions/952.cpp) | 439 B |
+| [solutions/953.cpp](solutions/953.cpp) | 3604 B |
+| [solutions/954.cpp](solutions/954.cpp) | 1287 B |
+| [solutions/955.cpp](solutions/955.cpp) | 591 B |
+| [solutions/956.cpp](solutions/956.cpp) | 725 B |
+| [solutions/957.cpp](solutions/957.cpp) | 724 B |
+| [solutions/958.cpp](solutions/958.cpp) | 2890 B |
+| [solutions/959.cpp](solutions/959.cpp) | 1477 B |
+| [solutions/960.cpp](solutions/960.cpp) | 761 B |
+| [solutions/961.cpp](solutions/961.cpp) | 1170 B |
+| [solutions/962.cpp](solutions/962.cpp) | 2897 B |
+| [solutions/963.cpp](solutions/963.cpp) | 1542 B |
+| [solutions/964.cpp](solutions/964.cpp) | 1064 B |
+| [solutions/965.cpp](solutions/965.cpp) | 2253 B |
+| [solutions/966.cpp](solutions/966.cpp) | 1336 B |
+| [solutions/968.cpp](solutions/968.cpp) | 941 B |
+| [solutions/969.cpp](solutions/969.cpp) | 1994 B |
+| [solutions/970.cpp](solutions/970.cpp) | 1738 B |
+| [solutions/971.cpp](solutions/971.cpp) | 1351 B |
+| [solutions/972.cpp](solutions/972.cpp) | 1534 B |
+| [solutions/973.cpp](solutions/973.cpp) | 2841 B |
+| [solutions/974.cpp](solutions/974.cpp) | 1231 B |
+| [solutions/975.cpp](solutions/975.cpp) | 1660 B |
+| [solutions/976.cpp](solutions/976.cpp) | 1629 B |
+| [solutions/977.cpp](solutions/977.cpp) | 2733 B |
+| [solutions/978.cpp](solutions/978.cpp) | 1911 B |
+| [solutions/979.cpp](solutions/979.cpp) | 1992 B |
+| [solutions/980.cpp](solutions/980.cpp) | 1406 B |
+| [solutions/981.cpp](solutions/981.cpp) | 931 B |
+| [solutions/982.cpp](solutions/982.cpp) | 2016 B |
+| [solutions/983.cpp](solutions/983.cpp) | 1182 B |
+| [solutions/984.cpp](solutions/984.cpp) | 1372 B |
+| [solutions/985.cpp](solutions/985.cpp) | 1609 B |
+| [solutions/986.cpp](solutions/986.cpp) | 750 B |
+| [solutions/987.cpp](solutions/987.cpp) | 617 B |
+| [solutions/988.cpp](solutions/988.cpp) | 1348 B |
+| [solutions/989.cpp](solutions/989.cpp) | 1517 B |
+| [solutions/990.cpp](solutions/990.cpp) | 6608 B |
+| [solutions/991.cpp](solutions/991.cpp) | 1314 B |
+| [solutions/992.cpp](solutions/992.cpp) | 2918 B |
+| [solutions/993.cpp](solutions/993.cpp) | 2518 B |
+| [solutions/994.cpp](solutions/994.cpp) | 2336 B |
+| [solutions/995.cpp](solutions/995.cpp) | 1267 B |
+| [solutions/996.cpp](solutions/996.cpp) | 1081 B |
+| [solutions/997.cpp](solutions/997.cpp) | 1285 B |
+| [solutions/998.cpp](solutions/998.cpp) | 1244 B |
+| [solutions/999.cpp](solutions/999.cpp) | 856 B |
+| [solutions/TPL003.cpp](solutions/TPL003.cpp) | 1297 B |
+| [solutions/TPL004.cpp](solutions/TPL004.cpp) | 1474 B |
+| [solutions/TPL005.cpp](solutions/TPL005.cpp) | 1728 B |
+| [solutions/TPL006.cpp](solutions/TPL006.cpp) | 1506 B |
+| [solutions/TPL007.cpp](solutions/TPL007.cpp) | 1090 B |
+| [solutions/TPL008.cpp](solutions/TPL008.cpp) | 1090 B |
+| [solutions/TPL009.cpp](solutions/TPL009.cpp) | 1261 B |
+| [solutions/TPL010.cpp](solutions/TPL010.cpp) | 1515 B |
 
 </details>
-
-## 空页面
-
-以下 Notion 页面正文为空，无代码可导出：
-
-`029`, `062`, `1000`, `1001_2`, `1010`, `17`, `206`, `217`, `223`, `24`, `285`, `346`, `459`, `546`, `591`, `595`, `596`, `622`, `689`, `690`, `691`, `692`, `693`, `741`, `793`, `871_cod`, `922`, `925`, `937`, `938`, `939`, `943`

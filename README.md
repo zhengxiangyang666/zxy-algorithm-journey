@@ -2,10 +2,10 @@
 
 竞赛算法代码库，内容自动同步自 Notion「代码库」数据库（每题一个页面，正文里放代码块）。
 
-- 最近同步：2026-11-23 23:05
-- 模板 `templates/`：45 个（`a1`, `a2`, … 为模板代码）
-- 题解 `solutions/`：815 个（文件名 = Notion 页面里的「代码名」）
-- Notion 里正文为空 / 无代码块的页面：31 个，未生成文件
+- 最近同步：2026-11-23 23:09
+- 模板 `templates/`：46 个（`a1`, `a2`, … 为模板代码）
+- 题解 `solutions/`：814 个（文件名 = Notion 页面里的「代码名」）
+- Notion 里正文为空 / 无代码块的页面：32 个，未生成文件
 
 ## 目录结构
 
@@ -63,8 +63,9 @@ solutions/   题目代码（代码名）
 | [templates/a43.cpp](templates/a43.cpp) | c++ | 673 B |
 | [templates/a44.cpp](templates/a44.cpp) | javascript | 497 B |
 | [templates/a45.cpp](templates/a45.cpp) | javascript | 354 B |
+| [templates/a46.cpp](templates/a46.cpp) | javascript | 14492 B |
 
-## 题解（815）
+## 题解（814）
 
 <details>
 <summary>展开文件清单</summary>
@@ -139,7 +140,6 @@ solutions/   题目代码（代码名）
 | [solutions/257.cpp](solutions/257.cpp) | c++ | 1211 B |
 | [solutions/258.cpp](solutions/258.cpp) | c++ | 574 B |
 | [solutions/259.cpp](solutions/259.cpp) | c++ | 918 B |
-| [solutions/259_2.cpp](solutions/259_2.cpp) | c++ | 918 B |
 | [solutions/260.cpp](solutions/260.cpp) | c++ | 718 B |
 | [solutions/261.cpp](solutions/261.cpp) | c++ | 1366 B |
 | [solutions/262.cpp](solutions/262.cpp) | c++ | 1274 B |
@@ -245,6 +245,7 @@ solutions/   题目代码（代码名）
 | [solutions/363.cpp](solutions/363.cpp) | c++ | 1169 B |
 | [solutions/364.cpp](solutions/364.cpp) | c++ | 761 B |
 | [solutions/365.cpp](solutions/365.cpp) | c++ | 1001 B |
+| [solutions/366.cpp](solutions/366.cpp) | c++ | 2319 B |
 | [solutions/367.cpp](solutions/367.cpp) | c++ | 1159 B |
 | [solutions/368.cpp](solutions/368.cpp) | c++ | 1732 B |
 | [solutions/369.cpp](solutions/369.cpp) | c++ | 870 B |
@@ -341,7 +342,6 @@ solutions/   题目代码（代码名）
 | [solutions/459b.cpp](solutions/459b.cpp) | c++ | 1052 B |
 | [solutions/460.cpp](solutions/460.cpp) | c++ | 870 B |
 | [solutions/461.cpp](solutions/461.cpp) | c++ | 1072 B |
-| [solutions/461_2.cpp](solutions/461_2.cpp) | c++ | 1072 B |
 | [solutions/462.cpp](solutions/462.cpp) | c++ | 998 B |
 | [solutions/463.cpp](solutions/463.cpp) | c++ | 1567 B |
 | [solutions/464.cpp](solutions/464.cpp) | c++ | 1185 B |
@@ -420,6 +420,7 @@ solutions/   题目代码（代码名）
 | [solutions/537.cpp](solutions/537.cpp) | c++ | 1291 B |
 | [solutions/538.cpp](solutions/538.cpp) | c++ | 2011 B |
 | [solutions/539.cpp](solutions/539.cpp) | c++ | 2517 B |
+| [solutions/540.cpp](solutions/540.cpp) | c++ | 1146 B |
 | [solutions/541.cpp](solutions/541.cpp) | c++ | 939 B |
 | [solutions/542.cpp](solutions/542.cpp) | c++ | 849 B |
 | [solutions/543.cpp](solutions/543.cpp) | c++ | 1922 B |
@@ -505,7 +506,6 @@ solutions/   题目代码（代码名）
 | [solutions/628.cpp](solutions/628.cpp) | c++ | 8323 B |
 | [solutions/629.cpp](solutions/629.cpp) | c++ | 2719 B |
 | [solutions/630.cpp](solutions/630.cpp) | c++ | 3082 B |
-| [solutions/630_2.cpp](solutions/630_2.cpp) | c++ | 3082 B |
 | [solutions/631.cpp](solutions/631.cpp) | c++ | 1511 B |
 | [solutions/632.cpp](solutions/632.cpp) | c++ | 1878 B |
 | [solutions/633.cpp](solutions/633.cpp) | c++ | 4916 B |
@@ -613,6 +613,7 @@ solutions/   题目代码（代码名）
 | [solutions/718.cpp](solutions/718.cpp) | c++ | 2370 B |
 | [solutions/719.cpp](solutions/719.cpp) | c++ | 934 B |
 | [solutions/720.cpp](solutions/720.cpp) | c++ | 1097 B |
+| [solutions/721.cpp](solutions/721.cpp) | c++ | 1308 B |
 | [solutions/722.cpp](solutions/722.cpp) | c++ | 1255 B |
 | [solutions/723.cpp](solutions/723.cpp) | c++ | 1145 B |
 | [solutions/724.cpp](solutions/724.cpp) | c++ | 1137 B |
@@ -807,7 +808,6 @@ solutions/   题目代码（代码名）
 | [solutions/920.cpp](solutions/920.cpp) | javascript | 2005 B |
 | [solutions/921.cpp](solutions/921.cpp) | javascript | 1386 B |
 | [solutions/923.cpp](solutions/923.cpp) | javascript | 1798 B |
-| [solutions/923_2.cpp](solutions/923_2.cpp) | javascript | 1798 B |
 | [solutions/924.cpp](solutions/924.cpp) | javascript | 2014 B |
 | [solutions/926.cpp](solutions/926.cpp) | javascript | 1188 B |
 | [solutions/927.cpp](solutions/927.cpp) | javascript | 903 B |
@@ -893,4 +893,4 @@ solutions/   题目代码（代码名）
 
 以下 Notion 页面正文为空，无代码可导出：
 
-`029`, `062`, `1000`, `1001_2`, `17`, `206`, `217`, `223`, `24`, `285`, `346`, `459`, `546`, `591`, `595`, `596`, `622`, `689`, `690`, `691`, `692`, `693`, `741`, `793`, `871_cod`, `922`, `925`, `937`, `938`, `939`, `943`
+`029`, `062`, `1000`, `1001_2`, `1010`, `17`, `206`, `217`, `223`, `24`, `285`, `346`, `459`, `546`, `591`, `595`, `596`, `622`, `689`, `690`, `691`, `692`, `693`, `741`, `793`, `871_cod`, `922`, `925`, `937`, `938`, `939`, `943`

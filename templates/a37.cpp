@@ -1,17 +1,16 @@
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
+//非负序列arr的初始长度为n，一共有m条操作，每条操作是如下两种类型中的一种
+// A x     : arr的末尾增加数字x，arr的长度n也增加1
+// Q l r x : l~r这些位置中，选一个位置p，现在希望
+//           arr[p] ^ arr[p+1] ^ .. ^ arr[n] ^ x 这个值最大
+//           打印这个最大值
 const int MAXN = 600005;
 const int MAXT = MAXN * 22;
 const int BIT = 25;
-
 int n, m, eor;
 int root[MAXN];
 int tree[MAXT][2];
 int pass[MAXT];
 int cnt = 0;
-
 int insert(int num, int i) {
     int rt = ++cnt;
     tree[rt][0] = tree[i][0];
@@ -28,7 +27,6 @@ int insert(int num, int i) {
     }
     return rt;
 }
-
 int query(int num, int u, int v) {
     int ans = 0;
     for (int b = BIT, path, best; b >= 0; --b) {
@@ -45,7 +43,6 @@ int query(int num, int u, int v) {
     }
     return ans;
 }
-
 void solve() {
     cin >> n >> m;
     eor = 0;
@@ -75,36 +72,22 @@ void solve() {
             }
         }
     }
-}
 
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-}
-
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
+// 一共有n个节点，n-1条边，组成一棵树，每条边的边权为字符串
+// 一共有m条查询，每条查询的格式为
+// u v s : 查询节点u到节点v的路径中，有多少边的字符串以字符串s作为前缀
 const int MAXN = 100005;
 const int MAXT = 1000005;
 const int MAXP = 20;
-
 int n, m;
-
 int head[MAXN], to[MAXN << 1], nxt[MAXN << 1], cntg;
 string wstr[MAXN << 1];
-
 int root[MAXN];
 int tree[MAXT][27];
 int pass[MAXT];
 int cntt = 0;
-
 int dep[MAXN];
 int stjump[MAXN][MAXP];
-
 void addEdge(int u, int v, const string &w) {
     to[++cntg] = v;
     wstr[cntg] = w;
@@ -139,7 +122,6 @@ int insert(const string &str, int i) {
     }
     return rt;
 }
-
 int query(const string &str, int i) {
     for (int j = 0; j < (int)str.size(); ++j) {
         int path = num(str[j]);
@@ -148,7 +130,6 @@ int query(const string &str, int i) {
     }
     return pass[i];
 }
-
 void dfs(int u, int f, const string &path) {
     root[u] = insert(path, root[f]);
     dep[u] = dep[f] + 1;
@@ -162,7 +143,6 @@ void dfs(int u, int f, const string &path) {
         dfs(v, u, wstr[e]);
     }
 }
-
 int lca(int a, int b) {
     if (dep[a] < dep[b]) swap(a, b);
     for (int p = MAXP - 1; p >= 0; --p) {
@@ -179,11 +159,9 @@ int lca(int a, int b) {
     }
     return stjump[a][0];
 }
-
 int compute(int u, int v, const string &s) {
     return query(s, root[u]) + query(s, root[v]) - 2 * query(s, root[lca(u, v)]);
 }
-
 void solve() {
     cin >> n;
     for (int i = 1; i < n; ++i) {
@@ -194,7 +172,6 @@ void solve() {
         addEdge(v, u, s);
     }
     dfs(1, 0, "");
-
     cin >> m;
     for (int i = 1; i <= m; ++i) {
         int u, v;
@@ -204,41 +181,25 @@ void solve() {
     }
 }
 
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-}
-
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
-const int MAXN = 100005;
-const int MAXT = MAXN * 62;
-const int MAXP = 16;
-const int BIT = 29;
-
+// 一共有n个节点，n-1条边，组成一棵树，1号节点为树头，每个节点给定点权
+// 一共有m条查询，每条查询是如下两种类型中的一种
+// 1 x y   : 以x为头的子树中任选一个值，希望异或y之后的值最大，打印最大值
+// 2 x y z : 节点x到节点y的路径中任选一个值，希望异或z之后的值最大，打印最大值
 int n, m;
 int arr[MAXN];
-
 int head[MAXN], to[MAXN << 1], nxt[MAXN << 1], cntg;
 int dep[MAXN], siz[MAXN], stjump[MAXN][MAXP];
 int dfn[MAXN], cntd;
-
 int root1[MAXN];
 int root2[MAXN];
 int tree[MAXT][2];
 int pass[MAXT];
 int cntt = 0;
-
 void addEdge(int u, int v) {
     to[++cntg] = v;
     nxt[cntg] = head[u];
     head[u] = cntg;
 }
-
 int insert(int num, int i) {
     int rt = ++cntt;
     tree[rt][0] = tree[i][0];
@@ -255,7 +216,6 @@ int insert(int num, int i) {
     }
     return rt;
 }
-
 int query(int num, int u, int v) {
     int ans = 0;
     for (int b = BIT, path, best; b >= 0; --b) {
@@ -272,7 +232,6 @@ int query(int num, int u, int v) {
     }
     return ans;
 }
-
 void dfs1(int u, int f) {
     dep[u] = dep[f] + 1;
     siz[u] = 1;
@@ -288,7 +247,6 @@ void dfs1(int u, int f) {
         siz[u] += siz[v];
     }
 }
-
 void dfs2(int u, int f) {
     root1[dfn[u]] = insert(arr[u], root1[dfn[u] - 1]);
     root2[u] = insert(arr[u], root2[f]);
@@ -298,7 +256,6 @@ void dfs2(int u, int f) {
         dfs2(v, u);
     }
 }
-
 int lca(int a, int b) {
     if (dep[a] < dep[b]) swap(a, b);
     for (int p = MAXP - 1; p >= 0; --p) {
@@ -315,21 +272,9 @@ int lca(int a, int b) {
     }
     return stjump[a][0];
 }
-
 void solve() {
-    cin >> n >> m;
-    for (int i = 1; i <= n; ++i) {
-        cin >> arr[i];
-    }
-    for (int i = 1; i < n; ++i) {
-        int u, v;
-        cin >> u >> v;
-        addEdge(u, v);
-        addEdge(v, u);
-    }
     dfs1(1, 0);
     dfs2(1, 0);
-
     int op, x, y, z;
     for (int i = 1; i <= m; ++i) {
         cin >> op >> x >> y;
@@ -340,25 +285,11 @@ void solve() {
             int lcafa = stjump[lca(x, y)][0];
             int ans = max(query(z, root2[lcafa], root2[x]), query(z, root2[lcafa], root2[y]));
             cout << ans << endl;
-        }
-    }
-}
 
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-}
-
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
-const int MAXN = 50005;
-const int MAXT = MAXN * 32;
-const int BIT = 30;
-
+// 你可以随意选择一个子数组，长度要求大于等于2，因为这样一来，子数组必存在次大值
+// 子数组的次大值 ^ 子数组中除了次大值之外随意选一个数字
+// 所能得到的最大结果，叫做子数组的能量密度
+// 那么必有某个子数组，拥有最大的能量密度，打印这个最大的能量密度
 int n;
 int arr[MAXN][2];
 int root[MAXN];
@@ -366,11 +297,9 @@ int tree[MAXT][2];
 int pass[MAXT];
 int cnt;
 int last[MAXN], nxt[MAXN];
-
 bool cmp(const int a[], const int b[]) {
     return a[1] < b[1];
 }
-
 int insert(int num, int i) {
     int rt = ++cnt;
     tree[rt][0] = tree[i][0];
@@ -387,7 +316,6 @@ int insert(int num, int i) {
     }
     return rt;
 }
-
 int query(int num, int u, int v) {
     int ans = 0;
     for (int b = BIT, path, best; b >= 0; --b) {
@@ -417,7 +345,6 @@ void prepare() {
     }
     sort(arr + 1, arr + n + 1, cmp);
 }
-
 int compute() {
     int ans = 0;
     for (int i = 1; i <= n; ++i) {
@@ -438,32 +365,14 @@ int compute() {
     }
     return ans;
 }
+双向链表
 
-void solve() {
-    cin >> n;
-    for (int i = 1; i <= n; ++i) {
-        arr[i][0] = i;
-        cin >> arr[i][1];
-    }
-    prepare();
-    cout << compute() << endl;
-}
-
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-}双向链表
-
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-很容易的
-
-const int MAXN = 300005;
-const int MAXT = MAXN * 32;
-const int BIT = 30;
+// 给定一个长度n的数组x，还有一个长度为m的数组y
+// 想象一个二维矩阵mat，数组x作为行，数组y作为列，mat[i][j] = x[i] ^ y[j]
+// 一共有p条查询，每条查询格式如下
+// xl xr yl yr k : 划定mat的范围是，行从xl~xr，列从yl~yr，打印其中第k大的值
+// 1 <= n <= 1000
+// 1 <= m <= 3 * 10^5
 int n, m, p;
 int x[MAXN];
 int root[MAXN];
@@ -471,7 +380,6 @@ int tree[MAXT][2];
 int pass[MAXT];
 int cnt = 0;
 int xroad[MAXN][2];
-
 int insert(int num, int i) {
     int rt = ++cnt;
     tree[rt][0] = tree[i][0];
@@ -488,7 +396,6 @@ int insert(int num, int i) {
     }
     return rt;
 }
-
 int maxKth(int xl, int xr, int yl, int yr, int k) {
     for (int i = xl; i <= xr; ++i) {
         xroad[i][0] = root[yl - 1];
@@ -520,180 +427,4 @@ int maxKth(int xl, int xr, int yl, int yr, int k) {
         }
     }
     return ans;
-}
-
-void solve() {
-    cin >> n >> m;
-    for (int i = 1; i <= n; ++i) {
-        cin >> x[i];
-    }
-    for (int i = 1; i <= m; ++i) {
-        int yi;
-        cin >> yi;
-        root[i] = insert(yi, root[i - 1]);
-    }
-    cin >> p;
-    for (int i = 1; i <= p; ++i) {
-        int xl, xr, yl, yr, k;
-        cin >> xl >> xr >> yl >> yr >> k;
-        cout << maxKth(xl, xr, yl, yr, k) << endl;
-    }
-}
-
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-}
-
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
-const int MAXN = 50005;
-const int MAXT = MAXN * 20;
-const int BIT = 30;
-const int MOD = 1000000007;
-const int INV2 = 500000004;
-
-int n, k;
-int arr[MAXN];
-int tree[MAXT][2];
-int pass[MAXT];
-int cnt = 1;
-int sum[MAXT][BIT + 1];
-
-void insert(int num) {
-    int cur = 1;
-    pass[1]++;
-    for (int b = BIT, path; b >= 0; --b) {
-        path = (num >> b) & 1;
-        if (tree[cur][path] == 0) {
-            tree[cur][path] = ++cnt;
-        }
-        cur = tree[cur][path];
-        pass[cur]++;
-    }
-}
-
-void dfs(int i, int h, int s) {
-    if (i == 0) {
-        return;
-    }
-    if (h == 0) {
-        for (int j = 0; j <= BIT; ++j) {
-            if (((s >> j) & 1) == 1) {
-                sum[i][j] = pass[i];
-            }
-        }
-    } else {
-        dfs(tree[i][0], h - 1, s);
-        dfs(tree[i][1], h - 1, s | (1 << (h - 1)));
-        for (int j = 0; j <= BIT; ++j) {
-            sum[i][j] = sum[tree[i][0]][j] + sum[tree[i][1]][j];
-        }
-    }
-}
-
-i64 moreEqual(int x) {
-    i64 ans = 0;
-    for (int i = 1, num, cur; i <= n; ++i) {
-        num = arr[i];
-        cur = 1;
-        for (int b = BIT, path, best, xpath; b >= 0; --b) {
-            path = (num >> b) & 1;
-            best = path ^ 1;
-            xpath = (x >> b) & 1;
-            if (xpath == 0) {
-                ans += pass[tree[cur][best]];
-                cur = tree[cur][path];
-            } else {
-                cur = tree[cur][best];
-            }
-            if (cur == 0) {
-                break;
-            }
-        }
-        ans += pass[cur];
-    }
-    if (x == 0) {
-        ans -= n;
-    }
-    return ans / 2;
-}
-
-int maxKth() {
-    int l = 0, r = 1 << BIT, m;
-    int ans = 0;
-    while (l <= r) {
-        m = (l + r) >> 1;
-        if (moreEqual(m) >= k) {
-            ans = m;
-            l = m + 1;
-        } else {
-            r = m - 1;
-        }
-    }
-    return ans;
-}
-
-i64 compute() {
-    int kth = maxKth();
-    i64 ans = 0;
-    for (int i = 1, cur; i <= n; ++i) {
-        cur = 1;
-        for (int b = BIT, path, best, kpath; b >= 0; --b) {
-            path = (arr[i] >> b) & 1;
-            best = path ^ 1;
-            kpath = (kth >> b) & 1;
-            if (kpath == 0) {
-                for (int j = 0; j <= BIT; ++j) {
-                    if (((arr[i] >> j) & 1) == 1) {
-                        ans = (ans + ((i64)pass[tree[cur][best]] - sum[tree[cur][best]][j]) * (1LL << j)) % MOD;
-                    } else {
-                        ans = (ans + (i64)sum[tree[cur][best]][j] * (1LL << j)) % MOD;
-                    }
-                }
-                cur = tree[cur][path];
-            } else {
-                cur = tree[cur][best];
-            }
-            if (cur == 0) {
-                break;
-            }
-        }
-        ans = (ans + (i64)pass[cur] * kth) % MOD;
-    }
-    ans = ans * INV2 % MOD;
-    ans = ((ans - (moreEqual(kth) - k) * kth % MOD) % MOD + MOD) % MOD;
-    return ans;
-}
-
-void prepare() {
-    for (int i = 1; i <= n; ++i) {
-        insert(arr[i]);
-    }
-    dfs(tree[1][0], BIT, 0);
-    dfs(tree[1][1], BIT, 1 << BIT);
-}
-
-void solve() {
-    cin >> n >> k;
-    for (int i = 1; i <= n; ++i) {
-        cin >> arr[i];
-    }
-    if (k == 0) {
-        cout << 0 << endl;
-    } else {
-        prepare();
-        cout << compute() << endl;
-    }
-}
-
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
 }

@@ -1,130 +1,7 @@
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
-const int MAXM = 200005;
-const int MAXT = 8000005;
-
-int n, m;
-int rootfa[MAXM], rootsiz[MAXM];
-int ls[MAXT], rs[MAXT], val[MAXT];
-int cnt = 0;
-
-int buildfa(int l, int r) {
-    int rt = ++cnt;
-    if (l == r) {
-        val[rt] = l;
-    } else {
-        int mid = (l + r) >> 1;
-        ls[rt] = buildfa(l, mid);
-        rs[rt] = buildfa(mid + 1, r);
-    }
-    return rt;
-}
-
-int buildsiz(int l, int r) {
-    int rt = ++cnt;
-    if (l == r) {
-        val[rt] = 1;
-    } else {
-        int mid = (l + r) >> 1;
-        ls[rt] = buildsiz(l, mid);
-        rs[rt] = buildsiz(mid + 1, r);
-    }
-    return rt;
-}
-
-int update(int jobi, int jobv, int l, int r, int i) {
-    int rt = ++cnt;
-    ls[rt] = ls[i];
-    rs[rt] = rs[i];
-    if (l == r) {
-        val[rt] = jobv;
-    } else {
-        int mid = (l + r) >> 1;
-        if (jobi <= mid) {
-            ls[rt] = update(jobi, jobv, l, mid, ls[rt]);
-        } else {
-            rs[rt] = update(jobi, jobv, mid + 1, r, rs[rt]);
-        }
-    }
-    return rt;
-}
-
-int query(int jobi, int l, int r, int i) {
-    if (l == r) {
-        return val[i];
-    }
-    int mid = (l + r) >> 1;
-    if (jobi <= mid) {
-        return query(jobi, l, mid, ls[i]);
-    } else {
-        return query(jobi, mid + 1, r, rs[i]);
-    }
-}
-
-int find(int x, int v) {
-    int fa = query(x, 1, n, rootfa[v]);
-    while (x != fa) {
-        x = fa;
-        fa = query(x, 1, n, rootfa[v]);
-    }
-    return x;
-}
-
-void unite(int x, int y, int v) {
-    int fx = find(x, v);
-    int fy = find(y, v);
-    if (fx != fy) {
-        int xsiz = query(fx, 1, n, rootsiz[v]);
-        int ysiz = query(fy, 1, n, rootsiz[v]);
-        if (xsiz >= ysiz) {
-            rootfa[v] = update(fy, fx, 1, n, rootfa[v]);
-            rootsiz[v] = update(fx, xsiz + ysiz, 1, n, rootsiz[v]);
-        } else {
-            rootfa[v] = update(fx, fy, 1, n, rootfa[v]);
-            rootsiz[v] = update(fy, xsiz + ysiz, 1, n, rootsiz[v]);
-        }
-    }
-}
-
-void solve() {
-    cin >> n >> m;
-    rootfa[0] = buildfa(1, n);
-    rootsiz[0] = buildsiz(1, n);
-
-    int op, x, y;
-    for (int v = 1; v <= m; ++v) {
-        cin >> op;
-        rootfa[v] = rootfa[v - 1];
-        rootsiz[v] = rootsiz[v - 1];
-        if (op == 1) {
-            cin >> x >> y;
-            unite(x, y, v);
-        } else if (op == 2) {
-            cin >> x;
-            rootfa[v] = rootfa[x];
-            rootsiz[v] = rootsiz[x];
-        } else {
-            cin >> x >> y;
-            cout << (find(x, v) == find(y, v) ? 1 : 0) << endl;
-        }
-    }
-}
-
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-}
-
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
-const int MAXN = 500005;
-
+// 一共有n个点，每个点有两个小球，每个点给定两个小球的编号
+// 一共有n-1条无向边，所有节点连成一棵树
+// 对i号点，2 <= i <= n，都计算如下问题的答案并打印
+// 从1号点到i号点的最短路径上，每个点只能拿一个小球，最多能拿几个编号不同的小球
 int n, m, q, k;
 int edge[MAXN][3];
 int queries[MAXN][4];
@@ -132,14 +9,12 @@ int father[MAXN], siz[MAXN];
 int rollback[MAXN << 1][2];
 int opsize;
 bool ans[MAXN];
-
 int find(int i) {
     while (i != father[i]) {
         i = father[i];
     }
     return i;
 }
-
 void unite(int x, int y) {
     int fx = find(x);
     int fy = find(y);
@@ -151,23 +26,19 @@ void unite(int x, int y) {
     rollback[++opsize][0] = fx;
     rollback[opsize][1] = fy;
 }
-
 void undo() {
     int fx = rollback[opsize][0];
     int fy = rollback[opsize--][1];
     father[fy] = fy;
     siz[fx] -= siz[fy];
 }
-
 bool cmpEdge(const int a[], const int b[]) {
     return a[2] < b[2];
 }
-
 bool cmpQuery(const int a[], const int b[]) {
     if (a[2] != b[2]) return a[2] < b[2];
     return a[3] < b[3];
 }
-
 void prepare() {
     for (int i = 1; i <= n; ++i) {
         father[i] = i;
@@ -179,7 +50,6 @@ void prepare() {
         ans[i] = true;
     }
 }
-
 void compute() {
     int ei = 1;
     for (int l = 1, r = 1; l <= k; l = ++r) {
@@ -232,24 +102,13 @@ void solve() {
     }
     prepare();
     compute();
-    for (int i = 1; i <= q; ++i) {
-        cout << (ans[i] ? "YES" : "NO") << endl;
-    }
-}
 
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-}
-
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-
-const int MAXN = 500005;
-
+// 一共有n个人，每个人给定组号，一共有m条边，代表两人之间有矛盾
+// 一共有k个小组，可能有的组没人，但是组依然存在
+// 假设组a和组b，两个组的人一起去团建，组a和组b的所有人，可以重新打乱
+// 如果所有人最多分成两个集团，每人都要参加划分，并且每个集团的内部不存在矛盾
+// 那么组a和组b就叫做一个"合法组对"，注意，组b和组a就不用重复计算了
+// 一共有k个组，随意选两个组的情况很多，计算一共有多少个"合法组对"
 int n, m, k;
 int team[MAXN];
 int edge[MAXN][2];
@@ -259,14 +118,12 @@ bool conflict[MAXN];
 int father[MAXN << 1], siz[MAXN << 1];
 int rollback[MAXN << 1][2];
 int opsize;
-
 int find(int i) {
     while (i != father[i]) {
         i = father[i];
     }
     return i;
 }
-
 void unite(int x, int y) {
     int fx = find(x);
     int fy = find(y);
@@ -278,14 +135,12 @@ void unite(int x, int y) {
     rollback[++opsize][0] = fx;
     rollback[opsize][1] = fy;
 }
-
 void undo() {
     int fx = rollback[opsize][0];
     int fy = rollback[opsize--][1];
     father[fy] = fy;
     siz[fx] -= siz[fy];
 }
-
 void filter() {
     for (int i = 1; i <= 2 * n; ++i) {
         father[i] = i;
@@ -317,12 +172,10 @@ void filter() {
         }
     }
 }
-
 bool cmpCross(const int a[], const int b[]) {
     if (a[1] != b[1]) return a[1] < b[1];
     return a[3] < b[3];
 }
-
 i64 compute() {
     sort(crossEdge + 1, crossEdge + cnt + 1, cmpCross);
     i64 ans = (i64)k * (k - 1) / 2;
@@ -354,22 +207,3 @@ i64 compute() {
     }
     return ans;
 }
-
-void solve() {
-    cin >> n >> m >> k;
-    for (int i = 1; i <= n; ++i) {
-        cin >> team[i];
-    }
-    for (int i = 1; i <= m; ++i) {
-        cin >> edge[i][0] >> edge[i][1];
-    }
-    filter();
-    cout << compute() << endl;
-}
-
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    solve();
-    return 0;
-} 

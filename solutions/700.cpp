@@ -26,17 +26,17 @@ void solve() {
         if (i != p) ans = ans * (cnt[i] + 1) % MOD;
     }
 
-    vector<i64> f(n + 1, 0);
-    f[0] = 1;
-    for (int i = 1; i <= n; ++i) {
-        if (i == p) continue;
-        for (int j = n - mx; j >= 0; --j) {
-            f[j + cnt[i]] = (f[j + cnt[i]] + f[j] * cnt[i]) % MOD;
+    if (n - mx >= mx) {
+        vector<i64> f(mx + 1, 0);
+        f[0] = 1;
+        for (int i = 1; i <= n; ++i) {
+            if (i == p || cnt[i] == 0) continue;
+            for (int j = mx; j >= 0; --j) {
+                int nj = min(mx, j + cnt[i]);
+                f[nj] = (f[nj] + f[j] * cnt[i]) % MOD;
+            }
         }
-    }
-
-    for (int i = mx; i <= n - mx; ++i) {
-        ans = (ans + f[i]) % MOD;
+        ans = (ans + f[mx]) % MOD;
     }
 
     cout << ans << endl;

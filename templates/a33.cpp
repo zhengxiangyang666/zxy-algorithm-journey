@@ -139,72 +139,66 @@ int main() {
 
 #include <bits/stdc++.h>
 using namespace std;
-using i64 = long long;
 
 const int MAXN = 505;
-const i64 INF = (i64)4e18;
+const long long INF = 1e18;
 
-int n;
-i64 w[MAXN][MAXN];
-i64 lx[MAXN], ly[MAXN], slack[MAXN];
+int n, m;
+long long w[MAXN][MAXN];
+long long lx[MAXN], ly[MAXN], slack[MAXN];
 int match[MAXN];
 bool visx[MAXN], visy[MAXN];
 
 bool dfs(int u) {
     visx[u] = true;
-    for (int v = 1; v <= n; ++v) {
+    for (int v = 1; v <= m; ++v) {
         if (visy[v]) continue;
-        i64 gap = lx[u] + ly[v] - w[u][v];
+        long long gap = lx[u] + ly[v] - w[u][v];
         if (gap == 0) {
             visy[v] = true;
             if (!match[v] || dfs(match[v])) {
                 match[v] = u;
                 return true;
             }
-        } else {
-            slack[v] = min(slack[v], gap);
+        } else if (gap < slack[v]) {
+            slack[v] = gap;
         }
     }
     return false;
 }
 
-i64 km() {
+void solve() {
+    cin >> n >> m;
     for (int i = 1; i <= n; ++i) {
-        lx[i] = -INF;
-        for (int j = 1; j <= n; ++j)
+        lx[i] = 0;
+        for (int j = 1; j <= m; ++j) {
+            cin >> w[i][j];
+            w[i][j] = -w[i][j];
             lx[i] = max(lx[i], w[i][j]);
-        ly[i] = 0;
-        match[i] = 0;
+        }
     }
-
+    for (int j = 1; j <= m; ++j) ly[j] = 0;
     for (int i = 1; i <= n; ++i) {
-        for (int j = 1; j <= n; ++j) slack[j] = INF;
+        for (int j = 1; j <= m; ++j) slack[j] = INF;
         while (true) {
-            for (int j = 1; j <= n; ++j) visx[j] = visy[j] = false;
+            memset(visx, 0, sizeof(visx));
+            memset(visy, 0, sizeof(visy));
             if (dfs(i)) break;
-            i64 d = INF;
+            long long d = INF;
+            for (int j = 1; j <= m; ++j)
+                if (!visy[j] && slack[j] < d) d = slack[j];
             for (int j = 1; j <= n; ++j)
-                if (!visy[j]) d = min(d, slack[j]);
-            for (int j = 1; j <= n; ++j) {
                 if (visx[j]) lx[j] -= d;
+            for (int j = 1; j <= m; ++j) {
                 if (visy[j]) ly[j] += d;
                 else slack[j] -= d;
             }
         }
     }
-
-    i64 ans = 0;
-    for (int i = 1; i <= n; ++i)
-        ans += w[match[i]][i];
-    return ans;
-}
-
-void solve() {
-    cin >> n;
-    for (int i = 1; i <= n; ++i)
-        for (int j = 1; j <= n; ++j)
-            cin >> w[i][j];
-    cout << km() << endl;
+    long long ans = 0;
+    for (int j = 1; j <= m; ++j)
+        if (match[j]) ans += w[match[j]][j];
+    cout << -ans << endl;
 }
 
 int main() {
@@ -212,4 +206,4 @@ int main() {
     cin.tie(nullptr);
     solve();
     return 0;
-}
+}//求边权最大或者最小n的三次方

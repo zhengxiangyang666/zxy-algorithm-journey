@@ -1,77 +1,53 @@
 #include <bits/stdc++.h>
 using namespace std;
-using i64 = long long;
-
-const int MAXN = 500005;
-const i64 INF = (i64)1e18;
-
-int n;
-i64 arr[MAXN];
-i64 val[MAXN];
+using ll = long long;
 
 void solve() {
+    int n;
     cin >> n;
-    for (int i = 1; i <= n; ++i) cin >> arr[i];
+    vector<ll> a(n), b(n);
+    ll sum = 0;
+    for (auto &x : a) {
+        cin >> x;
+        sum += x;
+    }
 
-    if (n % 2 == 1) {
-        val[1] = arr[1];
-        for (int i = 2; i <= n; ++i) {
-            val[1] += arr[i] * (i % 2 ? -1 : 1);
-        }
-        val[1] /= 2;
-        for (int i = 2; i <= n; ++i) {
-            val[i] = arr[i] - val[i - 1];
-        }
+    b[0] = a[0];
+    for (int i = 1; i < n; i++) b[i] = a[i] - b[i - 1];
 
-        i64 maxVal = 0, sumVal = 0;
-        for (int i = 1; i <= n; ++i) {
-            maxVal = max(maxVal, val[i]);
-            sumVal += val[i];
-        }
-        cout << max(maxVal, (sumVal + n - 2) / (n - 1)) << endl;
+    ll t;
+    if (n & 1) {
+        t = b[n - 1] / 2;
     } else {
-        i64 diff = 0;
-        i64 minEven = INF, maxEven = 0;
-        i64 minOdd = 0, maxOdd = 0;
-
-        for (int i = 2; i <= n; ++i) {
-            diff = -diff + arr[i];
-            if (i % 2 == 0) {
-                minEven = min(minEven, diff);
-                maxEven = max(maxEven, diff);
+        ll l = -(1LL << 60), r = (1LL << 60);
+        ll A = -(1LL << 60), B = -(1LL << 60);
+        for (int i = 0; i < n; i++) {
+            if (i & 1) {
+                l = max(l, -b[i]);
+                B = max(B, b[i]);
             } else {
-                minOdd = min(minOdd, diff);
-                maxOdd = max(maxOdd, diff);
+                r = min(r, b[i]);
+                A = max(A, b[i]);
             }
         }
-
-        i64 constVal = 0;
-        for (int i = 2; i <= n; i += 2) constVal += arr[i];
-        constVal = (constVal + n - 2) / (n - 1);
-
-        i64 limitUp = minEven;
-        i64 limitDown = -minOdd;
-        i64 optimalL = (maxEven - maxOdd) / 2;
-        i64 optimalR = (maxEven - maxOdd + 1) / 2;
-
-        if (limitUp <= optimalL) {
-            cout << max(maxEven - limitUp, constVal) << endl;
-        } else if (limitDown >= optimalR) {
-            cout << max(maxOdd + limitDown, constVal) << endl;
-        } else {
-            cout << max(maxEven - optimalL, constVal) << endl;
-        }
+        t = min(r, max(l, (A - B) / 2));
     }
+
+    ll mx = 0;
+    for (int i = 0; i < n; i++) {
+        b[i] += (i & 1 ? t : -t);
+        mx = max(mx, b[i]);
+    }
+
+    cout << max(mx, (sum / 2 + n - 2) / (n - 1)) << '\n';
 }
 
 int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
+    ios::sync_with_stdio(0);
+    cin.tie(0);
     int T;
     cin >> T;
-    while (T--) {
-        solve();
-    }
+    while (T--) solve();
     return 0;
 }
 

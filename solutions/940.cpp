@@ -1,84 +1,78 @@
 #include <bits/stdc++.h>
 using namespace std;
 using ld = long double;
-ld x,y,vx,vy;
-ld Y1,Y2,vy1,vy2;
-ld x1,x2,vx1,vx2;
+
+ld x, y, vx, vy;
+ld Y1, Y2, vy1, vy2;
+ld x1, x2, vx1, vx2;
+
 void solve() {
-  cin>>x>>y>>vx>>vy>>Y1>>Y2>>vy1>>vy2>>x1>>x2>>vx1>>vx2;
-  bool right=vx>0;
-  vx=fabs(vx);
-  ld t=(Y2-Y1)/(vy1+vy2);
-  ld ansx=x,ansy=Y1+vy1*t;
-    if(vx==0){
-        cout<<setprecision(12)<<ansx<<' '<<ansy<<endl;
-        return ;
+    cin >> x >> y >> vx >> vy >> Y1 >> Y2 >> vy1 >> vy2 >> x1 >> x2 >> vx1 >> vx2;
+
+    bool right = vx > 0;
+    vx = fabs(vx);
+
+    ld t = (Y2 - Y1) / (vy1 + vy2);
+    ld ansx = x, ansy = Y1 + vy1 * t;
+
+    ld base;
+    if (right) base = vx > vx2 ? (x2 - x) / (vx - vx2) : 1e100L;
+    else base = vx > vx1 ? (x - x1) / (vx - vx1) : 1e100L;
+
+    if (base >= t) {
+        ansx = x + (right ? vx : -vx) * t;
+        cout << setprecision(15) << ansx << ' ' << ansy << '\n';
+        return;
     }
-    if(vx1==0&&vx2==0){
-        ld base=0;
-        if(right){
-            base=(x2-x)/vx;
-            ld now=t;
-            if(base>=t){
-                ansx=t*vx+x;
-              cout<<setprecision(12)<<ansx<<' '<<ansy<<endl;
-            }
-            else{
-                now-=base;
-                ld len=(x2-x1)/vx;
-                int times=now/len;
-                ld rem=fmodl(now,len);
-                if(times%2==0){
-                    ansx=x2-rem*vx;
-                }
-                else ansx=x1+rem*vx;
-                 cout<<setprecision(12)<<ansx<<' '<<ansy<<endl;
-                 return ;
-                }
+
+    right = !right;
+    ld now = t - base;
+
+    if (vx1 == 0 && vx2 == 0) {
+        ld d = (x2 - x1) / vx;
+        int cnt = (int)(now / d);
+        ld left = now - cnt * d;
+        ld start = right ? x1 : x2;
+        if (cnt & 1) {
+            start = x1 + x2 - start;
+            right = !right;
         }
-        else{
-            base=(x-x1)/vx;
-            ld now=t;
-            if(base>=t){
-                ansx=x-t*vx;
-              cout<<setprecision(12)<<ansx<<' '<<ansy<<endl;
-            }
-            else{
-                now-=base;
-                ld len=(x2-x1)/vx;
-                int times=now/len;
-                ld rem=fmodl(now,len);
-                if(times%2==0){
-                    ansx=x1+rem*vx;
-                }
-                else ansx=x2-rem*vx;
-                 cout<<setprecision(12)<<ansx<<' '<<ansy<<endl;
-                 return ;
-                }
-        }
+        ansx = start + (right ? vx : -vx) * left;
+        cout << setprecision(15) << ansx << ' ' << ansy << '\n';
+        return;
     }
-    else {
-        ld nt=0;
-        ld nowx=x;
-        while(true){
-            ld tt;
-            if(right){
-                if(vx<=vx2) tt=1e18;
-                else tt=(x2+vx2*nt-nowx)/(vx-vx2);
+
+    ansx = right ? x1 - vx1 * base : x2 + vx2 * base;
+    ld last = x2 - x1 + (vx1 + vx2) * base;
+
+    while (now > 0) {
+        ld dt;
+        if (right) {
+            if (vx <= vx2) {
+                ansx += vx * now;
+                break;
             }
-            else {
-                if(vx<=vx1) tt=1e18;
-                else tt=(nowx-(x1-vx1*nt))/(vx-vx1);
+            dt = last / (vx - vx2);
+        } else {
+            if (vx <= vx1) {
+                ansx -= vx * now;
+                break;
             }
-            if(nt+tt>t) break;
-            nt+=tt;
-            nowx=right?x2+vx2*nt:x1-vx1*nt;
-            right=!right;
+            dt = last / (vx - vx1);
         }
-        ansx=nowx+(right?1.0:-1.0)*vx*(t-nt);
-        cout<<setprecision(12)<<ansx<<' '<<ansy<<endl;
-                 return ;
+
+        if (dt >= now) {
+            ansx += (right ? vx : -vx) * now;
+            break;
+        }
+
+        now -= dt;
+        ansx += (right ? vx : -vx) * dt;
+        last += (vx1 + vx2) * dt;
+        right = !right;
     }
+
+    cout << setprecision(15) << ansx << ' ' << ansy << '\n';
 }
 
 int main() {
@@ -87,8 +81,6 @@ int main() {
 
     int T;
     cin >> T;
-    while (T--) {
-        solve();
-    }
+    while (T--) solve();
     return 0;
 }

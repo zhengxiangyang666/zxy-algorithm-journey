@@ -2,13 +2,13 @@
 using namespace std;
 using i64 = long long;
 const int MAXN = 200005;
-const int MAXM = 200005;
+const int MAXM = 400005;
 const i64 INF = 1e18;
 const i64 MOD = 998244353;
 int n, m, U;
 string st;
 i64 dis[MAXN];
-int in[MAXN], out[MAXN], iin[MAXN];
+int out[MAXN], iin[MAXN];
 i64 inv[MAXN];
 i64 dp[MAXN], cnt[MAXN];
 int head1[MAXN], to1[MAXM], nxt1[MAXM], w1[MAXM], tot1;
@@ -55,25 +55,11 @@ void topo() {
     }
 }
 void DP() {
-    for (int i = 1; i <= n; ++i) {
-        if (st[i] == '0') {
-            inv[i] = qpow(out[i], MOD - 2);
-        } else {
-            i64 total = 0;
-            for (int e = head1[i]; e; e = nxt1[e]) {
-                int v = to1[e], w = w1[e];
-                if (dis[i] == dis[v] + w) {
-                    total = (total + cnt[v]) % MOD;
-                }
-            }
-            inv[i] = qpow(total, MOD - 2);
-        }
-    }
+    for (int i = 1; i <= n; ++i)
+        inv[i] = qpow(st[i] == '0' ? out[i] : cnt[i], MOD - 2);
     for (int i = 1; i <= n; ++i) iin[i] = out[i];
     queue<int> q;
     q.push(U);
-    for (int i = 1; i <= n; ++i) dp[i] = 0;
-
     while (!q.empty()) {
         int u = q.front(); q.pop();
         for (int e = head2[u]; e; e = nxt2[e]) {
@@ -99,13 +85,12 @@ void solve() {
     tot1 = tot2 = 0;
     for (int i = 1; i <= n; ++i) {
         head1[i] = head2[i] = 0;
-        in[i] = out[i] = 0;
+        out[i] = 0;
     }
 
     for (int i = 1; i <= m; ++i) {
         int u, v, w;
         cin >> u >> v >> w;
-        in[v]++;
         out[u]++;
         add(u, v, w);
     }

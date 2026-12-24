@@ -13,7 +13,7 @@ double cal(i64 x) {
     i128 c = -((i128)x * x + (i128)yc * yc);
 
     if (a == 0) {
-        if (b >= 0) return INF;
+        if (b <= 0) return INF;
         return -(double)c / (double)b;
     }
 
@@ -35,21 +35,16 @@ void solve() {
     cin >> w >> x1 >> x2 >> yc >> u >> v;
     cout << fixed << setprecision(15);
 
-    if ((x1 <= 0 && x2 <= 0 && u <= 0) || (x1 >= 0 && x2 >= 0 && u >= 0)) {
-        cout << (double)w / v << endl;
-        return;
-    }
-
     double tMid = (double)yc / v;
     double L = x1 + u * tMid;
     double R = x2 + u * tMid;
     if (L >= 0 || R <= 0) {
-        cout << (double)w / v << endl;
+        cout << (double)w / v << '\n';
         return;
     }
 
     double base = min(cal(x1), cal(x2));
-    cout << base + (double)(w - yc) / v << endl;
+    cout << base + (double)(w - yc) / v << '\n';
 }
 
 int main() {

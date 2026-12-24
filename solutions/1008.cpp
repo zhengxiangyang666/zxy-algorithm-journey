@@ -1,22 +1,23 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-const int MAXN = 200005;
+const int MAXN = 1023;
+int n, d;
+vector<string> ans, st;
+int mt[MAXN], vis[MAXN], sz[MAXN], nxt[MAXN];
+bitset<MAXN> a[MAXN];
 
-int d, n;
-string st[MAXN];
-int sz[MAXN], mt[MAXN], vis[MAXN], nxt[MAXN];
+bool check(int u, int v) {
+    return (a[u] & ~a[v]) == 0;
+}
 
-bool dfs(int v) {
-    for (int x = 1; x <= n; ++x) {
-        if (vis[x] || sz[x] <= sz[v]) continue;
-        int ok = 1;
-        for (int j = 0; j < d; ++j)
-            if (st[v][j] == '1' && st[x][j] == '0') ok = 0;
-        if (!ok) continue;
-        vis[x] = 1;
-        if (mt[x] == -1 || dfs(mt[x])) {
-            mt[x] = v;
+bool dfs(int u) {
+    for (int v = 1; v <= n; ++v) {
+        if (vis[v] || sz[v] <= sz[u]) continue;
+        if (!check(u, v)) continue;
+        vis[v] = 1;
+        if (!mt[v] || dfs(mt[v])) {
+            mt[v] = u;
             return true;
         }
     }
@@ -25,34 +26,42 @@ bool dfs(int v) {
 
 void solve() {
     cin >> d >> n;
-    for (int i = 1; i <= n; ++i) cin >> st[i];
-    sort(st + 1, st + n + 1);
-    n = unique(st + 1, st + n + 1) - st - 1;
+    st.assign(n + 1, "");
+    for (int i = 1; i <= n; ++i)
+        for (int j = 0; j < d; ++j) {
+            char c;
+            cin >> c;
+            st[i] += c;
+        }
+    sort(st.begin() + 1, st.end());
+    n = unique(st.begin() + 1, st.end()) - st.begin() - 1;
     for (int i = 1; i <= n; ++i) {
-        sz[i] = count(st[i].begin(), st[i].end(), '1');
-        mt[i] = -1;
+        a[i].reset();
+        for (int j = 0; j < d; ++j) a[i][j + 1] = st[i][j] - '0';
+        sz[i] = a[i].count();
     }
+    memset(mt, 0, sizeof mt);
+    memset(nxt, 0, sizeof nxt);
     for (int s = d; s >= 0; --s)
         for (int i = 1; i <= n; ++i)
             if (sz[i] == s) {
-                fill(vis + 1, vis + n + 1, 0);
+                memset(vis, 0, sizeof vis);
                 dfs(i);
             }
-    for (int i = 1; i <= n; ++i) nxt[i] = -1;
     for (int x = 1; x <= n; ++x)
-        if (mt[x] != -1) nxt[mt[x]] = x;
-    vector<string> ops;
+        if (mt[x]) nxt[mt[x]] = x;
+    ans.clear();
     for (int s = 1; s <= n; ++s) {
-        if (mt[s] != -1) continue;
-        if (!ops.empty()) ops.push_back("R");
+        if (mt[s]) continue;
+        if (!ans.empty()) ans.push_back("R");
         for (int j = 0; j < d; ++j)
-            if (st[s][j] == '1') ops.push_back(to_string(j));
-        for (int cur = s; nxt[cur] != -1; cur = nxt[cur])
+            if (a[s][j + 1]) ans.push_back(to_string(j));
+        for (int cur = s; nxt[cur]; cur = nxt[cur])
             for (int j = 0; j < d; ++j)
-                if (st[nxt[cur]][j] == '1' && st[cur][j] == '0') ops.push_back(to_string(j));
+                if (a[nxt[cur]][j + 1] && !a[cur][j + 1]) ans.push_back(to_string(j));
     }
-    cout << ops.size() << '\n';
-    for (int i = 0; i < (int)ops.size(); ++i) cout << ops[i] << '\n';
+    cout << ans.size() << '\n';
+    for (int i = 0; i < (int)ans.size(); ++i) cout << ans[i] << '\n';
 }
 
 int main() {

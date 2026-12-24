@@ -2,9 +2,9 @@
 
 竞赛算法代码库，内容自动同步自 Notion「代码库」数据库（每题一个页面，正文里放代码块）。
 
-- 最近同步：2026-11-23 23:20
-- 模板 `templates/`：46 个（`a1`, `a2`, … 为模板代码）
-- 题解 `solutions/`：814 个（文件名 = Notion 页面里的「代码名」）
+- 最近同步：2026-12-24 11:33
+- 模板 `templates/`：47 个（`a1`, `a2`, … 为模板代码）
+- 题解 `solutions/`：853 个（文件名 = Notion 页面里的「代码名」）
 
 ## 统计
 
@@ -60,7 +60,7 @@ solutions/   题目代码（代码名）
 | [templates/a33.cpp](templates/a33.cpp) | 4736 B |
 | [templates/a34.cpp](templates/a34.cpp) | 1088 B |
 | [templates/a35.cpp](templates/a35.cpp) | 830 B |
-| [templates/a36.cpp](templates/a36.cpp) | 9121 B |
+| [templates/a36.cpp](templates/a36.cpp) | 9565 B |
 | [templates/a37.cpp](templates/a37.cpp) | 11792 B |
 | [templates/a38.cpp](templates/a38.cpp) | 12421 B |
 | [templates/a39.cpp](templates/a39.cpp) | 6103 B |
@@ -71,23 +71,59 @@ solutions/   题目代码（代码名）
 | [templates/a44.cpp](templates/a44.cpp) | 497 B |
 | [templates/a45.cpp](templates/a45.cpp) | 354 B |
 | [templates/a46.cpp](templates/a46.cpp) | 14492 B |
+| [templates/a47.cpp](templates/a47.cpp) | 15834 B |
 
-## 题解（814）
+## 题解（853）
 
 <details>
 <summary>展开文件清单</summary>
 
 | 文件 | 大小 |
 | --- | --- |
-| [solutions/1001.cpp](solutions/1001.cpp) | 3817 B |
+| [solutions/1001.cpp](solutions/1001.cpp) | 6213 B |
 | [solutions/1002.cpp](solutions/1002.cpp) | 4241 B |
 | [solutions/1003.cpp](solutions/1003.cpp) | 2858 B |
 | [solutions/1004.cpp](solutions/1004.cpp) | 1225 B |
 | [solutions/1005.cpp](solutions/1005.cpp) | 1164 B |
 | [solutions/1006.cpp](solutions/1006.cpp) | 1842 B |
-| [solutions/1007.cpp](solutions/1007.cpp) | 1189 B |
-| [solutions/1008.cpp](solutions/1008.cpp) | 1753 B |
+| [solutions/1007.cpp](solutions/1007.cpp) | 2410 B |
+| [solutions/1008.cpp](solutions/1008.cpp) | 1894 B |
 | [solutions/1009.cpp](solutions/1009.cpp) | 1783 B |
+| [solutions/1010.cpp](solutions/1010.cpp) | 1532 B |
+| [solutions/1011.cpp](solutions/1011.cpp) | 1203 B |
+| [solutions/1012.cpp](solutions/1012.cpp) | 1029 B |
+| [solutions/1013.cpp](solutions/1013.cpp) | 1138 B |
+| [solutions/1014.cpp](solutions/1014.cpp) | 994 B |
+| [solutions/1015.cpp](solutions/1015.cpp) | 1075 B |
+| [solutions/1017.cpp](solutions/1017.cpp) | 2799 B |
+| [solutions/1018.cpp](solutions/1018.cpp) | 1188 B |
+| [solutions/1019.cpp](solutions/1019.cpp) | 2425 B |
+| [solutions/1020.cpp](solutions/1020.cpp) | 1124 B |
+| [solutions/1021.cpp](solutions/1021.cpp) | 1274 B |
+| [solutions/1022.cpp](solutions/1022.cpp) | 1368 B |
+| [solutions/1023.cpp](solutions/1023.cpp) | 668 B |
+| [solutions/1024.cpp](solutions/1024.cpp) | 1583 B |
+| [solutions/1025.cpp](solutions/1025.cpp) | 812 B |
+| [solutions/1026.cpp](solutions/1026.cpp) | 2381 B |
+| [solutions/1027.cpp](solutions/1027.cpp) | 1027 B |
+| [solutions/1028.cpp](solutions/1028.cpp) | 1979 B |
+| [solutions/1029.cpp](solutions/1029.cpp) | 1141 B |
+| [solutions/1030.cpp](solutions/1030.cpp) | 1134 B |
+| [solutions/1031.cpp](solutions/1031.cpp) | 791 B |
+| [solutions/1032.cpp](solutions/1032.cpp) | 1112 B |
+| [solutions/1033.cpp](solutions/1033.cpp) | 1406 B |
+| [solutions/1034.cpp](solutions/1034.cpp) | 1555 B |
+| [solutions/1035.cpp](solutions/1035.cpp) | 1518 B |
+| [solutions/1037.cpp](solutions/1037.cpp) | 1137 B |
+| [solutions/1038.cpp](solutions/1038.cpp) | 1216 B |
+| [solutions/1039.cpp](solutions/1039.cpp) | 1147 B |
+| [solutions/1040.cpp](solutions/1040.cpp) | 1222 B |
+| [solutions/1042.cpp](solutions/1042.cpp) | 1660 B |
+| [solutions/1043.cpp](solutions/1043.cpp) | 1104 B |
+| [solutions/1044.cpp](solutions/1044.cpp) | 448 B |
+| [solutions/1045.cpp](solutions/1045.cpp) | 1695 B |
+| [solutions/1046.cpp](solutions/1046.cpp) | 525 B |
+| [solutions/1047.cpp](solutions/1047.cpp) | 1080 B |
 | [solutions/15.cpp](solutions/15.cpp) | 799 B |
 | [solutions/16.cpp](solutions/16.cpp) | 851 B |
 | [solutions/200.cpp](solutions/200.cpp) | 586 B |
@@ -793,8 +829,8 @@ solutions/   题目代码（代码名）
 | [solutions/898.cpp](solutions/898.cpp) | 3116 B |
 | [solutions/899.cpp](solutions/899.cpp) | 1882 B |
 | [solutions/900.cpp](solutions/900.cpp) | 1882 B |
-| [solutions/901.cpp](solutions/901.cpp) | 3191 B |
-| [solutions/902.cpp](solutions/902.cpp) | 2128 B |
+| [solutions/901.cpp](solutions/901.cpp) | 2326 B |
+| [solutions/902.cpp](solutions/902.cpp) | 1542 B |
 | [solutions/903.cpp](solutions/903.cpp) | 1349 B |
 | [solutions/904.cpp](solutions/904.cpp) | 1160 B |
 | [solutions/905.cpp](solutions/905.cpp) | 2538 B |
@@ -810,26 +846,30 @@ solutions/   题目代码（代码名）
 | [solutions/915.cpp](solutions/915.cpp) | 1368 B |
 | [solutions/916.cpp](solutions/916.cpp) | 1755 B |
 | [solutions/917.cpp](solutions/917.cpp) | 857 B |
-| [solutions/918.cpp](solutions/918.cpp) | 3023 B |
+| [solutions/918.cpp](solutions/918.cpp) | 2606 B |
 | [solutions/919.cpp](solutions/919.cpp) | 4788 B |
 | [solutions/920.cpp](solutions/920.cpp) | 2005 B |
-| [solutions/921.cpp](solutions/921.cpp) | 1386 B |
+| [solutions/921.cpp](solutions/921.cpp) | 1248 B |
+| [solutions/922.cpp](solutions/922.cpp) | 1483 B |
 | [solutions/923.cpp](solutions/923.cpp) | 1798 B |
-| [solutions/924.cpp](solutions/924.cpp) | 2014 B |
+| [solutions/924.cpp](solutions/924.cpp) | 2035 B |
 | [solutions/926.cpp](solutions/926.cpp) | 1188 B |
 | [solutions/927.cpp](solutions/927.cpp) | 903 B |
 | [solutions/928.cpp](solutions/928.cpp) | 1711 B |
-| [solutions/929.cpp](solutions/929.cpp) | 1693 B |
+| [solutions/929.cpp](solutions/929.cpp) | 1227 B |
 | [solutions/930.cpp](solutions/930.cpp) | 2857 B |
 | [solutions/931.cpp](solutions/931.cpp) | 1312 B |
 | [solutions/932.cpp](solutions/932.cpp) | 803 B |
 | [solutions/933.cpp](solutions/933.cpp) | 1545 B |
 | [solutions/934.cpp](solutions/934.cpp) | 2699 B |
-| [solutions/935.cpp](solutions/935.cpp) | 2061 B |
+| [solutions/935.cpp](solutions/935.cpp) | 1306 B |
 | [solutions/936.cpp](solutions/936.cpp) | 1091 B |
-| [solutions/940.cpp](solutions/940.cpp) | 2355 B |
+| [solutions/937.cpp](solutions/937.cpp) | 936 B |
+| [solutions/939.cpp](solutions/939.cpp) | 812 B |
+| [solutions/940.cpp](solutions/940.cpp) | 1968 B |
 | [solutions/941.cpp](solutions/941.cpp) | 494 B |
-| [solutions/942.cpp](solutions/942.cpp) | 3302 B |
+| [solutions/942.cpp](solutions/942.cpp) | 2941 B |
+| [solutions/943.cpp](solutions/943.cpp) | 1273 B |
 | [solutions/944.cpp](solutions/944.cpp) | 2881 B |
 | [solutions/945.cpp](solutions/945.cpp) | 1724 B |
 | [solutions/946.cpp](solutions/946.cpp) | 1844 B |
@@ -877,10 +917,10 @@ solutions/   题目代码（代码名）
 | [solutions/989.cpp](solutions/989.cpp) | 1517 B |
 | [solutions/990.cpp](solutions/990.cpp) | 6608 B |
 | [solutions/991.cpp](solutions/991.cpp) | 1314 B |
-| [solutions/992.cpp](solutions/992.cpp) | 2918 B |
+| [solutions/992.cpp](solutions/992.cpp) | 2835 B |
 | [solutions/993.cpp](solutions/993.cpp) | 2518 B |
 | [solutions/994.cpp](solutions/994.cpp) | 2336 B |
-| [solutions/995.cpp](solutions/995.cpp) | 1267 B |
+| [solutions/995.cpp](solutions/995.cpp) | 1376 B |
 | [solutions/996.cpp](solutions/996.cpp) | 1081 B |
 | [solutions/997.cpp](solutions/997.cpp) | 1285 B |
 | [solutions/998.cpp](solutions/998.cpp) | 1244 B |

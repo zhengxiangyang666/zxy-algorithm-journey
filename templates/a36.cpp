@@ -372,3 +372,23 @@ int main() {
     solve();
     return 0;
 }
+
+#include <bits/stdc++.h>
+using namespace std;
+算直线截椭圆的面积
+using i64 = long long;
+int a,b,k,c;
+const double PI=acos(-1.0);
+void solve() {
+    cin>>a>>b>>k>>c;
+    double d=fabs(c)/sqrt(1.0*a*a*k*k+1.0*b*b);
+    double seita=2*acos(d);
+    double area=seita/2-d*sqrt(1-d*d);
+    cout<<fixed<<setprecision(9)<<a*b*(PI-area)<<'\n';
+}
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    solve();
+    return 0;
+}
